@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Room — Coiffure, couleur & barbier, rue Fabert à Metz</title>
+<meta name="description" content="Design Room, salon de coiffure et barbier au 1-3 rue Fabert, au cœur de la vieille ville de Metz. Coupes, couleurs, mèches, soins Redken, lissages Ybera. Réservation sur Planity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#121110',coal:'#1c1b19',ash:'#2a2825',sand:'#e7ddcc',taupe:'#bfae92'},fontFamily:{display:['Italiana','serif'],sans:['Manrope','sans-serif']}}}}
+</script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:#121110;color:#e7ddcc;font-family:Manrope,sans-serif;-webkit-font-smoothing:antialiased}
+*:focus-visible{outline:2px solid #e7ddcc;outline-offset:3px}
+#hd.scrolled{background:rgba(18,17,16,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:rgba(231,221,204,.12)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1rem 1.6rem;font-size:.85rem;font-weight:600;letter-spacing:.06em;transition:background .35s,color .35s,transform .35s}
+.btn-l{background:#e7ddcc;color:#121110}.btn-l:hover{background:#fff;transform:translateY(-2px)}
+.btn-o{border:1px solid rgba(231,221,204,.5);color:#e7ddcc}.btn-o:hover{background:#e7ddcc;color:#121110}
+.ph{overflow:hidden}.ph img{transition:transform 1.1s cubic-bezier(.2,.7,.2,1),filter .6s}
+.ph:hover img{transform:scale(1.06)}
+#mm{transform:translateY(-100%);transition:transform .6s cubic-bezier(.7,0,.2,1)}
+#mm.open{transform:translateY(0)}
+.fld{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(231,221,204,.35);padding:.8rem 0;color:#e7ddcc;font-size:1rem;transition:border-color .3s}
+.fld:focus{outline:none;border-color:#e7ddcc}.fld::placeholder{color:rgba(231,221,204,.55)}
+select.fld option{background:#121110}
+@keyframes call{0%{box-shadow:0 0 0 0 rgba(231,221,204,.55)}80%,100%{box-shadow:0 0 0 16px rgba(231,221,204,0)}}
+#cbtn{animation:call 2.4s infinite}
+@keyframes pop{from{transform:translateY(16px) scale(.97)}to{transform:none}}
+#cwin:not(.hidden){animation:pop .35s ease}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#cbtn,#cwin{animation:none!important}.ph img,#mm{transition:none}}
+</style>
+</head>
+<body class="overflow-x-hidden">
+
+<header id="hd" class="fixed inset-x-0 top-0 z-40 border-b border-transparent transition-all duration-500">
+<div class="max-w-[1500px] mx-auto px-5 md:px-10 h-20 flex items-center justify-between">
+<a href="#top" class="font-display text-2xl md:text-3xl tracking-wide">Design Room</a>
+<nav class="hidden lg:flex gap-9 text-sm text-sand/80" aria-label="Navigation principale">
+<a href="#salon" class="hover:text-white transition">Le salon</a><a href="#prestations" class="hover:text-white transition">Prestations</a><a href="#galerie" class="hover:text-white transition">Réalisations</a><a href="#avis" class="hover:text-white transition">Avis</a><a href="#infos" class="hover:text-white transition">Infos</a><a href="#contact" class="hover:text-white transition">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="btn btn-l !py-3 !px-5 hidden sm:inline-flex">Réserver</a>
+<button id="burger" class="lg:hidden w-11 h-11 flex flex-col justify-center items-center gap-1.5" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mm">
+<span class="block w-6 h-px bg-sand transition"></span><span class="block w-6 h-px bg-sand transition"></span></button>
+</div></div>
+</header>
+
+<div id="mm" class="fixed inset-0 z-30 bg-ink flex flex-col justify-center px-8 lg:hidden" aria-hidden="true">
+<nav class="flex flex-col gap-5 font-display text-5xl" aria-label="Menu mobile">
+<a href="#salon">Le salon</a><a href="#prestations">Prestations</a><a href="#galerie">Réalisations</a><a href="#avis">Avis</a><a href="#infos">Infos</a><a href="#contact">Contact</a>
+</nav>
+<a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="btn btn-l mt-10 self-start">Réserver sur Planity</a>
+<a href="tel:+33387188325" class="mt-4 text-sand/80">03 87 18 83 25</a>
+</div>
+
+<main id="top">
+<section class="relative h-[100svh] min-h-[620px] overflow-hidden">
+<img id="heroimg" src="https://eloisimbissa-create.github.io/elaria-maquettes-2/photos/metz-6/social-1.jpg" alt="Réalisation coiffure du salon Design Room à Metz" class="absolute inset-0 w-full h-[115%] object-cover">
+<div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-ink/30"></div>
+<div class="relative h-full max-w-[1500px] mx-auto px-5 md:px-10 flex flex-col justify-end pb-14 md:pb-20">
+<h1 class="font-display text-[2.9rem] leading-[1.02] sm:text-6xl md:text-8xl xl:text-[8.5rem] max-w-5xl">
+<span class="block overflow-hidden"><span class="h-line block">Votre coupe</span></span>
+<span class="block overflow-hidden"><span class="h-line block">se dessine rue Fabert</span></span></h1>
+<div class="h-fade mt-8 md:mt-10 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
+<p class="max-w-xl text-base md:text-lg text-sand/85 leading-relaxed">Coiffure, couleur, soins et barbier dans un salon noir mat et lumineux, à deux pas de l'Hôtel de Ville de Metz. Femmes, hommes et enfants y sont reçus avec le même soin du détail.</p>
+<div class="flex flex-wrap gap-3">
+<a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="btn btn-l">Réserver sur Planity</a>
+<a href="tel:+33387188325" class="btn btn-o">03 87 18 83 25</a>
+</div></div>
+<p class="h-fade mt-10 text-sm text-sand/70 border-t border-sand/20 pt-5">4,7/5 sur Google — 187 avis · 1-3 rue Fabert, 57000 Metz</p>
+</div>
+</section>
+
+<section id="salon" class="py-24 md:py-36">
+<div class="max-w-[1500px] mx-auto px-5 md:px-10 grid lg:grid-cols-12 gap-14 lg:gap-10 items-center">
+<div class="lg:col-span-5">
+<h2 class="font-display text-4xl md:text-6xl leading-[1.05]">Un salon noir mat, éclairé par la vieille ville</h2>
+<div class="mt-8 space-y-5 text-sand/80 leading-relaxed text-[1.05rem]">
+<p>Au 1-3 rue Fabert, entre la cathédrale et la place d'Armes, Design Room a fait le choix de la sobriété : murs noir mat, touches de beige clair, et la lumière naturelle de la vieille ville qui entre par la vitrine.</p>
+<p>Ce décor laisse toute la place au travail du cheveu. Une équipe d'environ six professionnels s'y partage la coupe femme et homme, la barbe, les couleurs techniques — balayage, ombré, babylight, décoloration — les soins profonds Redken et les lissages Ybera.</p>
+<p>Avant tout changement technique ou lors d'une première visite, une consultation de diagnostic permet de parler de vos envies, de la nature de vos cheveux et du résultat attendu. On ne touche à la couleur qu'une fois le projet clair.</p>
+</div>
+<a href="#prestations" class="inline-block mt-10 border-b border-sand pb-1 font-semibold hover:text-white transition">Découvrir la carte des prestations</a>
+</div>
+<div class="lg:col-span-7 relative grid grid-cols-12 gap-4">
+<div class="ab col-span-8 ph aspect-[4/5]"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLceTR2OJoQ9QOmqU0h8SGN562twrKfGZyGlMjEjAUkxSbjhhQFUs39PIgRnMRKGxMj2CZhuq5wpbsaKU6dvQfqVrRC6p3737qf8NbBS3nTPfjq2Dkuj3V3rtR8TnOawLxjF7yNgGA=s4800-w1600" alt="Intérieur du salon Design Room, rue Fabert à Metz" loading="lazy" class="w-full h-full object-cover"></div>
+<div class="col-span-4 flex flex-col gap-4 pt-20">
+<div class="ab ph aspect-[3/4]"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdzbmCwsJvTjKOxHsRvAaOOj6qIrYF8EtM2TlWoFTO62rKx3jGQoldJyFM8YK15IoRxjqAYEUZjpdtz7dDkDGGd0SgLtzeZOv9_-O0EwWkJYc35693jeiE59kFcLU9KzS4W-f045g=s4800-w1600" alt="Espace de coiffage Design Room" loading="lazy" class="w-full h-full object-cover"></div>
+<div class="ab ph aspect-square"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLd7VBqdR1owMlPQWJIr69SL9CJm3qvWJpUMVuWFYZk_01BV_l5qcHoB76SDzD8VZvRtWXnHrXtjLbBPbACJWoUHiGB50rxDqR87x76JMgUp_1n7fzYf-q6o-Y_U5w0a1abPbbbQ=s4800-w1170" alt="Détail du salon Design Room à Metz" loading="lazy" class="w-full h-full object-cover"></div>
+</div></div></div>
+</section>
+
+<section id="prestations" class="bg-sand text-ink py-24 md:py-36">
+<div class="max-w-[1500px] mx-auto px-5 md:px-10">
+<div class="grid lg:grid-cols-12 gap-8 mb-16 md:mb-24">
+<h2 class="lg:col-span-7 font-display text-4xl md:text-7xl leading-[1.02]">La carte, de la coupe enfant au lissage Ybera</h2>
+<p class="lg:col-span-5 lg:pt-4 text-ink/75 leading-relaxed">Les tarifs ci-dessous sont indicatifs et varient selon la longueur et l'épaisseur. Certaines prestations techniques ne se réservent pas en ligne : elles sont signalées « par téléphone » et passent par une consultation préalable.</p>
+</div>
+<div id="svc" class="space-y-20 md:space-y-28"></div>
+</div>
+</section>
+
+<section class="relative h-[75vh] min-h-[460px] overflow-hidden flex items-center">
+<img id="band" src="https://lh3.googleusercontent.com/grass-cs/AABkmLeKovJ7MLgWedLqq1oVELswLPQHDw_XLUIvr7dj9BU66_F-ZcKXN38GmevfOxXibSJWZnFGkmjkMgUUD0_AMxsj-rpAcWt3zAfY1ehM9_vPrL5s7J2rdz0vJtvK7bH20RV5E60=s4800-w1600" alt="Ambiance du salon Design Room" loading="lazy" class="absolute inset-0 w-full h-[130%] -top-[15%] object-cover">
+<div class="absolute inset-0 bg-ink/65"></div>
+<blockquote class="relative max-w-[1500px] mx-auto px-5 md:px-10">
+<p class="font-display text-3xl sm:text-5xl md:text-7xl leading-[1.08] max-w-5xl">Vingt minutes de diagnostic avant chaque changement de couleur. C'est là que le résultat se décide.</p>
+<footer class="mt-8 text-sand/75">Consultation préalable — 15 €, conseillée pour toute première visite</footer>
+</blockquote>
+</section>
+
+<section id="galerie" class="py-24 md:py-36">
+<div class="max-w-[1500px] mx-auto px-5 md:px-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+<h2 class="font-display text-4xl md:text-7xl leading-[1.02] max-w-3xl">Réalisations du fauteuil à l'écran</h2>
+<a href="https://www.instagram.com/designroom_metz/" target="_blank" rel="noopener" class="border-b border-sand pb-1 font-semibold self-start md:self-auto hover:text-white transition">Suivre @designroom_metz</a>
+</div>
+<div id="gal" class="grid grid-cols-2 md:grid-cols-4 auto-rows-[170px] sm:auto-rows-[220px] lg:auto-rows-[260px] gap-3 md:gap-4"></div>
+</div>
+</section>
+
+<section id="avis" class="bg-coal py-24 md:py-36">
+<div class="max-w-[1500px] mx-auto px-5 md:px-10 grid lg:grid-cols-12 gap-14">
+<div class="lg:col-span-6">
+<p class="font-display text-[7rem] md:text-[11rem] leading-none">4,7</p>
+<p class="mt-2 text-lg">sur 5 sur Google, d'après 187 avis</p>
+<p class="mt-2 text-sand/70">Et une note de 5,0 sur Planity, la plateforme de réservation du salon.</p>
+<p class="mt-8 text-sand/80 leading-relaxed max-w-lg">Dans les commentaires, les mêmes points reviennent : l'accueil, la propreté, le cadre et la qualité des prestations.</p>
+<a href="https://maps.google.com/?cid=13155401491879142336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="btn btn-o mt-10">Lire les avis sur Google</a>
+<div class="mt-16 divide-y divide-sand/15 border-y border-sand/15">
+<div class="py-6 grid sm:grid-cols-3 gap-2"><h3 class="font-semibold">En plein centre</h3><p class="sm:col-span-2 text-sand/75">Rue Fabert, près de l'Hôtel de Ville : un rendez-vous qui se glisse entre deux courses ou à la pause déjeuner.</p></div>
+<div class="py-6 grid sm:grid-cols-3 gap-2"><h3 class="font-semibold">Une carte complète</h3><p class="sm:col-span-2 text-sand/75">Coupe, barbe, couleur, mèches, soins Redken et lissages Ybera : tout se fait sur place, par une équipe d'environ six professionnels.</p></div>
+<div class="py-6 grid sm:grid-cols-3 gap-2"><h3 class="font-semibold">Réservation 24h/24</h3><p class="sm:col-span-2 text-sand/75">Les créneaux sont ouverts en ligne sur Planity, jour et nuit. Les prestations techniques se calent par téléphone.</p></div>
+</div></div>
+<div class="lg:col-span-6 grid grid-cols-2 gap-4 content-start">
+<div class="ph aspect-[3/4] mt-16"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcVa_Efuah-el5fReHW5vCIw6-bHCenedcjilE7kuFa4SBrI7VDZit6KitSNTO_QzV64J3rYH1E7GbGE1NLih7z_QGUKAe4QXnw---HPW4LtlOPfGPmfyizEfU9vyt8QQ46x51S=s4800-w1600" alt="Le salon Design Room vu de l'intérieur" loading="lazy" class="w-full h-full object-cover"></div>
+<div class="ph aspect-[3/4]"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfhY6Juij1E9kZbFaTKqiaHf3G6a6MsDXtKeWwvlD7X_e3jO7HroeXiPg2Wkyq1p2CeV1YViA7cKMWgPMvAskGC6C3hFLNNvQbtPKsENIDmvqgll5uiUTELQ_WXmgOScZDWlhKst05F5PWC=s4800-w1600" alt="Poste de coiffure chez Design Room" loading="lazy" class="w-full h-full object-cover"></div>
+</div></div>
+</section>
+
+<section id="infos" class="py-24 md:py-36">
+<div class="max-w-[1500px] mx-auto px-5 md:px-10 grid lg:grid-cols-12 gap-14">
+<div class="lg:col-span-5">
+<h2 class="font-display text-4xl md:text-6xl leading-[1.05]">Nous trouver au cœur de Metz</h2>
+<div class="mt-10 space-y-7">
+<div><h3 class="text-sand/60 text-sm mb-1">Adresse</h3><a href="https://maps.google.com/?cid=13155401491879142336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="text-xl hover:text-white">1-3 rue Fabert, 57000 Metz</a></div>
+<div><h3 class="text-sand/60 text-sm mb-1">Téléphone</h3><a href="tel:+33387188325" class="text-xl hover:text-white">03 87 18 83 25</a></div>
+<div><h3 class="text-sand/60 text-sm mb-3">Horaires</h3><table class="w-full text-[0.98rem]"><tbody id="hrs"></tbody></table></div>
+<div class="flex gap-5 pt-2">
+<a href="https://www.instagram.com/designroom_metz/" target="_blank" rel="noopener" aria-label="Instagram Design Room" class="w-12 h-12 border border-sand/40 flex items-center justify-center hover:bg-sand hover:text-ink transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+<a href="https://www.facebook.com/pages/Design-Room/172644216089293" target="_blank" rel="noopener" aria-label="Facebook Design Room" class="w-12 h-12 border border-sand/40 flex items-center justify-center hover:bg-sand hover:text-ink transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.2C16.5 2.1 15.4 2 14.3 2 11.8 2 10.2 3.5 10.2 6.2V8H7.5v3.3h2.7V22H14V11.3h2.7l.4-3.3H14z"/></svg></a>
+<a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="btn btn-o !py-3">Planity</a>
+</div></div></div>
+<div class="lg:col-span-7 min-h-[380px] lg:min-h-full">
+<iframe title="Carte Google Maps — Design Room, 1-3 rue Fabert, Metz" src="https://www.google.com/maps?q=1-3%20Rue%20Fabert%2C%2057000%20Metz&output=embed" class="w-full h-full min-h-[380px] border-0 grayscale contrast-[1.1]" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div></div>
+</section>
+
+<section id="contact" class="relative py-24 md:py-36 overflow-hidden">
+<img src="https://lh3.googleusercontent.com/grass-cs/AABkmLc5gZ7kDeEoIsVRVTweehMh7yUBGznOIO1Ucjl7Pn2EsW9tRZL4PHTjJTn_45AoXTPKqzous1855oavcpWJoq1_UC3Go6GRAFdpE6YZPgHi1S4eiNGUm-YSxNI_1X-xsAQydIhC=s4800-w1170" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover">
+<div class="absolute inset-0 bg-ink/80"></div>
+<div class="relative max-w-[1500px] mx-auto px-5 md:px-10 grid lg:grid-cols-12 gap-14">
+<div class="lg:col-span-5">
+<h2 class="font-display text-4xl md:text-6xl leading-[1.05]">Parlons de votre prochain rendez-vous</h2>
+<p class="mt-6 text-sand/80 leading-relaxed">Un projet de balayage, une décoloration, un lissage ? Laissez-nous vos coordonnées et votre envie : le salon vous rappelle pour fixer la consultation. Pour une coupe ou une barbe, la réservation sur Planity reste le plus rapide.</p>
+<a href="tel:+33387188325" class="mt-8 inline-block font-display text-4xl hover:text-white">03 87 18 83 25</a>
+</div>
+<form id="form" class="lg:col-span-7 bg-ink/85 backdrop-blur p-7 md:p-12 grid sm:grid-cols-2 gap-x-8 gap-y-6" novalidate>
+<label class="block"><span class="text-sm text-sand/70">Nom</span><input required name="nom" class="fld" placeholder="Votre nom" autocomplete="name"></label>
+<label class="block"><span class="text-sm text-sand/70">Téléphone</span><input required name="tel" type="tel" class="fld" placeholder="06 00 00 00 00" autocomplete="tel"></label>
+<label class="block"><span class="text-sm text-sand/70">Prestation</span><select name="presta" class="fld"><option>Coupe / brushing</option><option>Barbe</option><option>Couleur / patine</option><option>Mèches, balayage</option><option>Décoloration</option><option>Lissage Ybera</option><option>Soin Redken</option><option>Coupe enfant</option></select></label>
+<label class="block"><span class="text-sm text-sand/70">Jour souhaité</span><input name="date" type="date" class="fld"></label>
+<label class="block sm:col-span-2"><span class="text-sm text-sand/70">Votre message</span><textarea name="msg" rows="3" class="fld resize-none" placeholder="Longueur, couleur actuelle, envie…"></textarea></label>
+<div class="sm:col-span-2 flex flex-col sm:flex-row sm:items-center gap-5 pt-2">
+<button class="btn btn-l">Envoyer ma demande</button>
+<p id="fmsg" class="text-sm text-sand/80" role="status" aria-live="polite"></p>
+</div></form>
+</div>
+</section>
+</main>
+
+<footer class="border-t border-sand/15 py-16">
+<div class="max-w-[1500px] mx-auto px-5 md:px-10 grid md:grid-cols-12 gap-10">
+<div class="md:col-span-5"><p class="font-display text-5xl">Design Room</p><p class="mt-4 text-sand/70 max-w-sm">L'élégance sur mesure, au cœur de Metz. Coiffure, couleur, soins et barbier.</p></div>
+<div class="md:col-span-3 text-sand/80 space-y-2"><p>1-3 rue Fabert<br>57000 Metz</p><a href="tel:+33387188325" class="block hover:text-white">03 87 18 83 25</a></div>
+<nav class="md:col-span-4 grid grid-cols-2 gap-2 text-sand/80" aria-label="Liens du pied de page"><a href="#salon" class="hover:text-white">Le salon</a><a href="#prestations" class="hover:text-white">Prestations</a><a href="#galerie" class="hover:text-white">Réalisations</a><a href="#infos" class="hover:text-white">Infos pratiques</a><a href="https://www.instagram.com/designroom_metz/" target="_blank" rel="noopener" class="hover:text-white">Instagram</a><a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="hover:text-white">Planity</a></nav>
+<div class="md:col-span-12 border-t border-sand/10 pt-6 flex flex-col md:flex-row justify-between gap-3 text-xs text-sand/55">
+<p>© <span id="yr"></span> DESIGN ROOM SARL — SIREN 529 540 353</p>
+<p>Photos : Google Maps — Design Room, Amelia Wolff, Isabelle artaud, Ilona Kirste · Photos : Unsplash</p>
+</div></div>
+</footer>
+
+<div id="lb" class="hidden fixed inset-0 z-50 bg-ink/95 items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Agrandissement de la photo">
+<img id="lbimg" src="" alt="" class="max-h-[86vh] max-w-full object-contain">
+<button id="lbx" class="absolute top-5 right-5 w-12 h-12 border border-sand/40 text-2xl" aria-label="Fermer">×</button>
+<button id="lbp" class="absolute left-3 md:left-8 top-1/2 -translate-y-1/2 w-12 h-12 border border-sand/40" aria-label="Photo précédente"><svg class="mx-auto" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button id="lbn" class="absolute right-3 md:right-8 top-1/2 -translate-y-1/2 w-12 h-12 border border-sand/40" aria-label="Photo suivante"><svg class="mx-auto" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+
+<button id="cbtn" class="fixed bottom-5 right-5 z-50 w-16 h-16 rounded-full bg-sand text-ink flex items-center justify-center shadow-2xl" aria-label="Ouvrir l'assistant virtuel" aria-expanded="false" aria-controls="cwin">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></button>
+<div id="cwin" class="hidden fixed z-50 inset-0 sm:inset-auto sm:bottom-24 sm:right-5 sm:w-[380px] sm:h-[560px] bg-coal sm:border sm:border-sand/20 flex-col shadow-2xl" role="dialog" aria-label="Assistant virtuel Design Room">
+<div class="flex items-center justify-between px-5 py-4 bg-ink border-b border-sand/15">
+<div><p class="font-display text-2xl leading-none">Design Room</p><p class="text-xs text-sand/65 mt-1">Assistant virtuel</p></div>
+<button id="cx" class="w-10 h-10 text-2xl" aria-label="Fermer l'assistant">×</button></div>
+<div id="clog" class="flex-1 overflow-y-auto p-4 space-y-3 text-sm" aria-live="polite"></div>
+<div id="cq" class="px-4 pb-3 flex flex-wrap gap-2"></div>
+<form id="cf" class="flex border-t border-sand/15"><label for="ci" class="sr-only">Votre question</label><input id="ci" class="flex-1 bg-transparent px-4 py-4 text-sm placeholder:text-sand/50 focus:outline-none" placeholder="Posez votre question…" autocomplete="off"><button class="px-5 text-sm font-semibold">Envoyer</button></form>
+<p class="text-[10px] text-center text-sand/45 py-2 bg-ink">Assistant propulsé par Elaria</p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),PL='https://www.planity.com/design-room-57000-metz',TEL='<a class="underline" href="tel:+33387188325">03 87 18 83 25</a>';
+const U='https://images.unsplash.com/photo-',Q='?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080',G='https://lh3.googleusercontent.com/grass-cs/',S='https://eloisimbissa-create.github.io/elaria-maquettes-2/photos/metz-6/social-';
+const svc=[
+{t:'Coupes, barbe & enfants',img:U+'1605497788044-5a32c7078486'+Q,alt:'Coiffeur réalisant un brushing homme',d:'Coupe femme, coupe homme et taille de barbe : les tarifs détaillés et les créneaux sont consultables sur Planity. Les plus jeunes ont leur propre carte.',i:[['Coupes femme, homme & barbe','Tarifs et disponibilités en ligne','Sur Planity'],['Coupe enfant — de 3 ans','30 min, sans shampooing','dès 17 €'],['Coupe enfant — jusqu\'à 10 ans','30 min','23 € à 35 €'],['Coupe enfant avec brushing','6 à 10 ans · 45 min','40 € à 50 €']]},
+{t:'Diagnostic & soin',img:U+'1560869713-7d0a29430803'+Q,alt:'Outils de coiffage professionnels',d:'Le point de départ de toute transformation, et un soin réparateur à associer à votre coupe ou brushing.',i:[['Consultation préalable / diagnostic','20 min · nécessaire pour un changement technique ou une première visite · acompte de 50 % possible','15 €'],['Soin profond Acidic Bonding Concentrate REDKEN','À compléter avec un forfait coupe ou brushing','17 € à 31 €']]},
+{t:'Couleur & mèches',img:U+'1634449571010-02389ed0f9b0'+Q,alt:'Coiffeuse travaillant la chevelure d\'une cliente',d:'Racines, reflets, balayage ou blond polaire : chaque couleur est préparée après diagnostic et se réserve par téléphone.',i:[['Couleur racine','1 h 05 · par téléphone','dès 45 €'],['Patine','35 min · par téléphone','dès 11 €'],['Mèches — balayage, ombré, babylight…','Plusieurs techniques · par téléphone','Sur devis'],['Décoloration','2 h · par téléphone','dès 80 €']]},
+{t:'Lissages Ybera',img:U+'1580618672591-eb180b1a973f'+Q,alt:'Brushing à la brosse ronde en salon',d:'Deux protocoles selon la nature du cheveu, pour une chevelure disciplinée et brillante. Sur rendez-vous téléphonique.',i:[['Lissage Fashion Ybera','Cheveux blonds, décolorés, méchés ou sensibilisés · 30 min · par téléphone','150 € à 300 €'],['Lissage Discovery Ybera','Cheveux épais, crépus, frisés ou ondulés · 1 h · par téléphone','200 € à 350 €']]}];
+$('#svc').innerHTML=svc.map((g,k)=>`<article class="grid md:grid-cols-12 gap-8 md:gap-12"><div class="md:col-span-4 ${k%2?'md:order-2':''}"><div class="ph aspect-[4/5]"><img src="${g.img}" alt="${g.alt}" loading="lazy" class="w-full h-full object-cover"></div></div><div class="md:col-span-8 ${k%2?'md:order-1':''}"><h3 class="font-display text-4xl md:text-5xl">${g.t}</h3><p class="mt-4 text-ink/70 max-w-xl leading-relaxed">${g.d}</p><ul class="mt-8 border-t border-ink/20">${g.i.map(r=>`<li class="py-5 border-b border-ink/20 grid grid-cols-[1fr_auto] gap-x-6 gap-y-1"><span class="font-semibold text-[1.05rem]">${r[0]}</span><span class="font-display text-2xl whitespace-nowrap text-right row-span-2">${r[2]}</span><span class="text-sm text-ink/65">${r[1]}</span></li>`).join('')}</ul></div></article>`).join('');
+const gal=[S+'2.jpg',S+'3.jpg',S+'4.jpg',S+'5.jpg',S+'6.jpg',S+'7.jpg',G+'AABkmLfxl1cWq1ikTZyn0jApzn8Wq9hYTEXiv7B2CW_Tcqn4BCFhVfQojl2-K6gnry8yhRgUTj9HOtm8xoO1OVE-j7c2k-NrUrdzKH2daepWEcb1wsUR0taV2HiNr9RkbWWKhtSzwi7N4w=s4800-w1600',G+'AABkmLdeABB1IOCYQU6PBEdbWd-R1lJDX36m59mAN6vvmx7YLIh1pEwT0lOTn1mckfLYbr5QpAzi_3qk9fJCT2_CBBZzIiuCkksH8gwBWjxWrdNAci09_TZ8oGd8BBDE-wLd2otrgD6v=s4800-w1600',G+'AABkmLcfpkgpcAoswaLC4lYCU6ocbZJBuJtHg3Q5elOKFIsH638nlN85HYSxb1vAH8-fkJ6e31cC8hq8bPkUGab1gBMJu72nnIdjXBkaQ_A0QN4hJTmf-F1eVFGR3klWV2sNkxS5YiTmg43YyNFh=s4800-w1600'];
+const sp=['row-span-2','','md:col-span-2','row-span-2','','','col-span-2 md:col-span-1 row-span-1','md:col-span-2 row-span-2',''];
+const alts=['Réalisation coupe et coiffage Design Room','Couleur réalisée au salon Design Room','Travail de mèches Design Room','Coiffure femme réalisée rue Fabert','Réalisation Design Room Metz','Coupe réalisée chez Design Room','Le salon Design Room à Metz','Intérieur noir mat de Design Room','Espace du salon Design Room'];
+$('#gal').innerHTML=gal.map((u,i)=>`<button class="gi ph relative group ${sp[i]}" data-i="${i}" aria-label="Agrandir : ${alts[i]}"><img src="${u}" alt="${alts[i]}" loading="lazy" class="w-full h-full object-cover group-hover:brightness-110"><span class="absolute inset-0 bg-ink/0 group-hover:bg-ink/25 transition duration-500"></span></button>`).join('');
+const H=[['Lundi','09:00 – 17:00'],['Mardi','08:30 – 18:30'],['Mercredi','08:30 – 18:30'],['Jeudi','08:30 – 19:45'],['Vendredi','08:30 – 18:30'],['Samedi','09:00 – 18:00'],['Dimanche','Fermé']],td=(new Date().getDay()+6)%7;
+$('#hrs').innerHTML=H.map((h,i)=>`<tr class="border-b border-sand/10 ${i==td?'text-white font-semibold':'text-sand/80'}"><td class="py-2">${h[0]}${i==td?' · aujourd\'hui':''}</td><td class="py-2 text-right">${h[1]}</td></tr>`).join('');
+$('#yr').textContent=new Date().getFullYear();
+const hd=$('#hd'),onS=()=>hd.classList.toggle('scrolled',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+const mm=$('#mm'),bg=$('#burger');
+const tm=o=>{mm.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);mm.setAttribute('aria-hidden',!o);document.body.style.overflow=o?'hidden':'';const s=bg.children;s[0].style.transform=o?'translateY(3.5px) rotate(45deg)':'';s[1].style.transform=o?'translateY(-3.5px) rotate(-45deg)':''};
+bg.onclick=()=>tm(!mm.classList.contains('open'));mm.querySelectorAll('a').forEach(a=>a.onclick=()=>tm(false));
+const lb=$('#lb'),li=$('#lbimg');let cur=0;
+const show=i=>{cur=(i+gal.length)%gal.length;li.src=gal[cur];li.alt=alts[cur]};
+const ol=o=>{lb.classList.toggle('hidden',!o);lb.classList.toggle('flex',o);if(o)$('#lbx').focus()};
+document.querySelectorAll('.gi').forEach(b=>b.onclick=()=>{show(+b.dataset.i);ol(true)});
+$('#lbx').onclick=()=>ol(false);$('#lbp').onclick=()=>show(cur-1);$('#lbn').onclick=()=>show(cur+1);
+lb.onclick=e=>{if(e.target===lb)ol(false)};
+addEventListener('keydown',e=>{if(lb.classList.contains('hidden'))return;if(e.key==='Escape')ol(false);if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+$('#form').onsubmit=e=>{e.preventDefault();const f=e.target;if(!f.nom.value.trim()||!f.tel.value.trim()){$('#fmsg').textContent='Merci d\'indiquer votre nom et votre téléphone.';return}$('#fmsg').textContent='Merci '+f.nom.value.trim()+', votre demande est bien partie. Le salon vous rappelle rapidement.';f.reset()};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(window.gsap&&!rm){gsap.registerPlugin(ScrollTrigger);
+gsap.timeline({defaults:{ease:'power4.out'}}).from('#heroimg',{scale:1.15,duration:2}).from('.h-line',{yPercent:110,duration:1.2,stagger:.12},.2).from('.h-fade',{y:30,opacity:0,duration:1,stagger:.15},.7);
+gsap.to('#heroimg',{yPercent:12,ease:'none',scrollTrigger:{trigger:'#heroimg',start:'top top',end:'bottom top',scrub:true}});
+gsap.fromTo('#band',{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:'#band',start:'top bottom',end:'bottom top',scrub:true}});
+gsap.from('.ab',{y:60,opacity:0,duration:1.2,stagger:.15,ease:'power3.out',scrollTrigger:{trigger:'#salon',start:'top 70%',once:true}});
+gsap.from('.gi',{y:40,opacity:0,duration:.9,stagger:.07,ease:'power3.out',scrollTrigger:{trigger:'#gal',start:'top 80%',once:true}});}
+const cb=$('#cbtn'),cw=$('#cwin'),log=$('#clog');let started=0;
+const oc=o=>{cw.classList.toggle('hidden',!o);cw.classList.toggle('flex',o);cb.setAttribute('aria-expanded',o);if(o){if(!started){started=1;bot('Bonjour et bienvenue chez Design Room, rue Fabert à Metz. Je peux vous renseigner sur nos prestations, nos horaires ou la prise de rendez-vous.')}$('#ci').focus()}};
+cb.onclick=()=>oc(cw.classList.contains('hidden'));$('#cx').onclick=()=>oc(false);
+const msg=(t,me)=>{const d=document.createElement('div');d.className=me?'ml-auto max-w-[80%] bg-sand text-ink px-4 py-2.5':'max-w-[85%] bg-ash px-4 py-2.5 leading-relaxed';d.innerHTML=t;log.appendChild(d);log.scrollTop=log.scrollHeight;return d};
+const bot=t=>{const w=msg('<span class="text-sand/60">Assistant en train d\'écrire…</span>');setTimeout(()=>{w.innerHTML=t;log.scrollTop=log.scrollHeight},800)};
+const A={
+presta:'Nous proposons coupes femme, homme et enfant, barbe, couleur racine, patine, mèches (balayage, ombré, babylight), décoloration, soin profond REDKEN et lissages Ybera. Une consultation diagnostic (20 min, 15 €) précède tout changement technique.',
+horaires:'Lundi 09:00–17:00<br>Mardi et mercredi 08:30–18:30<br>Jeudi 08:30–19:45<br>Vendredi 08:30–18:30<br>Samedi 09:00–18:00<br>Dimanche : fermé',
+rdv:`Réservez 24h/24 sur <a class="underline" href="${PL}" target="_blank" rel="noopener">Planity</a>. Couleurs, mèches, décoloration et lissages ne se réservent pas en ligne : appelez le ${TEL}.`,
+adresse:'Nous sommes au 1-3 rue Fabert, 57000 Metz, dans la vieille ville, près de l\'Hôtel de Ville. <a class="underline" href="#infos">Voir la carte</a>',
+tarifs:'Quelques repères : consultation 15 €, coupe enfant dès 17 €, couleur racine dès 45 €, patine dès 11 €, décoloration dès 80 €, soin REDKEN 17 € à 31 €, lissages Ybera de 150 € à 350 €. Mèches sur devis. Coupes adultes et barbe : tarifs sur <a class="underline" href="'+PL+'" target="_blank" rel="noopener">Planity</a>.',
+tel:'Vous pouvez joindre le salon au '+TEL+'.'};
+const qs=[['Prestations','presta'],['Horaires','horaires'],['Prendre rendez-vous','rdv'],['Adresse & accès','adresse'],['Tarifs','tarifs']];
+$('#cq').innerHTML=qs.map(q=>`<button data-k="${q[1]}" class="border border-sand/35 px-3 py-1.5 text-xs hover:bg-sand hover:text-ink transition">${q[0]}</button>`).join('');
+$('#cq').onclick=e=>{const k=e.target.dataset.k;if(!k)return;msg(e.target.textContent,1);bot(A[k])};
+const kw=[[/horaire|heure|ouvert|ferm|dimanche|samedi|lundi/,'horaires'],[/prix|tarif|co[uû]t|combien|€/,'tarifs'],[/rdv|rendez|r[ée]serv|planity|dispo/,'rdv'],[/adresse|o[uù] |acc[eè]s|plan|venir|parking|fabert/,'adresse'],[/t[ée]l|appel|num[ée]ro|joindre/,'tel'],[/presta|service|coupe|couleur|m[eè]che|balayage|lissage|barbe|soin|enfant|d[ée]co/,'presta']];
+$('#cf').onsubmit=e=>{e.preventDefault();const v=$('#ci').value.trim();if(!v)return;msg(v.replace(/</g,'&lt;'),1);$('#ci').value='';const l=v.toLowerCase(),m=kw.find(x=>x[0].test(l));bot(m?A[m[1]]:'Je n\'ai pas cette information. Le plus simple est d\'appeler le salon au '+TEL+', l\'équipe vous répondra avec plaisir.')};
+</script>
+<a href="https://elaria.fr" target="_blank" rel="noopener" style="position:fixed;left:16px;bottom:16px;z-index:99999;font:500 12px/1 system-ui,-apple-system,sans-serif;background:rgba(17,17,17,.85);color:#fff;padding:10px 14px;border-radius:999px;text-decoration:none;backdrop-filter:blur(6px);letter-spacing:.02em">Maquette conçue par Elaria</a>
+<script>(function(){function hid(e){var c=getComputedStyle(e);return (c.opacity==='0'||c.visibility==='hidden')&&c.position!=='absolute'&&c.position!=='fixed';}function show(e){e.style.setProperty('opacity','1','important');e.style.setProperty('visibility','visible','important');e.style.setProperty('transform','none','important');}var skip='[role=dialog],[aria-modal],[class*=chat],[id*=chat],[class*=lightbox],[id*=lightbox],[class*=loader],[id*=loader],[class*=menu],[id*=menu],[class*=modal],[id*=modal]';var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var e=en.target;io.unobserve(e);setTimeout(function(){if(hid(e))show(e);},1500);}});});function scan(){document.querySelectorAll('body *').forEach(function(e){if(e.closest(skip))return;if(hid(e)&&!(e.parentElement&&hid(e.parentElement)))io.observe(e);});}window.addEventListener('load',function(){setTimeout(scan,800);setTimeout(scan,4000);});document.querySelectorAll('img').forEach(function(i){function bad(){i.style.opacity='0';}if(i.complete&&i.naturalWidth===0)bad();else i.addEventListener('error',bad);});})();</script>
+</body></html>
