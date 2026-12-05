@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madom tattoos — Studio de tatouage à Metz · Création, reproduction & cover</title>
+<meta name="description" content="Madom tattoos, studio de tatouage au 21 b Rue de la Fontaine à Metz : créations sur-mesure, reproductions, covers et réparations. Noté 5/5 sur Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,300;1,9..144,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#0e0d0c',coal:'#171513',ash:'#24211e',bone:'#ede6d8',mist:'#b9b0a2',blood:'#a83226',brass:'#c8a36a'},fontFamily:{display:['Fraunces','serif'],sans:['Manrope','sans-serif']}}}}
+</script>
+<style>
+html{scroll-behavior:smooth}
+section{scroll-margin-top:80px}
+body{background:#0e0d0c;color:#ede6d8;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*:focus-visible{outline:2px solid #c8a36a;outline-offset:3px;border-radius:4px}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.w>span{display:inline-block}
+.kb{animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.18)}to{transform:scale(1.02)}}
+.ring::before{content:"";position:absolute;inset:0;border-radius:9999px;border:2px solid #c8a36a;animation:ring 2.2s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.7);opacity:0}}
+.scrolldot{animation:sd 2s ease-in-out infinite}
+@keyframes sd{0%{transform:translateY(0)}60%{transform:translateY(14px)}100%{transform:translateY(0)}}
+.dot{animation:db 1s infinite}.dot:nth-child(2){animation-delay:.15s}.dot:nth-child(3){animation-delay:.3s}
+@keyframes db{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-5px)}}
+.hdr.on{background:rgba(14,13,12,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:rgba(237,230,216,.08)}
+.field{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(237,230,216,.25);padding:.8rem 0;color:#ede6d8;transition:border-color .3s}
+.field:focus{outline:none;border-color:#c8a36a}
+.field option{background:#171513}
+.map{filter:grayscale(1) invert(.9) contrast(.9)}
+.chatlog::-webkit-scrollbar{width:4px}.chatlog::-webkit-scrollbar-thumb{background:#3a352f;border-radius:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.kb,.ring::before,.scrolldot,.dot{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body class="font-sans overflow-x-hidden">
+
+<div id="loader" class="fixed inset-0 z-[70] bg-ink flex items-center justify-center" aria-hidden="true">
+  <div class="text-center">
+    <div class="w"><span id="ldtxt" class="font-display italic text-4xl sm:text-5xl text-bone">Madom</span></div>
+    <div class="mt-4 h-px w-40 bg-ash mx-auto overflow-hidden"><div id="ldbar" class="h-full bg-brass origin-left"></div></div>
+  </div>
+</div>
+
+<header id="hdr" class="hdr fixed top-0 inset-x-0 z-50 border-b border-transparent transition-all duration-500">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+    <a href="#accueil" class="flex items-baseline gap-2" aria-label="Madom tattoos, retour à l'accueil">
+      <span class="font-display text-2xl tracking-tight">Madom</span><span class="text-[10px] uppercase tracking-[.35em] text-brass">tattoos</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-9 text-sm text-mist" aria-label="Navigation principale">
+      <a href="#studio" class="hover:text-bone transition">Le studio</a>
+      <a href="#prestations" class="hover:text-bone transition">Prestations</a>
+      <a href="#galerie" class="hover:text-bone transition">Univers</a>
+      <a href="#avis" class="hover:text-bone transition">Avis</a>
+      <a href="#infos" class="hover:text-bone transition">Infos</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#contact" data-magnetic class="hidden sm:inline-flex items-center gap-2 bg-bone text-ink text-sm font-semibold px-5 py-3 rounded-full hover:bg-brass transition">Parler de mon projet</a>
+      <button id="burger" class="lg:hidden w-11 h-11 rounded-full border border-bone/20 flex flex-col items-center justify-center gap-1.5" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mnav">
+        <span class="b1 block w-5 h-px bg-bone transition"></span><span class="b2 block w-5 h-px bg-bone transition"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div id="mnav" class="hidden fixed inset-0 z-40 bg-ink flex-col justify-center px-8">
+  <nav class="flex flex-col gap-5" aria-label="Navigation mobile">
+    <a href="#studio" class="ml font-display text-4xl">Le studio</a>
+    <a href="#prestations" class="ml font-display text-4xl">Prestations</a>
+    <a href="#galerie" class="ml font-display text-4xl">Univers</a>
+    <a href="#avis" class="ml font-display text-4xl">Avis</a>
+    <a href="#infos" class="ml font-display text-4xl">Infos pratiques</a>
+    <a href="#contact" class="ml font-display text-4xl italic text-brass">Votre projet</a>
+  </nav>
+  <a href="tel:+33983532779" class="ml mt-10 text-mist">09 83 53 27 79</a>
+</div>
+
+<main>
+<section id="accueil" class="relative h-[100svh] min-h-[600px] overflow-hidden flex items-end">
+  <div class="absolute inset-0" data-speed="18">
+    <img src="https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE3MjIwfDB8MXxzZWFyY2h8MXx8dGF0dG9vJTIwc3R1ZGlvfGVufDF8fHx8MTc5NjQ1MjMyNXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Tatoueur au travail, machine à la main, sur la peau d'un client" class="kb w-full h-[115%] object-cover">
+  </div>
+  <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 to-ink/30"></div>
+  <div class="absolute inset-0 bg-gradient-to-r from-ink/80 to-transparent"></div>
+  <div class="relative max-w-7xl mx-auto w-full px-5 sm:px-8 pb-24 sm:pb-28">
+    <p class="hk text-[11px] sm:text-xs uppercase tracking-[.35em] text-brass mb-6">Studio de tatouage · Metz · Depuis 2015</p>
+    <h1 class="font-display font-light text-[13vw] sm:text-7xl lg:text-[7.5rem] leading-[.95] tracking-tight max-w-5xl">
+      <span class="w"><span>L'encre</span></span> <span class="w"><span>qui</span></span> <span class="w"><span>vous</span></span><br><span class="w"><span class="italic text-brass">ressemble.</span></span>
+    </h1>
+    <div class="mt-8 flex flex-col lg:flex-row lg:items-end gap-8 lg:gap-16">
+      <p class="hk max-w-xl text-mist text-base sm:text-lg leading-relaxed">Créations sur-mesure, reproductions fidèles, covers et réparations : chez Madom tattoos, chaque pièce se dessine avec vous, dans une ambiance détendue et en toute confiance.</p>
+      <div class="hk flex flex-wrap gap-3">
+        <a href="#contact" data-magnetic class="inline-flex items-center gap-3 bg-blood text-bone font-semibold px-7 py-4 rounded-full hover:bg-bone hover:text-ink transition">Parler de mon projet <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:+33983532779" data-magnetic class="inline-flex items-center gap-3 border border-bone/30 px-7 py-4 rounded-full hover:border-brass hover:text-brass transition"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>09 83 53 27 79</a>
+      </div>
+    </div>
+  </div>
+  <div class="hk absolute right-5 sm:right-8 bottom-24 sm:bottom-28 hidden md:flex flex-col items-center gap-3 text-[10px] uppercase tracking-[.3em] text-mist">
+    <span class="flex text-brass" aria-hidden="true">★★★★★</span><span>5,0 · 116 avis Google</span>
+  </div>
+  <a href="#studio" class="absolute left-1/2 -translate-x-1/2 bottom-6 flex flex-col items-center gap-2 text-[10px] uppercase tracking-[.3em] text-mist" aria-label="Défiler vers le studio">
+    <span class="w-6 h-10 rounded-full border border-bone/30 flex justify-center pt-2"><span class="scrolldot w-1 h-2 bg-brass rounded-full"></span></span>
+  </a>
+</section>
+
+<section id="studio" class="py-24 sm:py-36">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-14 lg:gap-10 items-center">
+    <div class="lg:col-span-6 relative pb-16 sm:pb-24" data-reveal>
+      <div class="overflow-hidden rounded-sm aspect-[4/5] w-[85%]">
+        <img src="https://images.unsplash.com/photo-1542744383-8c330d91f4b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE3MjIwfDB8MXxzZWFyY2h8MTF8fHRhdHRvbyUyMHN0dWRpb3xlbnwxfHx8fDE3OTY0NTIzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Tatoueuse tenant une machine à tatouer" loading="lazy" data-speed="-8" class="w-full h-[115%] object-cover">
+      </div>
+      <div class="absolute right-0 bottom-0 w-[50%] aspect-square overflow-hidden rounded-sm border-[6px] border-ink shadow-2xl">
+        <img src="https://images.unsplash.com/photo-1624918959325-4ab1f51306d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE3MjIwfDB8MXxzZWFyY2h8MTV8fHRhdHRvbyUyMHN0dWRpb3xlbnwxfHx8fDE3OTY0NTIzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Table noire près d'une fenêtre dans un atelier lumineux" loading="lazy" class="w-full h-full object-cover">
+      </div>
+      <span class="absolute -left-2 top-6 [writing-mode:vertical-rl] rotate-180 text-[10px] uppercase tracking-[.4em] text-mist">Rue de la Fontaine — Metz</span>
+    </div>
+    <div class="lg:col-span-5 lg:col-start-8">
+      <p class="text-xs uppercase tracking-[.35em] text-brass mb-6" data-reveal>01 — Le studio</p>
+      <h2 class="font-display font-light text-4xl sm:text-6xl leading-[1.02] tracking-tight" data-reveal>Un espace de création, <em class="text-brass">pas une usine à motifs.</em></h2>
+      <p class="mt-8 text-mist leading-relaxed text-lg" data-reveal>Madom tattoos est un espace de création et de reproduction installé au cœur de Metz. Ici, on prend le temps : comprendre votre histoire, affiner l'idée, trouver l'emplacement juste, puis tracer chaque ligne avec précision.</p>
+      <p class="mt-5 text-mist leading-relaxed" data-reveal>Accueil chaleureux, musique en fond, échanges sincères : l'atelier est pensé pour que vous vous sentiez à l'aise, que ce soit votre premier tatouage ou la suite d'un projet de longue date.</p>
+      <div class="mt-10 grid grid-cols-3 gap-4 border-t border-bone/10 pt-8" data-stagger>
+        <div><p class="font-display text-2xl italic">Écoute</p><p class="text-xs text-mist mt-1">Votre idée, au centre</p></div>
+        <div><p class="font-display text-2xl italic">Précision</p><p class="text-xs text-mist mt-1">Un trait maîtrisé</p></div>
+        <div><p class="font-display text-2xl italic">Confiance</p><p class="text-xs text-mist mt-1">En toute sérénité</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="prestations" class="py-24 sm:py-32 bg-coal">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+      <div>
+        <p class="text-xs uppercase tracking-[.35em] text-brass mb-6" data-reveal>02 — Prestations</p>
+        <h2 class="font-display font-light text-4xl sm:text-6xl tracking-tight leading-[1.02]" data-reveal>Ce que nous<br><em class="text-brass">tatouons pour vous.</em></h2>
+      </div>
+      <p class="max-w-sm text-mist" data-reveal>Chaque projet est unique : le tarif est établi sur devis, selon la taille, l'emplacement et la complexité du motif.</p>
+    </div>
+    <div id="svc" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5" data-stagger></div>
+    <div class="mt-12 flex flex-wrap items-center gap-4" data-reveal>
+      <a href="#contact" data-magnetic class="inline-flex items-center gap-3 bg-bone text-ink font-semibold px-7 py-4 rounded-full hover:bg-brass transition">Demander un devis</a>
+      <span class="text-sm text-mist">ou appelez le <a href="tel:+33983532779" class="text-bone underline decoration-brass underline-offset-4">09 83 53 27 79</a></span>
+    </div>
+  </div>
+</section>
+
+<section class="relative h-[70vh] min-h-[420px] overflow-hidden flex items-center" aria-label="Notre engagement">
+  <div class="absolute inset-0 -top-[15%] h-[130%]" data-speed="-22">
+    <img src="https://images.unsplash.com/photo-1760877611905-0f885a3ce551?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE3MjIwfDB8MXxzZWFyY2h8MTR8fHRhdHRvbyUyMHN0dWRpb3xlbnwxfHx8fDE3OTY0NTIzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Façade de salon de tatouage avec enseigne ornementée" loading="lazy" class="w-full h-full object-cover">
+  </div>
+  <div class="absolute inset-0 bg-ink/70"></div>
+  <div class="relative max-w-6xl mx-auto px-5 sm:px-8 text-center">
+    <p class="font-display font-light text-4xl sm:text-6xl lg:text-7xl leading-[1.05]" data-reveal>Création. <em class="text-brass">Précision.</em> Confiance.</p>
+    <p class="mt-6 text-mist uppercase tracking-[.35em] text-xs" data-reveal>Trois mots, une seule exigence</p>
+  </div>
+</section>
+
+<section id="galerie" class="py-24 sm:py-32">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+      <div>
+        <p class="text-xs uppercase tracking-[.35em] text-brass mb-6" data-reveal>03 — Univers</p>
+        <h2 class="font-display font-light text-4xl sm:text-6xl tracking-tight leading-[1.02]" data-reveal>L'encre, la peau,<br><em class="text-brass">l'atelier.</em></h2>
+      </div>
+      <p class="max-w-sm text-mist" data-reveal>Une immersion dans l'univers du tatouage tel que nous l'aimons. Cliquez pour agrandir.</p>
+    </div>
+    <div id="gal" class="grid grid-cols-2 md:grid-cols-4 auto-rows-[170px] sm:auto-rows-[240px] gap-3 sm:gap-4" data-stagger></div>
+  </div>
+</section>
+
+<section id="avis" class="py-24 sm:py-32 bg-bone text-ink">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <p class="text-xs uppercase tracking-[.35em] text-blood mb-6" data-reveal>04 — Ils nous font confiance</p>
+    <div class="grid md:grid-cols-3 gap-10 border-b border-ink/15 pb-16" data-stagger>
+      <div><p class="font-display font-light text-7xl sm:text-8xl"><span data-count="5" data-dec="1">5,0</span><span class="text-3xl text-blood">/5</span></p><p class="mt-3 text-sm uppercase tracking-[.2em] text-ink/70">Note moyenne Google</p></div>
+      <div><p class="font-display font-light text-7xl sm:text-8xl"><span data-count="116">116</span></p><p class="mt-3 text-sm uppercase tracking-[.2em] text-ink/70">Avis clients publiés</p></div>
+      <div><p class="font-display font-light text-7xl sm:text-8xl"><span data-count="2015" data-from="1990">2015</span></p><p class="mt-3 text-sm uppercase tracking-[.2em] text-ink/70">Studio ouvert à Metz</p></div>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pt-14" data-stagger>
+      <div><p class="font-display italic text-2xl">Retours unanimes</p><p class="mt-2 text-ink/75 text-sm leading-relaxed">Une note parfaite, saluant l'écoute, le professionnalisme et la qualité du rendu.</p></div>
+      <div><p class="font-display italic text-2xl">Précision artistique</p><p class="mt-2 text-ink/75 text-sm leading-relaxed">Un travail minutieux, des créations personnalisées et un vrai sens du détail.</p></div>
+      <div><p class="font-display italic text-2xl">Mise en confiance</p><p class="mt-2 text-ink/75 text-sm leading-relaxed">Un accueil chaleureux et rassurant, idéal pour un premier tatouage.</p></div>
+      <div><p class="font-display italic text-2xl">Covers & réparations</p><p class="mt-2 text-ink/75 text-sm leading-relaxed">Une seconde vie pour un ancien tatouage que vous n'aimez plus.</p></div>
+    </div>
+    <a href="https://maps.google.com/?cid=7995988691698289902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="mt-14 inline-flex items-center gap-2 font-semibold border-b-2 border-blood pb-1 hover:text-blood transition" data-reveal>Lire les avis sur Google <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+  </div>
+</section>
+
+<section id="infos" class="py-24 sm:py-32">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14">
+    <div>
+      <p class="text-xs uppercase tracking-[.35em] text-brass mb-6" data-reveal>05 — Infos pratiques</p>
+      <h2 class="font-display font-light text-4xl sm:text-6xl tracking-tight leading-[1.02]" data-reveal>Passez nous voir<br><em class="text-brass">rue de la Fontaine.</em></h2>
+      <dl class="mt-12 space-y-7" data-stagger>
+        <div class="flex gap-5"><dt class="w-10 h-10 shrink-0 rounded-full border border-bone/15 flex items-center justify-center text-brass"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-label="Adresse"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></dt><dd><p class="text-lg">21 b Rue de la Fontaine</p><p class="text-mist">57000 Metz</p></dd></div>
+        <div class="flex gap-5"><dt class="w-10 h-10 shrink-0 rounded-full border border-bone/15 flex items-center justify-center text-brass"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-label="Téléphone"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></dt><dd><a href="tel:+33983532779" class="text-lg hover:text-brass transition">09 83 53 27 79</a><p class="text-mist">Appels aux heures d'ouverture</p></dd></div>
+        <div class="flex gap-5"><dt class="w-10 h-10 shrink-0 rounded-full border border-bone/15 flex items-center justify-center text-brass"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-label="Email"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></dt><dd><a href="mailto:madomtattoos@yahoo.fr" class="text-lg hover:text-brass transition break-all">madomtattoos@yahoo.fr</a></dd></div>
+        <div class="flex gap-5"><dt class="w-10 h-10 shrink-0 rounded-full border border-bone/15 flex items-center justify-center text-brass"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-label="Horaires"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></dt><dd class="w-full max-w-sm">
+          <ul class="text-sm divide-y divide-bone/10">
+            <li class="flex justify-between py-2"><span>Lundi</span><span class="text-mist">Fermé</span></li>
+            <li class="flex justify-between py-2"><span>Mardi — Samedi</span><span>15h00 – 19h00</span></li>
+            <li class="flex justify-between py-2"><span>Dimanche</span><span class="text-mist">Fermé</span></li>
+          </ul></dd></div>
+      </dl>
+      <div class="mt-10 flex gap-3" data-reveal>
+        <a href="https://www.facebook.com/Madomtattoos-488241991356962/?ref=bookmarks" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border border-bone/20 px-5 py-3 rounded-full text-sm hover:border-brass hover:text-brass transition"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.5c0-.8.2-1.5 1.5-1.5H17V2h-2.6C11.6 2 11 3.8 11 6v2H9v3h2v11h3V11h2.4l.6-3z"/></svg>Facebook</a>
+        <a href="https://maps.google.com/?cid=7995988691698289902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border border-bone/20 px-5 py-3 rounded-full text-sm hover:border-brass hover:text-brass transition">Itinéraire</a>
+      </div>
+    </div>
+    <div class="min-h-[380px] lg:min-h-full rounded-sm overflow-hidden border border-bone/10" data-reveal>
+      <iframe title="Carte : Madom tattoos, 21 b Rue de la Fontaine, Metz" src="https://www.google.com/maps?q=21%20b%20Rue%20de%20la%20Fontaine%2C%2057000%20Metz&output=embed" class="map w-full h-full min-h-[380px]" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="relative py-24 sm:py-32 overflow-hidden">
+  <img src="https://images.unsplash.com/photo-1687704487660-8f4bdf39f75a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE3MjIwfDB8MXxzZWFyY2h8MTN8fHRhdHRvbyUyMHN0dWRpb3xlbnwxfHx8fDE3OTY0NTIzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-ink/85"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-12">
+    <div class="lg:col-span-5">
+      <p class="text-xs uppercase tracking-[.35em] text-brass mb-6" data-reveal>06 — Votre projet</p>
+      <h2 class="font-display font-light text-4xl sm:text-6xl tracking-tight leading-[1.02]" data-reveal>Racontez-nous<br><em class="text-brass">ce que vous imaginez.</em></h2>
+      <p class="mt-8 text-mist leading-relaxed" data-reveal>Une idée précise, une simple envie ou un ancien tatouage à couvrir : décrivez votre projet, nous revenons vers vous pour en discuter et établir un devis.</p>
+      <p class="mt-6 text-sm text-mist" data-reveal>Vous préférez parler de vive voix ? <a href="tel:+33983532779" class="text-bone underline decoration-brass underline-offset-4">09 83 53 27 79</a></p>
+    </div>
+    <div class="lg:col-span-6 lg:col-start-7 bg-coal/80 backdrop-blur border border-bone/10 rounded-sm p-6 sm:p-10" data-reveal>
+      <form id="form" class="grid sm:grid-cols-2 gap-x-6 gap-y-5" novalidate>
+        <label class="block"><span class="text-xs uppercase tracking-[.2em] text-mist">Nom</span><input required name="nom" autocomplete="name" class="field" placeholder="Votre nom"></label>
+        <label class="block"><span class="text-xs uppercase tracking-[.2em] text-mist">Téléphone</span><input name="tel" type="tel" autocomplete="tel" class="field" placeholder="06 …"></label>
+        <label class="block sm:col-span-2"><span class="text-xs uppercase tracking-[.2em] text-mist">Email</span><input required name="email" type="email" autocomplete="email" class="field" placeholder="vous@exemple.fr"></label>
+        <label class="block"><span class="text-xs uppercase tracking-[.2em] text-mist">Type de projet</span><select name="type" class="field"><option>Création sur-mesure</option><option>Reproduction</option><option>Cover / réparation</option><option>Premier tatouage</option></select></label>
+        <label class="block"><span class="text-xs uppercase tracking-[.2em] text-mist">Emplacement</span><input name="zone" class="field" placeholder="Avant-bras, dos…"></label>
+        <label class="block sm:col-span-2"><span class="text-xs uppercase tracking-[.2em] text-mist">Votre idée</span><textarea required name="msg" rows="4" class="field resize-none" placeholder="Style, taille approximative, inspirations…"></textarea></label>
+        <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
+          <p class="text-xs text-mist max-w-[16rem]">Vos informations servent uniquement à vous recontacter.</p>
+          <button type="submit" data-magnetic class="inline-flex items-center gap-3 bg-blood text-bone font-semibold px-7 py-4 rounded-full hover:bg-bone hover:text-ink transition">Envoyer ma demande</button>
+        </div>
+      </form>
+      <div id="formok" class="hidden text-center py-12" role="status">
+        <div class="w-14 h-14 mx-auto rounded-full border border-brass flex items-center justify-center text-brass"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></div>
+        <p class="font-display text-3xl mt-6">Merci, c'est bien reçu.</p>
+        <p class="text-mist mt-3">Nous revenons vers vous très vite pour parler de votre projet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-ink border-t border-bone/10 pt-20 pb-10">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <p class="font-display font-light text-[18vw] lg:text-[12rem] leading-none tracking-tighter text-bone/90">Madom<span class="italic text-brass">.</span></p>
+    <div class="mt-12 grid sm:grid-cols-3 gap-8 text-sm text-mist">
+      <div><p class="text-bone mb-2">Studio</p><p>21 b Rue de la Fontaine<br>57000 Metz</p></div>
+      <div><p class="text-bone mb-2">Contact</p><a href="tel:+33983532779" class="block hover:text-brass">09 83 53 27 79</a><a href="mailto:madomtattoos@yahoo.fr" class="block hover:text-brass">madomtattoos@yahoo.fr</a></div>
+      <div><p class="text-bone mb-2">Horaires</p><p>Mardi — samedi, 15h – 19h<br>Lundi & dimanche fermés</p></div>
+    </div>
+    <div class="mt-14 pt-6 border-t border-bone/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-mist">
+      <p>© <span id="yr">2025</span> Madom tattoos — Tatoueur à Metz</p>
+      <p>Photos : Unsplash · Site imaginé par Elaria</p>
+    </div>
+  </div>
+</footer>
+
+<div id="lb" class="hidden fixed inset-0 z-[80] bg-ink/95 items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Agrandissement de l'image">
+  <img id="lbimg" src="" alt="" class="max-h-[85vh] max-w-full object-contain rounded-sm">
+  <button id="lbx" class="absolute top-5 right-5 w-12 h-12 rounded-full border border-bone/30 flex items-center justify-center hover:border-brass" aria-label="Fermer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button id="lbp" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full border border-bone/30 flex items-center justify-center hover:border-brass" aria-label="Image précédente"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 6-6 6 6 6"/></svg></button>
+  <button id="lbn" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full border border-bone/30 flex items-center justify-center hover:border-brass" aria-label="Image suivante"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg></button>
+</div>
+
+<button id="cbtn" class="ring fixed bottom-5 right-5 z-[75] w-16 h-16 rounded-full bg-brass text-ink shadow-2xl flex items-center justify-center hover:scale-105 transition" aria-label="Ouvrir l'assistant virtuel" aria-expanded="false" aria-controls="chat">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.7 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="2.6" stroke-linecap="round"/></svg>
+</button>
+<div id="chat" class="hidden fixed z-[76] inset-0 sm:inset-auto sm:bottom-24 sm:right-5 sm:w-[380px] sm:h-[560px] sm:max-h-[calc(100vh-120px)] bg-coal sm:rounded-2xl border border-bone/10 shadow-2xl flex-col overflow-hidden" role="dialog" aria-label="Assistant virtuel Madom tattoos">
+  <div class="flex items-center gap-3 px-5 py-4 bg-ink border-b border-bone/10">
+    <div class="w-10 h-10 rounded-full bg-brass text-ink font-display text-lg flex items-center justify-center">M</div>
+    <div class="flex-1"><p class="font-semibold leading-tight">Madom tattoos</p><p class="text-xs text-mist flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>Assistant virtuel · en ligne</p></div>
+    <button id="cx" class="w-9 h-9 rounded-full hover:bg-ash flex items-center justify-center" aria-label="Fermer l'assistant"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div id="clog" class="chatlog flex-1 overflow-y-auto p-4 space-y-3 text-sm" aria-live="polite"></div>
+  <div id="cq" class="px-4 pb-2 flex flex-wrap gap-2"></div>
+  <form id="cf" class="flex items-center gap-2 p-3 border-t border-bone/10">
+    <label for="ci" class="sr-only">Votre message</label>
+    <input id="ci" class="flex-1 bg-ash rounded-full px-4 py-2.5 text-sm placeholder:text-mist focus:outline-none focus:ring-2 focus:ring-brass" placeholder="Posez votre question…" autocomplete="off">
+    <button class="w-10 h-10 rounded-full bg-brass text-ink flex items-center justify-center" aria-label="Envoyer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </form>
+  <p class="text-[10px] text-center text-mist pb-2">Assistant propulsé par Elaria</p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+const U='https://images.unsplash.com/photo-',Q='?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080&ixid=';
+const I=(id,x)=>U+id+Q+x;
+const svc=[
+ {t:'Création sur-mesure',d:"Votre idée devient une pièce unique, dessinée pour vous et pensée pour votre corps.",s:I('1565058379802-bbe93b2f703a','M3wxMTE3MjIwfDB8MXxzZWFyY2h8NXx8dGF0dG9vJTIwc3R1ZGlvfGVufDF8fHx8MTc5NjQ1MjMyNXww'),a:'Tatoueur traçant un motif sur un avant-bras'},
+ {t:'Reproduction',d:"Un motif qui vous tient à cœur, reproduit fidèlement avec un trait net et précis.",s:I('1479767574301-a01c78234a0c','M3wxMTE3MjIwfDB8MXxzZWFyY2h8OXx8dGF0dG9vJTIwc3R1ZGlvfGVufDF8fHx8MTc5NjQ1MjMyNXww'),a:'Bras masculin tatoué'},
+ {t:'Cover & réparation',d:"Un ancien tatouage qui ne vous plaît plus ? Nous le transformons ou le restaurons.",s:I('1597852075234-fd721ac361d3','M3wxMTE3MjIwfDB8MXxzZWFyY2h8Mnx8dGF0dG9vJTIwc3R1ZGlvfGVufDF8fHx8MTc5NjQ1MjMyNXww'),a:'Bras droit orné d’un tatouage'},
+ {t:'Premier tatouage',d:"Conseils, explications, rythme adapté : on vous accompagne pas à pas, sans pression.",s:I('1595747644932-abb68f85f419','M3wxMTE3MjIwfDB8MXxzZWFyY2h8OHx8dGF0dG9vJTIwc3R1ZGlvfGVufDF8fHx8MTc5NjQ1MjMyNXww'),a:'Homme en t-shirt noir dans un atelier'}];
+const gal=[
+ {s:I('1605647533135-51b5906087d0','M3wxMTE3MjIwfDB8MXxzZWFyY2h8M3x8dGF0dG9vJTIwc3R1ZGlvfGVufDF8fHx8MTc5NjQ1MjMyNXww'),a:'Bras couvert de tatouages en noir et gris',c:'col-span-2 row-span-2',l:'Noir & gris'},
+ {s:I('1583213261205-63258746ed4c','M3wxMTE3MjIwfDB8MXxzZWFyY2h8NHx8dGF0dG9vJTIwc3R1ZGlvfGVufDF8fHx8MTc5NjQ1MjMyNXww'),a:'Plateau à motif floral bleu et blanc',c:'',l:'Ornement'},
+ {s:I('1501084817091-a4f3d1d19e07','M3wxMTE3MjIwfDB8MXxzZWFyY2h8Nnx8dGF0dG9vJTIwc3R1ZGlvfGVufDF8fHx8MTc5NjQ1MjMyNXww'),a:'Mur peint de couleurs et matériel de peinture',c:'row-span-2',l:'Couleur'},
+ {s:I('1608666599953-b951163495f4','M3wxMTE3MjIwfDB8MXxzZWFyY2h8N3x8dGF0dG9vJTIwc3R1ZGlvfGVufDF8fHx8MTc5NjQ1MjMyNXww'),a:'Homme assis dans un fauteuil en cuir noir',c:'',l:'L’atelier'},
+ {s:I('1724343163782-52276ca2e6c2','M3wxMTE3MjIwfDB8MXxzZWFyY2h8MTJ8fHRhdHRvbyUyMHN0dWRpb3xlbnwxfHx8fDE3OTY0NTIzMjV8MA'),a:'Avant-bras tatoué en gros plan',c:'col-span-2',l:'Détail'},
+ {s:I('1663946179345-41483ed01b41','M3wxMTE3MjIwfDB8MXxzZWFyY2h8MTB8fHRhdHRvbyUyMHN0dWRpb3xlbnwxfHx8fDE3OTY0NTIzMjV8MA'),a:'Enseigne lumineuse sur une façade',c:'col-span-2 md:col-span-2',l:'Ambiance'}];
+const arrow='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+document.getElementById('svc').innerHTML=svc.map((x,i)=>`<article class="group relative bg-ink border border-bone/10 rounded-sm overflow-hidden hover:-translate-y-2 hover:border-brass/50 transition duration-500"><div class="aspect-[4/3] overflow-hidden"><img src="${x.s}" alt="${x.a}" loading="lazy" class="w-full h-full object-cover grayscale-[40%] group-hover:grayscale-0 group-hover:scale-105 transition duration-700"></div><div class="p-6"><div class="flex justify-between items-center text-xs text-brass tracking-[.3em]"><span>0${i+1}</span><span class="text-mist group-hover:text-brass group-hover:rotate-45 transition">${arrow}</span></div><h3 class="font-display text-2xl mt-4">${x.t}</h3><p class="text-mist text-sm mt-3 leading-relaxed">${x.d}</p><p class="mt-5 text-xs uppercase tracking-[.2em] text-bone/80">Sur devis</p></div></article>`).join('');
+document.getElementById('gal').innerHTML=gal.map((x,i)=>`<button type="button" data-i="${i}" class="gi group relative overflow-hidden rounded-sm ${x.c}" aria-label="Agrandir : ${x.a}"><img src="${x.s}" alt="${x.a}" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-[1.2s] ease-out"><span class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent"></span><span class="absolute left-4 bottom-4 text-xs uppercase tracking-[.25em] text-bone">${x.l}</span><span class="absolute right-4 top-4 w-9 h-9 rounded-full bg-bone/90 text-ink flex items-center justify-center scale-75 group-hover:scale-100 transition">${arrow}</span></button>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches,G=typeof gsap!=='undefined';
+const hdr=document.getElementById('hdr');
+const onS=()=>hdr.classList.toggle('on',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+
+const burger=document.getElementById('burger'),mnav=document.getElementById('mnav');
+function menu(open){burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'Fermer le menu':'Ouvrir le menu');
+ burger.querySelector('.b1').style.transform=open?'translateY(3.5px) rotate(45deg)':'';burger.querySelector('.b2').style.transform=open?'translateY(-3.5px) rotate(-45deg)':'';
+ if(open){mnav.classList.remove('hidden');mnav.classList.add('flex');document.body.style.overflow='hidden';if(G&&!rm){gsap.fromTo(mnav,{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)',duration:.6,ease:'power3.inOut'});gsap.from('.ml',{y:30,opacity:0,stagger:.06,delay:.25,duration:.6,ease:'power3.out'})}}
+ else{mnav.classList.add('hidden');mnav.classList.remove('flex');document.body.style.overflow=''}}
+burger.onclick=()=>menu(burger.getAttribute('aria-expanded')!=='true');
+mnav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu(false)));
+
+const ld=document.getElementById('loader');
+function intro(){if(!G||rm)return;gsap.from('.w>span',{yPercent:115,duration:1.1,stagger:.08,ease:'power4.out'});gsap.from('.hk',{y:24,opacity:0,duration:1,stagger:.1,delay:.35,ease:'power3.out'})}
+if(G&&!rm){gsap.timeline({onComplete:()=>{ld.remove();}}).from('#ldtxt',{yPercent:110,duration:.5,ease:'power3.out'}).fromTo('#ldbar',{scaleX:0},{scaleX:1,duration:.4,ease:'power2.inOut'},'-=.2').to(ld,{yPercent:-100,duration:.55,ease:'power4.inOut',onStart:intro});}
+else ld.remove();
+setTimeout(()=>{if(document.body.contains(ld))ld.remove()},2500);
+
+if(G){gsap.registerPlugin(ScrollTrigger);
+ const go=(el,o)=>({scrollTrigger:{trigger:el,start:'top 88%',once:true},...o});
+ const cnt=el=>{const t=+el.dataset.count,d=+(el.dataset.dec||0),f=+(el.dataset.from||0),fmt=v=>v.toFixed(d).replace('.',',');if(rm){el.textContent=fmt(t);return}const o={v:f};gsap.to(o,go(el,{v:t,duration:2,ease:'power2.out',onUpdate:()=>el.textContent=fmt(o.v)}))};
+ if(!rm){
+  document.querySelectorAll('[data-reveal]').forEach(el=>gsap.from(el,go(el,{y:40,opacity:0,duration:1.1,ease:'power3.out'})));
+  document.querySelectorAll('[data-stagger]').forEach(el=>gsap.from(el.children,go(el,{y:50,opacity:0,duration:1,stagger:.1,ease:'power3.out'})));
+  document.querySelectorAll('[data-speed]').forEach(el=>gsap.to(el,{yPercent:+el.dataset.speed*-1,ease:'none',scrollTrigger:{trigger:el.closest('section')||el,start:'top bottom',end:'bottom top',scrub:true}}));
+ }
+ document.querySelectorAll('[data-count]').forEach(cnt);
+}
+if(!rm&&matchMedia('(pointer:fine)').matches){document.querySelectorAll('[data-magnetic]').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('mouseleave',()=>b.style.transform='')})}
+
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbimg');let cur=0,last;
+const show=i=>{cur=(i+gal.length)%gal.length;lbi.src=gal[cur].s;lbi.alt=gal[cur].a;if(G&&!rm)gsap.fromTo(lbi,{scale:.94,opacity:0},{scale:1,opacity:1,duration:.4})};
+const lbOpen=i=>{last=document.activeElement;lb.classList.remove('hidden');lb.classList.add('flex');show(i);document.getElementById('lbx').focus()};
+const lbClose=()=>{lb.classList.add('hidden');lb.classList.remove('flex');last&&last.focus()};
+document.querySelectorAll('.gi').forEach(b=>b.onclick=()=>lbOpen(+b.dataset.i));
+document.getElementById('lbx').onclick=lbClose;document.getElementById('lbp').onclick=()=>show(cur-1);document.getElementById('lbn').onclick=()=>show(cur+1);
+lb.onclick=e=>{if(e.target===lb)lbClose()};
+addEventListener('keydown',e=>{if(!lb.classList.contains('hidden')){if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)}else if(e.key==='Escape'){if(!chat.classList.contains('hidden'))toggleChat(false);if(burger.getAttribute('aria-expanded')==='true')menu(false)}});
+
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(!f.checkValidity()){f.reportValidity();return}f.classList.add('hidden');const ok=document.getElementById('formok');ok.classList.remove('hidden');if(G&&!rm)gsap.from(ok,{y:20,opacity:0,duration:.7})});
+
+const chat=document.getElementById('chat'),cbtn=document.getElementById('cbtn'),clog=document.getElementById('clog'),cq=document.getElementById('cq');
+const TEL='<a href="tel:+33983532779" class="text-brass underline">09 83 53 27 79</a>',MAIL='<a href="mailto:madomtattoos@yahoo.fr" class="text-brass underline">madomtattoos@yahoo.fr</a>';
+const R={
+ presta:`Madom tattoos est un espace de création et de reproduction : créations personnalisées, reproduction de motifs, covers et réparations d'anciens tatouages. Les premiers tatouages sont accompagnés en douceur.`,
+ horaires:`Le studio vous accueille du <strong>mardi au samedi, de 15h à 19h</strong>. Fermé le lundi et le dimanche.`,
+ rdv:`Pour prendre rendez-vous, le plus simple est d'appeler le studio au ${TEL} aux heures d'ouverture, ou d'écrire à ${MAIL}. Vous pouvez aussi décrire votre projet via le <a href="#contact" class="text-brass underline">formulaire</a>.`,
+ adresse:`Le studio se trouve au <strong>21 b Rue de la Fontaine, 57000 Metz</strong>. <a href="https://maps.google.com/?cid=7995988691698289902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="text-brass underline">Voir l'itinéraire</a>.`,
+ tarifs:`Chaque tatouage est unique : le tarif dépend de la taille, de l'emplacement et de la complexité. Pour un devis personnalisé, appelez le ${TEL}.`,
+ tel:`Vous pouvez joindre le studio au ${TEL} (du mardi au samedi, 15h–19h) ou par email : ${MAIL}.`,
+ avis:`Madom tattoos affiche une note de <strong>5/5 sur Google</strong>, avec 116 avis clients.`,
+ def:`Je n'ai pas cette information sous la main. Le mieux est d'appeler directement le studio au ${TEL} : on vous répondra avec plaisir.`};
+const QK=[['Prestations','presta'],['Horaires','horaires'],['Prendre rendez-vous','rdv'],['Adresse & accès','adresse'],['Tarifs','tarifs']];
+const KW=[[/horaire|heure|ouvert|ferm|quand/,'horaires'],[/prix|tarif|co[uû]t|combien|devis/,'tarifs'],[/rdv|rendez|r[ée]serv|dispo/,'rdv'],[/adresse|o[uù]|acc[eè]s|venir|plan|metz/,'adresse'],[/t[ée]l|appel|num[ée]ro|mail|contact/,'tel'],[/presta|service|cover|r[ée]par|cr[ée]ation|reproduc|premier|style/,'presta'],[/avis|note|google/,'avis']];
+const bub=(h,me)=>{const d=document.createElement('div');d.className=`max-w-[85%] px-4 py-2.5 rounded-2xl leading-relaxed ${me?'ml-auto bg-brass text-ink rounded-br-sm':'bg-ash text-bone rounded-bl-sm'}`;d.innerHTML=h;clog.appendChild(d);clog.scrollTop=clog.scrollHeight;if(G&&!rm)gsap.from(d,{y:10,opacity:0,duration:.3})};
+const reply=k=>{const t=document.createElement('div');t.className='bg-ash w-16 px-4 py-3 rounded-2xl rounded-bl-sm flex gap-1';t.setAttribute('aria-label','En train d’écrire…');t.innerHTML='<span class="dot w-1.5 h-1.5 bg-mist rounded-full"></span>'.repeat(3);clog.appendChild(t);clog.scrollTop=clog.scrollHeight;setTimeout(()=>{t.remove();bub(R[k])},900)};
+cq.innerHTML=QK.map(([l,k])=>`<button data-k="${k}" class="text-xs border border-brass/50 text-brass px-3 py-1.5 rounded-full hover:bg-brass hover:text-ink transition">${l}</button>`).join('');
+cq.querySelectorAll('button').forEach(b=>b.onclick=()=>{bub(b.textContent,1);reply(b.dataset.k)});
+document.getElementById('cf').addEventListener('submit',e=>{e.preventDefault();const i=document.getElementById('ci'),v=i.value.trim();if(!v)return;bub(v.replace(/</g,'&lt;'),1);i.value='';const s=v.toLowerCase(),m=KW.find(([r])=>r.test(s));reply(m?m[1]:'def')});
+let greeted=0;
+function toggleChat(o){cbtn.setAttribute('aria-expanded',o);if(o){chat.classList.remove('hidden');chat.classList.add('flex');if(G&&!rm)gsap.from(chat,{y:30,scale:.96,opacity:0,duration:.4,ease:'power3.out',transformOrigin:'bottom right'});if(!greeted){greeted=1;bub('Bonjour et bienvenue chez <strong>Madom tattoos</strong> ! Je suis l’assistant virtuel du studio. Une question sur nos prestations, nos horaires ou votre futur tatouage ?')}setTimeout(()=>document.getElementById('ci').focus(),100)}else{chat.classList.add('hidden');chat.classList.remove('flex');cbtn.focus()}}
+cbtn.onclick=()=>toggleChat(chat.classList.contains('hidden'));
+document.getElementById('cx').onclick=()=>toggleChat(false);
+</script>
+<a href="https://elaria.fr" target="_blank" rel="noopener" style="position:fixed;left:16px;bottom:16px;z-index:99999;font:500 12px/1 system-ui,-apple-system,sans-serif;background:rgba(17,17,17,.85);color:#fff;padding:10px 14px;border-radius:999px;text-decoration:none;backdrop-filter:blur(6px);letter-spacing:.02em">Maquette conçue par Elaria</a>
+<script>(function(){function hid(e){var c=getComputedStyle(e);return (c.opacity==='0'||c.visibility==='hidden')&&c.position!=='absolute'&&c.position!=='fixed';}function show(e){e.style.setProperty('opacity','1','important');e.style.setProperty('visibility','visible','important');e.style.setProperty('transform','none','important');}var skip='[role=dialog],[aria-modal],[class*=chat],[id*=chat],[class*=lightbox],[id*=lightbox],[class*=loader],[id*=loader],[class*=menu],[id*=menu],[class*=modal],[id*=modal]';var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var e=en.target;io.unobserve(e);setTimeout(function(){if(hid(e))show(e);},1500);}});});function scan(){document.querySelectorAll('body *').forEach(function(e){if(e.closest(skip))return;if(hid(e)&&!(e.parentElement&&hid(e.parentElement)))io.observe(e);});}window.addEventListener('load',function(){setTimeout(scan,800);setTimeout(scan,4000);});document.querySelectorAll('img').forEach(function(i){function bad(){i.style.opacity='0';}if(i.complete&&i.naturalWidth===0)bad();else i.addEventListener('error',bad);});})();</script>
+</body></html>
