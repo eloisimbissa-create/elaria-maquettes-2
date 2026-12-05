@@ -4,251 +4,259 @@
 <meta name="robots" content="noindex, nofollow">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dégriffes de Marques · Boutique de vêtements de marques dégriffées · Paris 12e</title>
-<meta name="description" content="Dégriffes de Marques, 178 Rue du Faubourg Saint-Antoine, Paris 12e. Prêt-à-porter femme et homme de marques à prix dégriffés, grandes tailles, maroquinerie et accessoires. Depuis 2010.">
+<title>Dégriffes de Marques · Boutique de vêtements de marque à prix dégriffés · Paris 12ᵉ</title>
+<meta name="description" content="Dégriffes de Marques, boutique de prêt-à-porter féminin au 178 rue du Faubourg Saint-Antoine, Paris 12ᵉ. Pièces de marque à prix dégriffés, grandes tailles, accueil chaleureux.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-tailwind.config={theme:{extend:{colors:{ink:'#15110E',coal:'#221B16',cream:'#F5EFE6',sand:'#E8DCCB',rouge:'#B83A26',ember:'#E0573C',gold:'#C9A46A'},fontFamily:{display:['"Bodoni Moda"','serif'],sans:['Manrope','sans-serif']}}}}
+tailwind.config={theme:{extend:{colors:{ivory:'#F5EFE6',sand:'#EADFCF',ink:'#1F1418',plum:'#4A2433',wine:'#6B2F42',rose:'#E3B5AC',clay:'#A0472F',gold:'#C9A46A'},fontFamily:{serif:['Fraunces','serif'],sans:['Manrope','sans-serif']}}}}
 </script>
 <style>
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font-family:Manrope,sans-serif;background:#F5EFE6;color:#15110E;-webkit-font-smoothing:antialiased}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-:focus-visible{outline:2px solid #E0573C;outline-offset:3px;border-radius:4px}
-.kb{animation:kb 22s ease-in-out infinite alternate;transform-origin:60% 40%}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.14) translate(-1.5%,1%)}}
-.spin{animation:spin 40s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-#loader{animation:lo .55s .75s cubic-bezier(.7,0,.3,1) forwards}
+html{scroll-behavior:smooth}
+body{background:#F5EFE6;color:#1F1418}
+.grain{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.06'/%3E%3C/svg%3E")}
+#loader{animation:lo .6s cubic-bezier(.7,0,.2,1) .7s forwards}
 @keyframes lo{to{transform:translateY(-100%)}}
-.ld-bar{animation:bar .8s ease-out forwards;transform-origin:left}
-@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.kb{animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12) translate(-1.5%,1%)}}
 .marq{animation:mq 28s linear infinite}
 @keyframes mq{to{transform:translateX(-50%)}}
+.ring{animation:rg 2.4s ease-out infinite}
+@keyframes rg{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.8);opacity:0}}
 .scrolldot{animation:sd 1.8s ease-in-out infinite}
 @keyframes sd{0%{transform:translateY(0)}60%{transform:translateY(14px)}100%{transform:translateY(0)}}
-.ring{animation:ring 2.4s ease-out infinite}
-@keyframes ring{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.7);opacity:0}}
-.card{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
-.card:hover{transform:translateY(-8px);box-shadow:0 30px 60px -25px rgba(21,17,14,.45)}
-.tile svg{transition:transform 1s cubic-bezier(.2,.8,.2,1)}
-.tile:hover svg{transform:scale(1.07)}
-.btn{transition:transform .3s,background-color .3s,color .3s}
-.dots span{animation:dt 1.2s infinite}.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
-@keyframes dt{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
-.hw{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}.hw>span{display:inline-block}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+.wrap{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.wrap>span{display:inline-block}
+header.scrolled{background:rgba(31,20,24,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-top:.7rem;padding-bottom:.7rem}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid #C9A46A;outline-offset:3px}
+.tile:hover .tile-art{transform:scale(1.07) rotate(-2deg)}
+.tile-art{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover{transform:translateY(-6px)}
+.dots span{animation:dt 1s infinite}.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
+@keyframes dt{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 </head>
-<body class="overflow-x-hidden">
+<body class="font-sans antialiased overflow-x-hidden">
 
-<div id="loader" class="fixed inset-0 z-[100] bg-ink text-cream flex flex-col items-center justify-center pointer-events-none" aria-hidden="true">
-<p class="font-display text-4xl sm:text-6xl italic">Dégriffes</p>
-<p class="tracking-[.5em] text-xs uppercase mt-2 text-gold">de Marques</p>
-<div class="w-40 h-px bg-cream/20 mt-6"><div class="ld-bar h-px bg-ember"></div></div>
+<div id="loader" class="fixed inset-0 z-[100] bg-ink text-ivory flex items-center justify-center pointer-events-none" aria-hidden="true">
+<div class="text-center"><p class="font-serif italic text-4xl md:text-6xl">Dégriffes</p><p class="tracking-[.5em] text-xs uppercase text-gold mt-2">de Marques</p></div>
 </div>
 
-<header id="hdr" class="fixed top-0 inset-x-0 z-50 text-cream transition-all duration-500 py-6">
-<div class="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between gap-4">
-<a href="#top" class="flex items-center gap-3 group" aria-label="Dégriffes de Marques, retour en haut">
-<svg viewBox="0 0 40 40" class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 20 20 6h13v13L19 33z" class="text-ember" stroke="#E0573C"/><circle cx="27" cy="13" r="2.5"/></svg>
-<span class="leading-none"><span class="font-display text-2xl italic block">Dégriffes</span><span class="text-[10px] tracking-[.42em] uppercase text-gold">de Marques</span></span>
-</a>
+<a href="#apropos" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[90] bg-gold text-ink px-4 py-2 rounded">Aller au contenu</a>
+
+<header id="hdr" class="fixed top-0 inset-x-0 z-50 text-ivory py-5 transition-all duration-500">
+<div class="max-w-7xl mx-auto px-5 md:px-8 flex items-center justify-between gap-4">
+<a href="#top" class="leading-none" aria-label="Dégriffes de Marques, accueil"><span class="font-serif italic text-2xl md:text-3xl">Dégriffes</span><span class="block text-[10px] tracking-[.45em] uppercase text-gold mt-1">de Marques</span></a>
 <nav class="hidden lg:flex items-center gap-8 text-sm" aria-label="Navigation principale">
-<a href="#apropos" class="hover:text-gold transition">La maison</a><a href="#services" class="hover:text-gold transition">Sélection</a><a href="#galerie" class="hover:text-gold transition">Lookbook</a><a href="#avis" class="hover:text-gold transition">Avis</a><a href="#infos" class="hover:text-gold transition">Infos</a><a href="#contact" class="hover:text-gold transition">Contact</a>
+<a href="#apropos" class="hover:text-gold transition">La boutique</a><a href="#selection" class="hover:text-gold transition">Sélection</a><a href="#vitrine" class="hover:text-gold transition">Vitrine</a><a href="#infos" class="hover:text-gold transition">Infos pratiques</a><a href="#contact" class="hover:text-gold transition">Contact</a>
 </nav>
 <div class="flex items-center gap-3">
-<a href="tel:+33140098467" class="mag btn hidden sm:inline-flex items-center gap-2 bg-rouge hover:bg-ember text-white text-sm font-semibold px-5 py-3 rounded-full"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
-<button id="burger" class="lg:hidden w-11 h-11 rounded-full border border-cream/30 flex flex-col items-center justify-center gap-1.5" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mnav"><span class="w-5 h-px bg-cream transition"></span><span class="w-5 h-px bg-cream transition"></span></button>
+<a href="tel:+33140098467" class="mag hidden sm:inline-flex items-center gap-2 bg-gold text-ink text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-ivory transition"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+<button id="burger" class="lg:hidden w-11 h-11 rounded-full border border-ivory/30 flex flex-col items-center justify-center gap-1.5" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mnav"><span class="block w-5 h-px bg-ivory transition"></span><span class="block w-5 h-px bg-ivory transition"></span></button>
 </div>
 </div>
 </header>
 
-<div id="mnav" class="fixed inset-0 z-40 bg-ink text-cream flex flex-col justify-center px-8 -translate-y-full transition-transform duration-700 ease-[cubic-bezier(.7,0,.3,1)] lg:hidden" aria-label="Menu mobile">
-<nav class="flex flex-col gap-5 font-display text-4xl">
-<a href="#apropos" class="ml">La maison</a><a href="#services" class="ml">Sélection</a><a href="#galerie" class="ml">Lookbook</a><a href="#avis" class="ml">Avis</a><a href="#infos" class="ml">Infos pratiques</a><a href="#contact" class="ml italic text-gold">Contact</a>
+<div id="mnav" class="fixed inset-0 z-40 bg-ink text-ivory flex flex-col justify-center px-8 translate-x-full transition-transform duration-500 lg:hidden" aria-hidden="true">
+<nav class="flex flex-col gap-5 font-serif text-4xl" aria-label="Navigation mobile">
+<a href="#apropos" class="ml">La boutique</a><a href="#selection" class="ml">Sélection</a><a href="#vitrine" class="ml">Vitrine</a><a href="#infos" class="ml">Infos pratiques</a><a href="#contact" class="ml">Contact</a>
 </nav>
-<a href="tel:+33140098467" class="mt-10 inline-flex w-max bg-rouge text-white px-6 py-3 rounded-full font-semibold">01 40 09 84 67</a>
+<a href="tel:+33140098467" class="mt-10 inline-flex w-max bg-gold text-ink font-semibold px-6 py-3 rounded-full">01 40 09 84 67</a>
 </div>
 
 <main id="top">
-<section class="relative min-h-[100svh] bg-ink text-cream overflow-hidden flex items-end">
-<div class="absolute inset-0 kb" aria-hidden="true">
-<div class="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_30%,#B83A26_0%,#5a1d12_35%,#15110E_72%)]"></div>
-<div class="absolute -right-24 top-10 w-[70vw] max-w-[820px] aspect-square rounded-full bg-[radial-gradient(circle,#E0573C55,transparent_65%)]"></div>
-<svg viewBox="0 0 400 400" class="absolute right-[-10%] md:right-[4%] top-[8%] w-[95vw] md:w-[52vw] max-w-[720px] text-cream/25" fill="none" stroke="currentColor" stroke-width=".8"><path d="M200 70a18 18 0 1 1 18 18v20L60 210h280L218 108"/><path d="M60 210h280"/><path d="M110 210 140 380h120l30-170" stroke-dasharray="3 6"/></svg>
-<svg viewBox="0 0 200 200" class="spin absolute left-[6%] top-[18%] w-40 md:w-56 text-gold/40" fill="none"><defs><path id="cp" d="M100 100m-70 0a70 70 0 1 1 140 0a70 70 0 1 1-140 0"/></defs><text font-size="13" letter-spacing="5" fill="currentColor" font-family="Manrope"><textPath href="#cp">MARQUES · PRIX DÉGRIFFÉS · PARIS 12E · DEPUIS 2010 ·</textPath></text></svg>
+<section class="relative min-h-[100svh] flex items-center overflow-hidden bg-ink text-ivory">
+<div class="kb absolute inset-0" aria-hidden="true">
+<div class="absolute inset-0" style="background:radial-gradient(60% 70% at 78% 35%,#6B2F42 0%,transparent 70%),radial-gradient(50% 60% at 15% 85%,#A0472F 0%,transparent 65%),radial-gradient(40% 40% at 60% 90%,#C9A46A33 0%,transparent 70%),#1F1418"></div>
+<svg class="absolute right-[-8%] md:right-[4%] top-[12%] w-[85vw] md:w-[46vw] max-w-[680px] opacity-90" viewBox="0 0 400 460" fill="none">
+<path d="M200 40a22 22 0 1 1 22 22v18L380 200H20L200 80" stroke="#C9A46A" stroke-width="3" stroke-linecap="round"/>
+<path d="M120 200c10 40 30 60 30 60l-40 190h180l-40-190s20-20 30-60" fill="#E3B5AC" fill-opacity=".14" stroke="#E3B5AC" stroke-opacity=".5" stroke-width="1.5"/>
+<g transform="rotate(-14 300 300)"><rect x="250" y="250" width="110" height="160" rx="10" fill="#F5EFE6"/><circle cx="305" cy="275" r="8" fill="#1F1418"/><path d="M305 267c-20-40 -60-40 -95-20" stroke="#F5EFE6" stroke-width="2"/><text x="305" y="330" text-anchor="middle" font-family="Fraunces" font-style="italic" font-size="26" fill="#4A2433">Marque</text><line x1="268" y1="322" x2="342" y2="322" stroke="#A0472F" stroke-width="3"/><text x="305" y="372" text-anchor="middle" font-family="Manrope" font-weight="700" font-size="13" letter-spacing="3" fill="#A0472F">DÉGRIFFÉE</text></g>
+</svg>
 </div>
-<div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent" aria-hidden="true"></div>
-<div class="relative w-full max-w-7xl mx-auto px-5 sm:px-8 pb-24 pt-36">
-<p class="text-gold tracking-[.35em] uppercase text-xs mb-6" data-hero>Faubourg Saint-Antoine · Paris 12e</p>
-<h1 class="font-display text-[13vw] sm:text-7xl lg:text-[7.5rem] leading-[.95] max-w-5xl">
-<span class="hw"><span>Des</span></span> <span class="hw"><span>marques</span></span> <span class="hw"><span>qu'on</span></span> <span class="hw"><span class="italic text-ember">aime,</span></span><br><span class="hw"><span>à</span></span> <span class="hw"><span>petits</span></span> <span class="hw"><span class="italic">prix.</span></span>
-</h1>
-<div class="mt-10 grid md:grid-cols-[1fr_auto] gap-8 items-end">
-<p class="max-w-xl text-cream/80 text-lg leading-relaxed" data-hero>Depuis 2010, une boutique de marques dégriffées pour femmes et hommes, jusqu'aux grandes tailles. Une sélection choisie avec soin, et des conseils donnés avec le sourire.</p>
-<div class="flex flex-wrap gap-3" data-hero>
-<a href="tel:+33140098467" class="mag btn bg-rouge hover:bg-ember text-white font-semibold px-7 py-4 rounded-full">Appeler la boutique</a>
-<a href="#infos" class="mag btn border border-cream/40 hover:bg-cream hover:text-ink px-7 py-4 rounded-full font-semibold">Venir nous voir</a>
+<div class="absolute inset-0 grain" aria-hidden="true"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/60 to-transparent" aria-hidden="true"></div>
+<div class="relative max-w-7xl mx-auto px-5 md:px-8 pt-32 pb-24 w-full">
+<p class="hero-k text-gold uppercase tracking-[.35em] text-xs mb-6">Paris 12ᵉ · Faubourg Saint-Antoine</p>
+<h1 id="htitle" class="font-serif font-light text-[13vw] sm:text-7xl lg:text-8xl xl:text-[7.5rem] leading-[.95] max-w-4xl">Les belles <em class="text-rose">marques</em>, à prix dégriffés.</h1>
+<p class="hero-k mt-8 max-w-xl text-ivory/80 text-lg leading-relaxed">Une petite boutique de quartier où dénicher des pièces de marque originales, pensées pour toutes les silhouettes — grandes tailles comprises. Le style, sans se ruiner.</p>
+<div class="hero-k mt-10 flex flex-wrap gap-4">
+<a href="tel:+33140098467" class="mag inline-flex items-center gap-2 bg-gold text-ink font-semibold px-7 py-4 rounded-full hover:bg-ivory transition">Appeler la boutique</a>
+<a href="#infos" class="mag inline-flex items-center gap-2 border border-ivory/40 px-7 py-4 rounded-full hover:bg-ivory hover:text-ink transition">Venir nous voir <span aria-hidden="true">→</span></a>
 </div>
 </div>
-</div>
-<a href="#apropos" class="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-cream/70 text-[10px] tracking-[.3em] uppercase" aria-label="Défiler vers la suite"><span class="w-6 h-10 rounded-full border border-cream/40 flex justify-center pt-2"><span class="scrolldot w-1 h-2 bg-ember rounded-full"></span></span>Défiler</a>
+<a href="#apropos" class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 text-[10px] uppercase tracking-[.4em] text-ivory/70" aria-label="Défiler vers la suite"><span class="w-6 h-10 rounded-full border border-ivory/40 flex justify-center pt-2"><span class="scrolldot block w-1 h-2 rounded bg-gold"></span></span>Défiler</a>
 </section>
 
-<div class="bg-rouge text-cream py-4 overflow-hidden" aria-hidden="true"><div class="marq flex whitespace-nowrap font-display italic text-2xl w-max"><span class="pr-8">Femme ✦ Homme ✦ Grandes tailles ✦ Maroquinerie ✦ Accessoires ✦ Prix dégriffés ✦ Conseil personnalisé ✦&nbsp;</span><span class="pr-8">Femme ✦ Homme ✦ Grandes tailles ✦ Maroquinerie ✦ Accessoires ✦ Prix dégriffés ✦ Conseil personnalisé ✦&nbsp;</span></div></div>
-
-<section id="apropos" class="py-24 md:py-36">
-<div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-16 items-center">
-<div class="relative h-[460px] sm:h-[560px]" data-r>
-<div class="absolute left-0 top-0 w-[72%] h-[86%] rounded-[2px] overflow-hidden" data-art="0"></div>
-<div class="absolute right-0 bottom-0 w-[48%] h-[52%] border-[10px] border-cream overflow-hidden shadow-2xl" data-art="1" data-p="-12"></div>
-<div class="absolute left-[58%] top-6 bg-ink text-cream w-28 h-28 rounded-full flex flex-col items-center justify-center text-center rotate-[-8deg]"><span class="font-display text-3xl">2010</span><span class="text-[10px] tracking-widest uppercase text-gold">Depuis</span></div>
+<section id="apropos" class="relative py-24 md:py-36 grain">
+<div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-12 gap-14 items-center">
+<div class="lg:col-span-6" data-r>
+<p class="text-clay text-xs uppercase tracking-[.35em] mb-6"><span class="font-serif italic text-base normal-case tracking-normal mr-3">01</span>La boutique</p>
+<h2 class="font-serif font-light text-4xl md:text-6xl leading-tight">Le plaisir de la <em class="text-wine">belle pièce</em>, au juste prix.</h2>
+<div class="mt-8 space-y-5 text-ink/75 text-lg leading-relaxed max-w-xl">
+<p>Au 178 rue du Faubourg Saint-Antoine, Dégriffes de Marques sélectionne pour vous des vêtements de marque à prix dégriffés. Une adresse confidentielle, de celles qu'on se recommande entre amies.</p>
+<p>Ici, chaque arrivage réserve ses surprises : prêt-à-porter féminin, accessoires et maroquinerie, avec une attention toute particulière portée aux grandes tailles. Parce que l'élégance n'a pas de taille unique.</p>
+<p>Et parce qu'une boutique de quartier, c'est d'abord un accueil : on prend le temps de vous conseiller, de chercher avec vous la coupe qui vous va.</p>
 </div>
-<div>
-<p class="text-rouge text-sm tracking-[.3em] uppercase mb-4" data-r>01 — La maison</p>
-<h2 class="font-display text-4xl sm:text-6xl leading-tight" data-r>Le bon goût n'a pas besoin d'<em class="text-rouge">étiquette</em> à prix fort.</h2>
-<div class="mt-8 space-y-5 text-ink/75 text-lg leading-relaxed" data-r>
-<p>Au 178 du Faubourg Saint-Antoine, Dégriffes de Marques défend une idée simple : s'habiller avec des pièces de marques, originales et de qualité, sans payer le prix fort.</p>
-<p>Femmes et hommes y trouvent du prêt-à-porter dégriffé, une vraie attention portée aux grandes tailles, ainsi qu'une sélection de maroquinerie et d'accessoires. Et parce qu'un vêtement se choisit mieux à deux, l'accueil chaleureux et les conseils personnalisés font, selon nos clients, toute la différence.</p>
-</div>
-<div class="mt-10 grid grid-cols-3 border-t border-ink/15 pt-8 text-center sm:text-left" data-rs>
-<div><p class="font-display text-3xl">F & H</p><p class="text-sm text-ink/60 mt-1">Femme & homme</p></div>
-<div><p class="font-display text-3xl">XL+</p><p class="text-sm text-ink/60 mt-1">Grandes tailles</p></div>
-<div><p class="font-display text-3xl">CB</p><p class="text-sm text-ink/60 mt-1">Carte acceptée</p></div>
+<div class="mt-10 flex flex-wrap gap-x-10 gap-y-4 text-sm">
+<div><p class="font-serif text-3xl text-wine">Marques</p><p class="text-ink/60">à prix dégriffés</p></div>
+<div><p class="font-serif text-3xl text-wine">Toutes</p><p class="text-ink/60">les silhouettes</p></div>
+<div><p class="font-serif text-3xl text-wine">Conseil</p><p class="text-ink/60">personnalisé</p></div>
 </div>
 </div>
+<div class="lg:col-span-6 relative h-[460px] md:h-[580px]" data-r>
+<div class="px absolute left-0 top-0 w-[78%] h-[82%] rounded-[2rem] overflow-hidden bg-gradient-to-br from-plum via-wine to-clay shadow-2xl" role="img" aria-label="Illustration de la vitrine de la boutique au 178 Faubourg Saint-Antoine">
+<svg viewBox="0 0 300 380" class="w-full h-full" fill="none" preserveAspectRatio="xMidYMid slice"><path d="M30 90h240l-20-40H50z" fill="#C9A46A"/><path d="M30 90q20 22 40 0q20 22 40 0q20 22 40 0q20 22 40 0q20 22 40 0q20 22 40 0" fill="#F5EFE6"/><rect x="45" y="120" width="210" height="220" fill="#1F1418" fill-opacity=".35" stroke="#F5EFE6" stroke-opacity=".5"/><line x1="70" y1="150" x2="230" y2="150" stroke="#C9A46A" stroke-width="2"/><path d="M95 150v18l-14 12h28zM150 150v18l-14 12h28zM205 150v18l-14 12h28z" stroke="#C9A46A" stroke-width="1.5"/><path d="M84 182l-6 110h34l-6-110zM139 182l-8 110h38l-8-110z" fill="#E3B5AC" fill-opacity=".7"/><path d="M194 182l-10 50 6 60h30l6-60-10-50z" fill="#F5EFE6" fill-opacity=".8"/><text x="150" y="78" text-anchor="middle" font-family="Fraunces" font-style="italic" font-size="16" fill="#1F1418">Dégriffes de Marques</text><text x="150" y="365" text-anchor="middle" font-family="Fraunces" font-size="40" fill="#F5EFE6" fill-opacity=".9">178</text></svg>
 </div>
-</section>
-
-<section id="services" class="py-24 md:py-32 bg-sand">
-<div class="max-w-7xl mx-auto px-5 sm:px-8">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
-<div><p class="text-rouge text-sm tracking-[.3em] uppercase mb-4" data-r>02 — La sélection</p><h2 class="font-display text-4xl sm:text-6xl leading-tight max-w-2xl" data-r>Tout ce que vous trouverez <em>en boutique</em></h2></div>
-<p class="max-w-sm text-ink/70" data-r>Une sélection qui évolue au fil des arrivages : chaque visite réserve sa part de découvertes.</p>
+<div class="px2 absolute right-0 bottom-0 w-[50%] h-[46%] rounded-[1.6rem] overflow-hidden bg-sand border-8 border-ivory shadow-xl flex flex-col items-center justify-center text-center p-5" role="img" aria-label="Étiquette dégriffée sur une pièce de marque">
+<svg viewBox="0 0 80 80" class="w-16 h-16 mb-3" fill="none" stroke="#6B2F42" stroke-width="2"><path d="M10 40 40 10h30v30L40 70z"/><circle cx="56" cy="24" r="5"/><line x1="26" y1="44" x2="46" y2="34" stroke="#A0472F" stroke-width="3"/></svg>
+<p class="font-serif italic text-xl md:text-2xl text-wine">La griffe,<br>sans le prix.</p>
 </div>
-<div id="svc" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" data-rs></div>
+</div>
 </div>
 </section>
 
-<section id="galerie" class="py-24 md:py-32 bg-ink text-cream">
-<div class="max-w-7xl mx-auto px-5 sm:px-8">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
-<div><p class="text-gold text-sm tracking-[.3em] uppercase mb-4" data-r>03 — Lookbook</p><h2 class="font-display text-4xl sm:text-6xl leading-tight" data-r>L'univers <em class="text-ember">Dégriffes</em></h2></div>
-<p class="max-w-sm text-cream/70" data-r>Cliquez sur une planche pour explorer chaque rayon de la boutique.</p>
+<section id="selection" class="py-24 md:py-32 bg-ink text-ivory relative overflow-hidden">
+<div class="absolute -top-40 -right-40 w-[520px] h-[520px] rounded-full bg-wine/40 blur-3xl" aria-hidden="true"></div>
+<div class="relative max-w-7xl mx-auto px-5 md:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16" data-r>
+<div><p class="text-gold text-xs uppercase tracking-[.35em] mb-6"><span class="font-serif italic text-base normal-case tracking-normal mr-3">02</span>Ce que vous trouverez</p>
+<h2 class="font-serif font-light text-4xl md:text-6xl leading-tight max-w-2xl">Une sélection qui <em class="text-rose">se renouvelle</em> au fil des arrivages.</h2></div>
+<p class="text-ivory/70 max-w-sm">Les prix varient selon les pièces et les marques : le meilleur moyen de les découvrir, c'est de pousser la porte.</p>
 </div>
-<div id="gal" class="grid grid-cols-2 md:grid-cols-4 auto-rows-[180px] sm:auto-rows-[230px] gap-4" data-rs></div>
-</div>
-</section>
-
-<section class="relative h-[70vh] min-h-[420px] overflow-hidden bg-rouge text-cream flex items-center justify-center text-center" aria-label="Notre philosophie">
-<div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_70%,#E0573C,transparent_55%),radial-gradient(circle_at_80%_20%,#5a1d12,transparent_60%)]" aria-hidden="true"></div>
-<svg viewBox="0 0 100 100" class="absolute -left-10 top-6 w-64 text-cream/20" data-p="-30" fill="none" stroke="currentColor" aria-hidden="true"><path d="M10 50 50 10h35v35L45 85z"/><circle cx="68" cy="27" r="6"/></svg>
-<svg viewBox="0 0 100 100" class="absolute -right-8 bottom-0 w-80 text-ink/25" data-p="25" fill="none" stroke="currentColor" aria-hidden="true"><path d="M50 18a7 7 0 1 1 7 7v7L15 62h70L57 32"/></svg>
-<div class="relative px-6" data-r>
-<p class="tracking-[.4em] uppercase text-xs text-cream/80 mb-6">Notre credo</p>
-<p class="font-display text-5xl sm:text-7xl lg:text-8xl leading-none">Dégriffé,<br><em>jamais démodé.</em></p>
+<div id="cards" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5" data-rs></div>
 </div>
 </section>
 
-<section id="avis" class="py-24 md:py-32">
-<div class="max-w-7xl mx-auto px-5 sm:px-8">
-<p class="text-rouge text-sm tracking-[.3em] uppercase mb-4" data-r>04 — Ils nous font confiance</p>
-<div class="grid lg:grid-cols-[1.1fr_1fr] gap-14 items-start">
-<div class="grid sm:grid-cols-3 gap-6" data-rs>
-<div class="bg-ink text-cream p-8 rounded-sm"><p class="font-display text-6xl"><span data-count="4.4" data-dec="1">4,4</span><span class="text-2xl text-gold">/5</span></p><div class="flex gap-1 mt-3 text-gold" aria-label="Note Google 4,4 sur 5"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" opacity=".45"><path d="m12 2 3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="text-sm text-cream/70 mt-3">Note Google</p></div>
-<div class="bg-sand p-8 rounded-sm"><p class="font-display text-6xl" data-count="38">38</p><p class="text-sm text-ink/70 mt-6">avis clients sur Google</p></div>
-<div class="bg-sand p-8 rounded-sm"><p class="font-display text-6xl" data-count="2010" data-from="1990">2010</p><p class="text-sm text-ink/70 mt-6">année de création</p></div>
+<section id="vitrine" class="py-24 md:py-32">
+<div class="max-w-7xl mx-auto px-5 md:px-8">
+<div class="text-center max-w-2xl mx-auto mb-16" data-r>
+<p class="text-clay text-xs uppercase tracking-[.35em] mb-6"><span class="font-serif italic text-base normal-case tracking-normal mr-3">03</span>La vitrine</p>
+<h2 class="font-serif font-light text-4xl md:text-6xl leading-tight">Un vestiaire <em class="text-wine">à composer</em></h2>
+<p class="mt-5 text-ink/70 text-lg">Robes, vestes, hauts, accessoires… Un aperçu des univers que l'on aime réunir en boutique. Touchez une carte pour l'agrandir.</p>
 </div>
-<div>
-<h2 class="font-display text-4xl sm:text-5xl leading-tight" data-r>Ce que nos clients <em class="text-rouge">retiennent</em></h2>
-<ul class="mt-8 divide-y divide-ink/15 border-y border-ink/15" data-rs>
-<li class="py-4 flex gap-4"><span class="text-rouge font-display text-xl">i.</span><span>Un accueil chaleureux et des conseils personnalisés</span></li>
-<li class="py-4 flex gap-4"><span class="text-rouge font-display text-xl">ii.</span><span>Des articles originaux et de bonne qualité</span></li>
-<li class="py-4 flex gap-4"><span class="text-rouge font-display text-xl">iii.</span><span>Des prix abordables sur des pièces de marques</span></li>
-<li class="py-4 flex gap-4"><span class="text-rouge font-display text-xl">iv.</span><span>Une vraie place faite aux grandes tailles</span></li>
+<div id="gal" class="grid grid-cols-2 md:grid-cols-4 auto-rows-[180px] md:auto-rows-[230px] gap-4" data-rs></div>
+</div>
+</section>
+
+<section class="relative py-20 md:py-28 bg-wine text-ivory overflow-hidden" aria-label="Notre promesse">
+<div class="absolute inset-0 grain" aria-hidden="true"></div>
+<div class="flex whitespace-nowrap marq font-serif italic text-6xl md:text-8xl font-light" aria-hidden="true">
+<span class="px-6">Belles marques · Prix dégriffés · Grandes tailles · Pièces originales · Accueil chaleureux ·</span><span class="px-6">Belles marques · Prix dégriffés · Grandes tailles · Pièces originales · Accueil chaleureux ·</span>
+</div>
+<p class="sr-only">Belles marques, prix dégriffés, grandes tailles, pièces originales, accueil chaleureux.</p>
+</section>
+
+<section class="py-24 md:py-28 bg-sand grain" aria-labelledby="avis-t">
+<div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-5" data-r>
+<p class="text-clay text-xs uppercase tracking-[.35em] mb-6"><span class="font-serif italic text-base normal-case tracking-normal mr-3">04</span>Elles en parlent</p>
+<h2 id="avis-t" class="font-serif font-light text-4xl md:text-5xl leading-tight">Une adresse <em class="text-wine">appréciée</em> du quartier.</h2>
+<p class="mt-5 text-ink/70 text-lg">Nos clientes saluent la qualité des pièces et la chaleur de l'accueil. Une confiance qui se lit dans leurs avis Google.</p>
+</div>
+<div class="lg:col-span-7 grid sm:grid-cols-2 gap-5" data-rs>
+<div class="bg-ivory rounded-3xl p-8 card transition duration-500">
+<p class="font-serif text-7xl text-wine"><span class="cnt" data-v="4.4" data-d="1">4,4</span><span class="text-3xl text-ink/40">/5</span></p>
+<div class="flex gap-1 mt-3 text-gold" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7h7l-5.5 4.5 2 7.5L12 17l-6.5 4 2-7.5L2 9h7z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7h7l-5.5 4.5 2 7.5L12 17l-6.5 4 2-7.5L2 9h7z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7h7l-5.5 4.5 2 7.5L12 17l-6.5 4 2-7.5L2 9h7z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 7h7l-5.5 4.5 2 7.5L12 17l-6.5 4 2-7.5L2 9h7z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" opacity=".4"><path d="m12 2 3 7h7l-5.5 4.5 2 7.5L12 17l-6.5 4 2-7.5L2 9h7z"/></svg></div>
+<p class="mt-3 text-ink/70">Note moyenne sur Google</p>
+</div>
+<div class="bg-ivory rounded-3xl p-8 card transition duration-500">
+<p class="font-serif text-7xl text-wine"><span class="cnt" data-v="38" data-d="0">38</span></p>
+<p class="mt-6 text-ink/70">avis clients publiés sur Google</p>
+<a href="https://maps.google.com/?cid=5281341149788397828&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="inline-block mt-4 text-clay font-semibold underline underline-offset-4">Lire les avis →</a>
+</div>
+<ul class="sm:col-span-2 grid sm:grid-cols-3 gap-4 text-sm">
+<li class="bg-plum text-ivory rounded-2xl p-5"><span class="text-gold font-serif italic text-lg block">Qualité</span>Des pièces de marque choisies</li>
+<li class="bg-plum text-ivory rounded-2xl p-5"><span class="text-gold font-serif italic text-lg block">Inclusif</span>Attention aux grandes tailles</li>
+<li class="bg-plum text-ivory rounded-2xl p-5"><span class="text-gold font-serif italic text-lg block">Pratique</span>Paiement par carte accepté</li>
 </ul>
-<a href="https://maps.google.com/?cid=5281341149788397828&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="mt-8 inline-flex items-center gap-2 font-semibold text-rouge hover:gap-4 transition-all" data-r>Lire les avis sur Google <span aria-hidden="true">→</span></a>
+</div>
+</div>
+</section>
+
+<section id="infos" class="py-24 md:py-32">
+<div class="max-w-7xl mx-auto px-5 md:px-8">
+<div class="mb-14" data-r><p class="text-clay text-xs uppercase tracking-[.35em] mb-6"><span class="font-serif italic text-base normal-case tracking-normal mr-3">05</span>Infos pratiques</p>
+<h2 class="font-serif font-light text-4xl md:text-6xl leading-tight">Passez nous <em class="text-wine">voir</em>.</h2></div>
+<div class="grid lg:grid-cols-12 gap-8">
+<div class="lg:col-span-5 space-y-5" data-rs>
+<div class="rounded-3xl border border-ink/10 p-7 bg-white/50">
+<p class="text-xs uppercase tracking-[.3em] text-clay mb-2">Adresse</p>
+<p class="font-serif text-2xl">178 Rue du Faubourg Saint-Antoine<br>75012 Paris</p>
+<a href="https://maps.google.com/?cid=5281341149788397828&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="inline-block mt-3 text-clay font-semibold underline underline-offset-4">Itinéraire Google Maps →</a>
+</div>
+<div class="rounded-3xl border border-ink/10 p-7 bg-white/50">
+<p class="text-xs uppercase tracking-[.3em] text-clay mb-2">Téléphone</p>
+<a href="tel:+33140098467" class="font-serif text-3xl hover:text-wine transition">01 40 09 84 67</a>
+<p class="text-ink/60 text-sm mt-2">Une question sur un arrivage, une taille ? Appelez-nous.</p>
+</div>
+<div class="rounded-3xl bg-ink text-ivory p-7">
+<div class="flex items-center justify-between mb-4"><p class="text-xs uppercase tracking-[.3em] text-gold">Horaires</p><span id="openNow" class="text-xs px-3 py-1 rounded-full bg-ivory/10">Lun – Ven</span></div>
+<ul id="hours" class="space-y-2 text-sm"></ul>
+<p class="text-ivory/60 text-xs mt-4">Paiement par carte accepté.</p>
+</div>
+</div>
+<div class="lg:col-span-7 rounded-3xl overflow-hidden min-h-[380px] shadow-xl" data-r>
+<iframe title="Carte : Dégriffes de Marques, 178 rue du Faubourg Saint-Antoine, Paris" src="https://www.google.com/maps?q=178%20Rue%20du%20Faubourg%20Saint-Antoine%2C%2075012%20Paris&output=embed" class="w-full h-full min-h-[380px] grayscale-[40%]" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </div>
 </div>
 </div>
 </section>
 
-<section id="infos" class="py-24 md:py-32 bg-sand">
-<div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12">
-<div>
-<p class="text-rouge text-sm tracking-[.3em] uppercase mb-4" data-r>05 — Infos pratiques</p>
-<h2 class="font-display text-4xl sm:text-6xl leading-tight" data-r>Rendez-nous <em>visite</em></h2>
-<div class="mt-10 space-y-8" data-rs>
-<div class="flex gap-5"><svg class="w-6 h-6 text-rouge shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><p class="text-xs uppercase tracking-widest text-ink/60">Adresse</p><p class="text-lg mt-1">178 Rue du Faubourg Saint-Antoine<br>75012 Paris</p><a href="https://maps.google.com/?cid=5281341149788397828&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="text-sm font-semibold text-rouge underline underline-offset-4">Itinéraire</a></div></div>
-<div class="flex gap-5"><svg class="w-6 h-6 text-rouge shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><p class="text-xs uppercase tracking-widest text-ink/60">Téléphone</p><a href="tel:+33140098467" class="text-lg mt-1 block hover:text-rouge">01 40 09 84 67</a></div></div>
-<div class="flex gap-5"><svg class="w-6 h-6 text-rouge shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div class="flex-1"><p class="text-xs uppercase tracking-widest text-ink/60">Horaires</p>
-<dl class="mt-2 grid grid-cols-[auto_1fr] gap-x-8 gap-y-1 max-w-xs"><dt>Lundi – Vendredi</dt><dd class="text-right font-semibold">10h30 – 19h00</dd><dt>Samedi</dt><dd class="text-right text-ink/60">Fermé</dd><dt>Dimanche</dt><dd class="text-right text-ink/60">Fermé</dd></dl></div></div>
-<div class="flex gap-5"><svg class="w-6 h-6 text-rouge shrink-0 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><p class="text-xs uppercase tracking-widest text-ink/60">Paiement & réseaux</p><p class="text-lg mt-1">Carte bancaire acceptée</p><a href="https://www.facebook.com/pages/D%C3%A9griffes-de-Marques/1283226381731859" target="_blank" rel="noopener" class="mt-2 inline-flex items-center gap-2 text-sm font-semibold hover:text-rouge"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>Facebook</a></div></div>
+<section id="contact" class="relative py-24 md:py-32 text-ivory overflow-hidden" style="background:radial-gradient(70% 80% at 85% 20%,#6B2F42,transparent 70%),radial-gradient(60% 60% at 0% 100%,#A0472F88,transparent 70%),#1F1418">
+<div class="absolute inset-0 grain" aria-hidden="true"></div>
+<div class="relative max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-14">
+<div data-r>
+<p class="text-gold text-xs uppercase tracking-[.35em] mb-6"><span class="font-serif italic text-base normal-case tracking-normal mr-3">06</span>Contact</p>
+<h2 class="font-serif font-light text-4xl md:text-6xl leading-tight">Une question ?<br><em class="text-rose">Écrivez-nous.</em></h2>
+<p class="mt-6 text-ivory/75 text-lg max-w-md">Une taille, un type de pièce, un passage en boutique à prévoir… Laissez-nous un message, ou appelez directement pour une réponse immédiate.</p>
+<a href="tel:+33140098467" class="mag mt-8 inline-flex bg-gold text-ink font-semibold px-7 py-4 rounded-full hover:bg-ivory transition">01 40 09 84 67</a>
 </div>
+<form id="form" class="bg-ivory/[.06] backdrop-blur-md border border-ivory/15 rounded-[2rem] p-7 md:p-10 space-y-5" data-r novalidate>
+<div class="grid sm:grid-cols-2 gap-5">
+<label class="block"><span class="text-xs uppercase tracking-[.25em] text-ivory/70">Nom</span><input required name="nom" autocomplete="name" class="mt-2 w-full bg-transparent border-b border-ivory/30 py-3 focus:border-gold outline-none placeholder-ivory/40" placeholder="Votre nom"></label>
+<label class="block"><span class="text-xs uppercase tracking-[.25em] text-ivory/70">Téléphone</span><input required name="tel" type="tel" autocomplete="tel" class="mt-2 w-full bg-transparent border-b border-ivory/30 py-3 focus:border-gold outline-none placeholder-ivory/40" placeholder="06 00 00 00 00"></label>
 </div>
-<div class="min-h-[380px] lg:min-h-full rounded-sm overflow-hidden border-8 border-cream shadow-xl" data-r>
-<iframe title="Carte : Dégriffes de Marques, 178 Rue du Faubourg Saint-Antoine, Paris" src="https://www.google.com/maps?q=178%20Rue%20du%20Faubourg%20Saint-Antoine%2C%2075012%20Paris&output=embed" class="w-full h-full min-h-[380px] grayscale-[40%]" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-</div>
-</div>
-</section>
-
-<section id="contact" class="relative py-24 md:py-32 bg-ink text-cream overflow-hidden">
-<div class="absolute inset-0 bg-[radial-gradient(ellipse_at_10%_90%,#B83A2688,transparent_55%),radial-gradient(ellipse_at_90%_10%,#C9A46A33,transparent_50%)]" aria-hidden="true"></div>
-<svg viewBox="0 0 100 100" class="absolute right-[-6%] top-[10%] w-[40vw] max-w-[480px] text-cream/10" data-p="-15" fill="none" stroke="currentColor" stroke-width=".5" aria-hidden="true"><path d="M50 18a7 7 0 1 1 7 7v7L15 62h70L57 32"/></svg>
-<div class="relative max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-[1fr_1.2fr] gap-14">
-<div>
-<p class="text-gold text-sm tracking-[.3em] uppercase mb-4" data-r>06 — Contact</p>
-<h2 class="font-display text-4xl sm:text-6xl leading-tight" data-r>Une pièce, une taille, <em class="text-ember">une question ?</em></h2>
-<p class="mt-6 text-cream/75 text-lg leading-relaxed max-w-md" data-r>Laissez-nous un message, ou appelez directement la boutique du lundi au vendredi, de 10h30 à 19h00.</p>
-<a href="tel:+33140098467" class="mag btn mt-8 inline-flex bg-cream text-ink hover:bg-gold font-semibold px-7 py-4 rounded-full" data-r>01 40 09 84 67</a>
-</div>
-<form id="cform" class="bg-cream/[.06] backdrop-blur border border-cream/15 p-6 sm:p-10 rounded-sm grid sm:grid-cols-2 gap-5" data-r novalidate>
-<label class="block"><span class="text-xs uppercase tracking-widest text-cream/70">Nom</span><input required name="nom" autocomplete="name" class="mt-2 w-full bg-transparent border-b border-cream/30 focus:border-ember outline-none py-3 text-cream"></label>
-<label class="block"><span class="text-xs uppercase tracking-widest text-cream/70">Téléphone</span><input required name="tel" type="tel" autocomplete="tel" class="mt-2 w-full bg-transparent border-b border-cream/30 focus:border-ember outline-none py-3 text-cream"></label>
-<label class="block sm:col-span-2"><span class="text-xs uppercase tracking-widest text-cream/70">Vous recherchez</span><select name="sujet" class="mt-2 w-full bg-ink border-b border-cream/30 focus:border-ember outline-none py-3 text-cream"><option>Prêt-à-porter femme</option><option>Prêt-à-porter homme</option><option>Grandes tailles</option><option>Maroquinerie & accessoires</option><option>Autre demande</option></select></label>
-<label class="block sm:col-span-2"><span class="text-xs uppercase tracking-widest text-cream/70">Message</span><textarea name="msg" rows="4" class="mt-2 w-full bg-transparent border-b border-cream/30 focus:border-ember outline-none py-3 text-cream resize-none" placeholder="Taille, style, pièce recherchée…"></textarea></label>
-<button class="mag btn sm:col-span-2 bg-rouge hover:bg-ember text-white font-semibold py-4 rounded-full">Envoyer ma demande</button>
-<p id="fok" class="hidden sm:col-span-2 text-gold text-center" role="status"></p>
+<label class="block"><span class="text-xs uppercase tracking-[.25em] text-ivory/70">Objet</span><select name="objet" class="mt-2 w-full bg-ink/60 border-b border-ivory/30 py-3 focus:border-gold outline-none"><option>Question sur une pièce ou une taille</option><option>Grandes tailles</option><option>Accessoires & maroquinerie</option><option>Autre demande</option></select></label>
+<label class="block"><span class="text-xs uppercase tracking-[.25em] text-ivory/70">Message</span><textarea required name="msg" rows="4" class="mt-2 w-full bg-transparent border-b border-ivory/30 py-3 focus:border-gold outline-none placeholder-ivory/40 resize-none" placeholder="Dites-nous ce que vous recherchez…"></textarea></label>
+<button class="mag w-full bg-gold text-ink font-semibold py-4 rounded-full hover:bg-ivory transition">Envoyer le message</button>
+<p id="fmsg" class="text-sm text-gold min-h-[1.25rem]" role="status" aria-live="polite"></p>
 </form>
 </div>
 </section>
 </main>
 
-<footer class="bg-[#0d0a08] text-cream/70 pt-20 pb-10">
-<div class="max-w-7xl mx-auto px-5 sm:px-8">
-<p class="font-display text-[15vw] lg:text-[10rem] leading-none text-cream/90 italic">Dégriffes<span class="not-italic text-ember">.</span></p>
-<div class="mt-12 grid sm:grid-cols-3 gap-10 border-t border-cream/10 pt-10 text-sm">
-<div><p class="text-cream font-semibold mb-3">Boutique</p><p>178 Rue du Faubourg Saint-Antoine<br>75012 Paris</p><a href="tel:+33140098467" class="block mt-2 hover:text-gold">01 40 09 84 67</a></div>
-<div><p class="text-cream font-semibold mb-3">Horaires</p><p>Lundi – Vendredi : 10h30 – 19h00<br>Samedi & dimanche : fermé</p></div>
-<div><p class="text-cream font-semibold mb-3">Explorer</p><div class="grid grid-cols-2 gap-1"><a href="#apropos" class="hover:text-gold">La maison</a><a href="#services" class="hover:text-gold">Sélection</a><a href="#galerie" class="hover:text-gold">Lookbook</a><a href="#avis" class="hover:text-gold">Avis</a><a href="#infos" class="hover:text-gold">Infos</a><a href="https://www.facebook.com/pages/D%C3%A9griffes-de-Marques/1283226381731859" target="_blank" rel="noopener" class="hover:text-gold">Facebook</a></div></div>
+<footer class="bg-ink text-ivory/70 pt-16 pb-10 border-t border-ivory/10">
+<div class="max-w-7xl mx-auto px-5 md:px-8 grid md:grid-cols-3 gap-10">
+<div><p class="font-serif italic text-3xl text-ivory">Dégriffes</p><p class="text-[10px] tracking-[.45em] uppercase text-gold mt-1">de Marques</p><p class="mt-5 text-sm max-w-xs">Vêtements de marque à prix dégriffés, grandes tailles et accueil chaleureux, au cœur du 12ᵉ.</p></div>
+<div class="text-sm space-y-2"><p class="text-ivory font-semibold">Boutique</p><p>178 Rue du Faubourg Saint-Antoine<br>75012 Paris</p><a href="tel:+33140098467" class="block hover:text-gold">01 40 09 84 67</a><p>Lun – Ven · 10h30 – 19h00</p></div>
+<div class="text-sm space-y-2"><p class="text-ivory font-semibold">Navigation</p><a href="#apropos" class="block hover:text-gold">La boutique</a><a href="#selection" class="block hover:text-gold">Sélection</a><a href="#vitrine" class="block hover:text-gold">Vitrine</a><a href="#contact" class="block hover:text-gold">Contact</a></div>
 </div>
-<div class="mt-12 flex flex-col sm:flex-row justify-between gap-3 text-xs text-cream/60"><p>© <span id="yr"></span> Dégriffes de Marques · BARAKA · SIRET 522 288 588 00018</p><p>Site imaginé par Elaria</p></div>
-</div>
+<div class="max-w-7xl mx-auto px-5 md:px-8 mt-12 pt-6 border-t border-ivory/10 flex flex-col sm:flex-row justify-between gap-3 text-xs"><p>© <span id="yr"></span> Dégriffes de Marques. Tous droits réservés.</p><p>Conception & design : Elaria</p></div>
 </footer>
 
-<div id="lb" class="hidden fixed inset-0 z-[80] bg-ink/95 backdrop-blur items-center justify-center p-5" role="dialog" aria-modal="true" aria-label="Aperçu du lookbook">
-<button id="lbx" class="absolute top-5 right-5 w-12 h-12 rounded-full border border-cream/30 text-cream text-2xl" aria-label="Fermer">×</button>
-<div class="grid md:grid-cols-2 gap-8 max-w-4xl w-full items-center text-cream"><div id="lbart" class="aspect-[4/5] overflow-hidden"></div><div><p id="lbn" class="text-gold tracking-[.3em] text-xs uppercase"></p><p id="lbt" class="font-display text-4xl sm:text-5xl mt-3"></p><p id="lbd" class="mt-4 text-cream/75 text-lg leading-relaxed"></p><a href="#infos" id="lbgo" class="mt-6 inline-flex bg-rouge text-white px-6 py-3 rounded-full font-semibold">Venir en boutique</a></div></div>
+<div id="lb" class="fixed inset-0 z-[70] bg-ink/90 backdrop-blur-sm hidden items-center justify-center p-5" role="dialog" aria-modal="true" aria-label="Aperçu agrandi">
+<button id="lbx" class="absolute top-5 right-5 w-12 h-12 rounded-full bg-ivory text-ink text-2xl" aria-label="Fermer">×</button>
+<div id="lbc" class="w-full max-w-lg"></div>
 </div>
 
-<button id="cbtn" class="fixed bottom-5 right-5 z-[70] w-16 h-16 rounded-full bg-rouge text-white shadow-2xl flex items-center justify-center" aria-label="Ouvrir l'assistant virtuel" aria-expanded="false">
-<span class="ring absolute inset-0 rounded-full bg-rouge" aria-hidden="true"></span>
-<svg class="relative w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="2.6" stroke-linecap="round"/></svg>
+<button id="cbBtn" class="fixed bottom-5 right-5 z-[80] w-16 h-16 rounded-full bg-gold text-ink shadow-2xl flex items-center justify-center" aria-label="Ouvrir l'assistant virtuel" aria-expanded="false" aria-controls="cb">
+<span class="ring absolute inset-0 rounded-full bg-gold" aria-hidden="true"></span>
+<svg class="relative" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
 </button>
-<div id="chat" class="hidden fixed z-[75] inset-0 sm:inset-auto sm:bottom-24 sm:right-5 sm:w-[380px] sm:h-[580px] bg-cream sm:rounded-2xl shadow-2xl flex-col overflow-hidden" role="dialog" aria-label="Assistant virtuel Dégriffes de Marques">
-<div class="bg-ink text-cream px-5 py-4 flex items-center gap-3">
-<div class="w-11 h-11 rounded-full bg-rouge flex items-center justify-center font-display italic text-xl">D</div>
-<div class="flex-1"><p class="font-semibold leading-tight">Dégriffes de Marques</p><p class="text-xs text-cream/70 flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-green-400"></span>Assistant virtuel · en ligne</p></div>
-<button id="cx" class="w-10 h-10 rounded-full hover:bg-cream/10 text-2xl" aria-label="Fermer l'assistant">×</button>
+<div id="cb" class="fixed z-[85] inset-0 sm:inset-auto sm:bottom-24 sm:right-5 sm:w-[380px] sm:h-[560px] sm:rounded-3xl bg-ivory shadow-2xl hidden flex-col overflow-hidden" role="dialog" aria-label="Assistant virtuel Dégriffes de Marques">
+<div class="bg-ink text-ivory px-5 py-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-gold text-ink flex items-center justify-center font-serif italic text-lg">D</div>
+<div class="flex-1"><p class="font-semibold text-sm">Dégriffes de Marques</p><p class="text-xs text-ivory/70 flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>Assistant virtuel · en ligne</p></div>
+<button id="cbX" class="w-9 h-9 rounded-full hover:bg-ivory/10 text-xl" aria-label="Fermer l'assistant">×</button>
 </div>
-<div id="cmsg" class="flex-1 overflow-y-auto p-4 space-y-3" aria-live="polite"></div>
-<div id="cq" class="px-4 pb-2 flex flex-wrap gap-2"></div>
-<form id="cf" class="p-3 border-t border-ink/10 flex gap-2"><label for="ci" class="sr-only">Votre question</label><input id="ci" class="flex-1 bg-sand/60 rounded-full px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-rouge" placeholder="Posez votre question…" autocomplete="off"><button class="w-11 h-11 rounded-full bg-rouge text-white flex items-center justify-center" aria-label="Envoyer"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button></form>
-<p class="text-[10px] text-center text-ink/60 pb-2">Assistant propulsé par Elaria</p>
+<div id="cbM" class="flex-1 overflow-y-auto p-4 space-y-3 text-sm" aria-live="polite"></div>
+<div id="cbQ" class="px-4 pb-2 flex flex-wrap gap-2"></div>
+<form id="cbF" class="border-t border-ink/10 p-3 flex gap-2"><label for="cbI" class="sr-only">Votre question</label><input id="cbI" class="flex-1 bg-white rounded-full px-4 py-2.5 text-sm border border-ink/10 outline-none focus:border-wine" placeholder="Posez votre question…" autocomplete="off"><button class="w-10 h-10 rounded-full bg-wine text-ivory flex items-center justify-center" aria-label="Envoyer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button></form>
+<p class="text-[10px] text-center text-ink/50 pb-2">Assistant propulsé par Elaria</p>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -256,86 +264,101 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opa
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const TEL='<a href="tel:+33140098467" class="font-semibold underline">01 40 09 84 67</a>';
 $('#yr').textContent=new Date().getFullYear();
-const IC={
-hanger:'<path d="M50 34a6 6 0 1 1 6 6v6L18 70h64L56 46"/>',
-dress:'<path d="M43 26h14l-3 16 16 50H30l16-50z"/><path d="M43 26c2 4 12 4 14 0"/>',
-shirt:'<path d="M38 28 22 38l7 13 8-4v40h26V47l8 4 7-13-16-10c-2 6-7 9-12 9s-10-3-12-9z"/><path d="M50 37v50" stroke-dasharray="2 4"/>',
-bag:'<rect x="26" y="48" width="48" height="40" rx="3"/><path d="M38 48v-8a12 12 0 0 1 24 0v8"/><path d="M26 60h48"/>',
-tag:'<path d="M20 60 54 26h22v22L42 82z"/><circle cx="64" cy="38" r="4"/>',
-glasses:'<circle cx="34" cy="60" r="12"/><circle cx="66" cy="60" r="12"/><path d="M46 58c3-3 5-3 8 0M22 56l-6-10M78 56l6-10"/>'
-};
-let gid=0;
-const art=(c1,c2,ic,label)=>{gid++;return`<svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice" class="w-full h-full block" role="img" aria-label="${label}"><defs><linearGradient id="g${gid}" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><rect width="100" height="125" fill="url(#g${gid})"/><circle cx="82" cy="18" r="34" fill="#fff" fill-opacity=".07"/><path d="M20 125V60a30 30 0 0 1 60 0v65" fill="#000" fill-opacity=".12"/><g transform="translate(0 14)" fill="none" stroke="#F5EFE6" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round">${IC[ic]}</g></svg>`};
-const ABOUT=[['#B83A26','#3a140c','hanger','Illustration d\'un cintre, symbole de la boutique'],['#C9A46A','#7a5a2c','tag','Illustration d\'une étiquette dégriffée']];
-$$('[data-art]').forEach(el=>{const a=ABOUT[el.dataset.art];el.innerHTML=art(...a)});
-const SVC=[
-['Prêt-à-porter femme & homme','Des pièces de marques dégriffées pour elle et pour lui, choisies pour leur qualité et leur originalité.','shirt','#2a211b','#15110E'],
-['Grandes tailles','Une attention particulière portée aux grandes tailles, pour que le style ne connaisse aucune limite.','dress','#B83A26','#5a1d12'],
-['Maroquinerie & accessoires','Sacs, petite maroquinerie et accessoires pour signer chaque tenue avec justesse.','bag','#C9A46A','#6b4e24'],
-['Conseil en boutique','Un accueil chaleureux et des conseils personnalisés pour trouver la coupe et la taille qui vous vont.','hanger','#4a3b30','#221B16']];
-$('#svc').innerHTML=SVC.map((s,i)=>`<article class="card bg-cream rounded-sm overflow-hidden flex flex-col"><div class="h-52 overflow-hidden">${art(s[3],s[4],s[2],'Illustration : '+s[0])}</div><div class="p-7 flex-1 flex flex-col"><p class="text-rouge font-display text-lg">0${i+1}</p><h3 class="font-display text-2xl mt-2">${s[0]}</h3><p class="mt-3 text-ink/70 leading-relaxed flex-1">${s[1]}</p><p class="mt-6 pt-4 border-t border-ink/10 text-sm font-semibold">Prix dégriffés · à découvrir en boutique</p></div></article>`).join('');
+
+const ART={
+robe:'<path d="M40 20h20l4 14 16 76H20l16-76z"/><path d="M40 20l-4-10M60 20l4-10"/>',
+manteau:'<path d="M30 22l20 8 20-8 14 18-6 72H22l-6-72z"/><path d="M50 30v82M44 60h2M44 75h2"/>',
+sac:'<rect x="18" y="50" width="64" height="55" rx="8"/><path d="M34 50c0-24 32-24 32 0"/><path d="M18 68h64"/>',
+haut:'<path d="M30 25l12-5 8 8 8-8 12 5 16 20-10 7-6-8v61H30V44l-6 8-10-7z"/>',
+cintre:'<path d="M50 30a8 8 0 1 1 8 8v6l36 30H6l44-30"/>',
+foulard:'<path d="M14 40q18-14 36 0t36 0v40q-18 14-36 0t-36 0z"/><path d="M50 80l-6 34M50 80l8 32"/>',
+tag:'<path d="M14 64 50 28h36v36L50 100z"/><circle cx="70" cy="44" r="6"/>'};
+const svg=(k,c)=>`<svg viewBox="0 0 100 130" class="w-full h-full" fill="none" stroke="${c}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${ART[k]}</svg>`;
+
+const SERV=[
+{n:'Prêt-à-porter féminin',d:'Des pièces de marque à prix dégriffés, renouvelées au gré des arrivages.',k:'robe'},
+{n:'Grandes tailles',d:'Une attention particulière aux grandes tailles, pour que chaque silhouette trouve son style.',k:'haut'},
+{n:'Accessoires & maroquinerie',d:'Sacs et accessoires pour finir une tenue, selon les arrivages du moment.',k:'sac'},
+{n:'Conseil personnalisé',d:'Un accueil chaleureux et des conseils sincères pour trouver la pièce qui vous ressemble.',k:'cintre'}];
+$('#cards').innerHTML=SERV.map((s,i)=>`<article class="card group bg-ivory/[.05] border border-ivory/10 rounded-3xl p-7 transition duration-500 hover:bg-ivory/[.09] hover:border-gold/40">
+<div class="flex justify-between items-start"><span class="font-serif italic text-gold">0${i+1}</span><div class="w-16 h-20 transition duration-500 group-hover:-rotate-6 group-hover:scale-110">${svg(s.k,'#E3B5AC')}</div></div>
+<h3 class="font-serif text-2xl mt-6">${s.n}</h3><p class="text-ivory/70 mt-3 leading-relaxed text-sm">${s.d}</p>
+<p class="mt-6 text-xs uppercase tracking-[.25em] text-gold">${i==3?'En boutique':'Prix dégriffés'}</p></article>`).join('');
+
 const GAL=[
-['Femme','Silhouettes de marques','Des pièces féminines dégriffées, originales et de qualité, à prix doux.','dress','#B83A26','#3a140c','col-span-2 row-span-2'],
-['Homme','L\'allure sans le prix fort','Une sélection masculine de marques pour un vestiaire juste et durable.','shirt','#3b2f27','#15110E','row-span-1'],
-['Grandes tailles','Le style pour toutes les tailles','L\'une de nos spécialités : des marques dans des tailles généreuses, avec le conseil qui va avec.','hanger','#C9A46A','#6b4e24','row-span-2'],
-['Maroquinerie','Le détail qui change tout','Sacs et petite maroquinerie pour accompagner vos tenues au quotidien.','bag','#7a2a1c','#2a110b','row-span-1'],
-['Accessoires','Finitions de style','Les accessoires qui complètent une silhouette et lui donnent du caractère.','glasses','#5a4a3d','#221B16','row-span-1'],
-['Pièces originales','Les trouvailles du Faubourg','Des articles originaux qui font le plaisir de la chasse aux bonnes affaires.','tag','#E0573C','#8a2a18','col-span-2 md:col-span-1 row-span-1']];
-$('#gal').innerHTML=GAL.map((g,i)=>`<button class="tile group relative overflow-hidden rounded-sm text-left ${g[6]}" data-g="${i}" aria-label="Voir : ${g[0]}">${art(g[4],g[5],g[3],g[0]+' — '+g[1])}<span class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent"></span><span class="absolute bottom-0 left-0 p-5"><span class="block text-[10px] tracking-[.3em] uppercase text-gold">0${i+1}</span><span class="block font-display text-2xl sm:text-3xl text-cream">${g[0]}</span></span><span class="absolute top-4 right-4 w-10 h-10 rounded-full bg-cream text-ink flex items-center justify-center scale-75 group-hover:scale-100 transition">+</span></button>`).join('');
-const lb=$('#lb');let lastF;
-const closeLb=()=>{lb.classList.add('hidden');lb.classList.remove('flex');lastF&&lastF.focus()};
-$$('[data-g]').forEach(b=>b.onclick=()=>{const g=GAL[b.dataset.g];lastF=b;$('#lbart').innerHTML=art(g[4],g[5],g[3],g[0]);$('#lbn').textContent=g[0];$('#lbt').textContent=g[1];$('#lbd').textContent=g[2];lb.classList.remove('hidden');lb.classList.add('flex');$('#lbx').focus();if(!RM)gsap.fromTo('#lb>div',{y:30,scale:.97},{y:0,scale:1,duration:.5,ease:'power3.out'})});
-$('#lbx').onclick=closeLb;lb.onclick=e=>{if(e.target===lb)closeLb()};$('#lbgo').onclick=closeLb;
-const hdr=$('#hdr');
-const onS=()=>{const s=scrollY>40;hdr.classList.toggle('bg-ink/80',s);hdr.classList.toggle('backdrop-blur-xl',s);hdr.classList.toggle('py-3',s);hdr.classList.toggle('py-6',!s);hdr.classList.toggle('shadow-lg',s)};
-addEventListener('scroll',onS,{passive:true});onS();
+{t:'Robes',s:'Coupes fluides & belles matières',k:'robe',bg:'from-wine to-clay',c:'#F5EFE6',x:'col-span-2 row-span-2'},
+{t:'Vestes & manteaux',s:'Les pièces qui structurent une tenue',k:'manteau',bg:'from-sand to-rose',c:'#4A2433',x:''},
+{t:'Maroquinerie',s:'Selon arrivages',k:'sac',bg:'from-plum to-ink',c:'#C9A46A',x:'row-span-2'},
+{t:'Hauts & chemisiers',s:'Du quotidien au plus habillé',k:'haut',bg:'from-rose to-gold',c:'#1F1418',x:''},
+{t:'Grandes tailles',s:'Le style pour toutes les silhouettes',k:'cintre',bg:'from-clay to-plum',c:'#F5EFE6',x:'col-span-2'},
+{t:'Accessoires',s:'La touche finale',k:'foulard',bg:'from-ivory to-sand',c:'#6B2F42',x:''},
+{t:'Prix dégriffés',s:'La griffe, sans le prix',k:'tag',bg:'from-gold to-clay',c:'#1F1418',x:'col-span-2 md:col-span-1'}];
+$('#gal').innerHTML=GAL.map((g,i)=>`<button class="tile ${g.x} relative rounded-3xl overflow-hidden bg-gradient-to-br ${g.bg} text-left" data-i="${i}" aria-label="Agrandir : ${g.t}">
+<div class="tile-art absolute inset-0 flex items-center justify-center p-8"><div class="h-full max-h-56 aspect-[10/13]">${svg(g.k,g.c)}</div></div>
+<div class="absolute inset-x-0 bottom-0 p-4 md:p-5 bg-gradient-to-t from-ink/80 to-transparent text-ivory"><p class="font-serif text-lg md:text-xl">${g.t}</p><p class="text-xs text-ivory/80">${g.s}</p></div></button>`).join('');
+const lb=$('#lb');
+const closeLb=()=>{lb.classList.add('hidden');lb.classList.remove('flex')};
+$$('.tile').forEach(b=>b.onclick=()=>{const g=GAL[b.dataset.i];$('#lbc').innerHTML=`<div class="rounded-3xl overflow-hidden bg-gradient-to-br ${g.bg} aspect-[4/5] flex items-center justify-center p-12"><div class="h-full aspect-[10/13]">${svg(g.k,g.c)}</div></div><p class="font-serif text-3xl text-ivory mt-5">${g.t}</p><p class="text-ivory/70">${g.s}</p>`;lb.classList.remove('hidden');lb.classList.add('flex');$('#lbx').focus();if(!RM)gsap.from('#lbc',{scale:.92,opacity:0,duration:.5,ease:'power3.out'})});
+$('#lbx').onclick=closeLb;lb.onclick=e=>{if(e.target===lb)closeLb()};
+
+const DAYS=['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
+const now=new Date(),d=now.getDay(),m=now.getHours()*60+now.getMinutes();
+$('#hours').innerHTML=[1,2,3,4,5,6,0].map(i=>`<li class="flex justify-between ${i===d?'text-gold font-semibold':''}"><span>${DAYS[i]}</span><span>${i>0&&i<6?'10h30 – 19h00':'Fermé'}</span></li>`).join('');
+const open=d>0&&d<6&&m>=630&&m<1140;$('#openNow').textContent=open?'● Ouvert maintenant':'Fermé actuellement';
+
+const hdr=$('#hdr');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>40),{passive:true});
 const bg=$('#burger'),mn=$('#mnav');
-const setM=o=>{mn.classList.toggle('-translate-y-full',!o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');const sp=bg.children;sp[0].style.transform=o?'translateY(3.5px) rotate(45deg)':'';sp[1].style.transform=o?'translateY(-3.5px) rotate(-45deg)':'';document.body.style.overflow=o?'hidden':'';if(o&&!RM)gsap.from('.ml',{y:40,duration:.6,stagger:.06,delay:.25,ease:'power3.out'})};
-bg.onclick=()=>setM(mn.classList.contains('-translate-y-full'));
-$$('.ml,#mnav a').forEach(a=>a.addEventListener('click',()=>setM(false)));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){setM(false);closeLb();closeChat()}});
-$('#cform').onsubmit=e=>{e.preventDefault();const f=e.target,ok=$('#fok');if(!f.nom.value.trim()||!f.tel.value.trim()){ok.textContent='Merci d\'indiquer votre nom et votre téléphone.';ok.classList.remove('hidden');return}ok.textContent='Merci '+f.nom.value.trim()+' ! Votre demande a bien été enregistrée. Pour une réponse immédiate : 01 40 09 84 67.';ok.classList.remove('hidden');f.reset()};
+const tog=o=>{mn.classList.toggle('translate-x-full',!o);bg.setAttribute('aria-expanded',o);mn.setAttribute('aria-hidden',!o);const s=bg.children;s[0].style.transform=o?'translateY(3.5px) rotate(45deg)':'';s[1].style.transform=o?'translateY(-3.5px) rotate(-45deg)':'';document.body.style.overflow=o?'hidden':'';if(o&&!RM&&window.gsap)gsap.from('.ml',{x:40,opacity:0,stagger:.06,duration:.5,delay:.15})};
+bg.onclick=()=>tog(bg.getAttribute('aria-expanded')!=='true');$$('.ml').forEach(a=>a.onclick=()=>tog(false));
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeLb();tog(false);chat(false)}});
+
+$('#form').onsubmit=e=>{e.preventDefault();const f=e.target;if(!f.nom.value.trim()||!f.tel.value.trim()||!f.msg.value.trim()){$('#fmsg').textContent='Merci de renseigner votre nom, votre téléphone et votre message.';return}$('#fmsg').innerHTML='Merci '+f.nom.value.trim().replace(/</g,'')+' ! Votre message a bien été pris en compte. Pour une réponse immédiate : 01 40 09 84 67.';f.reset()};
+
+if(window.gsap&&!RM){
 gsap.registerPlugin(ScrollTrigger);
-const cnt=el=>{const t=+el.dataset.count,d=+(el.dataset.dec||0),o={v:+(el.dataset.from||0)};gsap.to(o,{v:t,duration:2,ease:'power2.out',onUpdate:()=>el.textContent=o.v.toFixed(d).replace('.',',')})};
-if(!RM){
-gsap.from('.hw>span',{yPercent:115,duration:1.1,stagger:.08,delay:1.05,ease:'power4.out'});
-gsap.from('[data-hero]',{y:30,opacity:0,duration:1,stagger:.12,delay:1.4,ease:'power3.out'});
-$$('[data-r]').forEach(el=>gsap.from(el,{y:50,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}}));
+const h=$('#htitle');
+[...h.childNodes].forEach(n=>{const wrap=t=>t.split(/(\s+)/).map(w=>w.trim()?`<span class="wrap"><span class="w">${w}</span></span>`:w).join('');if(n.nodeType===3){const s=document.createElement('span');s.innerHTML=wrap(n.textContent);n.replaceWith(s)}else n.innerHTML=wrap(n.textContent)});
+gsap.from('.w',{yPercent:110,duration:1,stagger:.08,ease:'power4.out',delay:.9});
+gsap.from('.hero-k',{y:24,opacity:0,duration:.9,stagger:.12,delay:1.1,ease:'power3.out'});
+$$('[data-r]').forEach(el=>gsap.from(el,{y:50,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 85%',once:true}}));
 $$('[data-rs]').forEach(el=>gsap.from(el.children,{y:50,opacity:0,duration:.9,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 85%',once:true}}));
-$$('[data-p]').forEach(el=>gsap.to(el,{yPercent:+el.dataset.p,ease:'none',scrollTrigger:{trigger:el.parentElement,start:'top bottom',end:'bottom top',scrub:true}}));
-$$('[data-count]').forEach(el=>ScrollTrigger.create({trigger:el,start:'top 90%',once:true,onEnter:()=>cnt(el)}));
+gsap.to('.px',{yPercent:-6,ease:'none',scrollTrigger:{trigger:'#apropos',scrub:true}});
+gsap.to('.px2',{yPercent:-18,ease:'none',scrollTrigger:{trigger:'#apropos',scrub:true}});
+$$('.cnt').forEach(c=>{const o={v:0},v=+c.dataset.v,dd=+c.dataset.d;gsap.to(o,{v,duration:1.8,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 90%',once:true},onUpdate:()=>c.textContent=o.v.toFixed(dd).replace('.',',')})});
 if(matchMedia('(pointer:fine)').matches)$$('.mag').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.25,y:(e.clientY-r.top-r.height/2)*.35,duration:.4})});b.addEventListener('mouseleave',()=>gsap.to(b,{x:0,y:0,duration:.6,ease:'elastic.out(1,.4)'}))});
 }
-const TEL='<a href="tel:+33140098467" class="font-semibold text-rouge underline">01 40 09 84 67</a>';
+
+const cb=$('#cb'),cbM=$('#cbM'),cbBtn=$('#cbBtn');let started=false;
 const A={
-sel:'Chez Dégriffes de Marques, vous trouverez du prêt-à-porter de marques dégriffées pour femmes et hommes, des grandes tailles, ainsi que de la maroquinerie et des accessoires. La sélection évolue : le mieux est de passer en boutique !',
-hor:'La boutique est ouverte du <b>lundi au vendredi, de 10h30 à 19h00</b>. Elle est fermée le samedi et le dimanche.',
-adr:'Nous sommes au <b>178 Rue du Faubourg Saint-Antoine, 75012 Paris</b>. <a href="https://maps.google.com/?cid=5281341149788397828&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="text-rouge underline">Ouvrir l\'itinéraire</a>',
-gt:'Oui, les grandes tailles font partie de nos points forts ✨ Pour savoir si une pièce ou une taille précise est disponible, appelez la boutique au '+TEL+'.',
-prix:'Nos articles de marques sont proposés à prix dégriffés. Les prix varient selon les pièces : pour un renseignement précis, appelez-nous au '+TEL+'. La carte bancaire est acceptée.',
-rdv:'Vous pouvez passer en boutique aux horaires d\'ouverture, du lundi au vendredi de 10h30 à 19h00. Pour toute demande particulière, appelez-nous au '+TEL+'.',
-tel:'Vous pouvez joindre la boutique au '+TEL+', du lundi au vendredi de 10h30 à 19h00.',
-def:'Je n\'ai pas cette information sous la main 🙂 Le plus simple est d\'appeler la boutique au '+TEL+' : vous serez conseillé avec plaisir.'};
-const Q=[['Ce que vous proposez','sel'],['Horaires','hor'],['Adresse & accès','adr'],['Grandes tailles','gt'],['Prix & paiement','prix']];
-const cm=$('#cmsg'),chat=$('#chat'),cb=$('#cbtn');let started=false;
-const bub=(h,me)=>{const d=document.createElement('div');d.className='flex '+(me?'justify-end':'justify-start');d.innerHTML=`<div class="max-w-[85%] px-4 py-3 text-sm leading-relaxed rounded-2xl ${me?'bg-rouge text-white rounded-br-sm':'bg-white text-ink rounded-bl-sm shadow-sm'}">${h}</div>`;cm.appendChild(d);cm.scrollTop=cm.scrollHeight;if(!RM)gsap.from(d,{y:12,duration:.35,ease:'power2.out'})};
-const bot=h=>{const t=document.createElement('div');t.className='flex';t.innerHTML='<div class="dots bg-white shadow-sm rounded-2xl px-4 py-3 flex gap-1" aria-label="L\'assistant est en train d\'écrire"><span class="w-2 h-2 rounded-full bg-ink/40"></span><span class="w-2 h-2 rounded-full bg-ink/40"></span><span class="w-2 h-2 rounded-full bg-ink/40"></span></div>';cm.appendChild(t);cm.scrollTop=cm.scrollHeight;setTimeout(()=>{t.remove();bub(h)},RM?200:900)};
-$('#cq').innerHTML=Q.map(q=>`<button class="text-xs border border-rouge/40 text-rouge hover:bg-rouge hover:text-white rounded-full px-3 py-2 transition" data-q="${q[1]}">${q[0]}</button>`).join('');
-$$('[data-q]').forEach(b=>b.onclick=()=>{bub(b.textContent,1);bot(A[b.dataset.q])});
+sel:`Chez Dégriffes de Marques, vous trouverez surtout du <b>prêt-à-porter féminin de marque à prix dégriffés</b>, ainsi que des accessoires et de la maroquinerie selon les arrivages. 👗`,
+hor:`Nous vous accueillons du <b>lundi au vendredi, de 10h30 à 19h00</b>. La boutique est fermée le samedi et le dimanche.`,
+adr:`Retrouvez-nous au <b>178 Rue du Faubourg Saint-Antoine, 75012 Paris</b>. <a class="underline font-semibold" target="_blank" rel="noopener" href="https://maps.google.com/?cid=5281341149788397828&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">Ouvrir l'itinéraire</a>`,
+gt:`Oui ! La boutique porte une <b>attention particulière aux grandes tailles</b>. Les modèles disponibles varient selon les arrivages : appelez le ${TEL} pour vérifier avant de passer.`,
+prix:`Nos pièces de marque sont proposées à <b>prix dégriffés</b>. Les prix varient selon les pièces et les arrivages : pour un renseignement précis, appelez le ${TEL}.`,
+pay:`Le <b>paiement par carte</b> est accepté en boutique.`,
+tel:`Vous pouvez joindre la boutique au ${TEL}, du lundi au vendredi de 10h30 à 19h00.`,
+rdv:`Pas besoin de rendez-vous : passez simplement en boutique du lundi au vendredi, 10h30–19h00. Pour toute question, appelez le ${TEL}.`,
+def:`Je n'ai pas cette information, mais l'équipe se fera un plaisir de vous répondre au ${TEL}.`};
+const Q=[['Ce que vous trouverez','sel'],['Horaires','hor'],['Adresse & accès','adr'],['Grandes tailles','gt'],['Tarifs','prix']];
+const bubble=(h,me)=>{const d=document.createElement('div');d.className='flex '+(me?'justify-end':'');d.innerHTML=`<div class="max-w-[85%] px-4 py-2.5 rounded-2xl ${me?'bg-wine text-ivory rounded-br-md':'bg-white border border-ink/10 rounded-bl-md'}">${h}</div>`;cbM.appendChild(d);cbM.scrollTop=cbM.scrollHeight;if(window.gsap&&!RM)gsap.from(d,{y:10,opacity:0,duration:.35});return d};
+const reply=k=>{const t=bubble('<span class="dots inline-flex gap-1" aria-label="En train d\'écrire"><span class="w-1.5 h-1.5 rounded-full bg-ink/40"></span><span class="w-1.5 h-1.5 rounded-full bg-ink/40"></span><span class="w-1.5 h-1.5 rounded-full bg-ink/40"></span></span>');setTimeout(()=>{t.remove();bubble(A[k])},800)};
+const ask=(txt,k)=>{bubble(txt.replace(/</g,'&lt;'),true);reply(k)};
+$('#cbQ').innerHTML=Q.map(q=>`<button class="text-xs border border-wine/30 text-wine px-3 py-1.5 rounded-full hover:bg-wine hover:text-ivory transition" data-k="${q[1]}">${q[0]}</button>`).join('');
+$$('#cbQ button').forEach(b=>b.onclick=()=>ask(b.textContent,b.dataset.k));
 const kw=t=>{t=t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 if(/horaire|heure|ouvert|ferme|samedi|dimanche|quand/.test(t))return'hor';
-if(/grande|taille|xl|ronde/.test(t))return'gt';
-if(/prix|tarif|cher|cout|combien|carte|paiement|cb|payer/.test(t))return'prix';
-if(/rdv|rendez|reserv/.test(t))return'rdv';
+if(/prix|tarif|cout|combien|cher|solde/.test(t))return'prix';
+if(/rdv|rendez/.test(t))return'rdv';
 if(/adresse|acces|ou |venir|metro|plan|itineraire/.test(t))return'adr';
-if(/tel|numero|appeler|joindre|contact/.test(t))return'tel';
-if(/vetement|femme|homme|marque|sac|maroquin|accessoire|propos|vend|collection|robe|pantalon/.test(t))return'sel';
-if(/bonjour|salut|hello|bonsoir/.test(t))return'hi';return'def'};
-$('#cf').onsubmit=e=>{e.preventDefault();const v=$('#ci').value.trim();if(!v)return;bub(v.replace(/[<>&]/g,''),1);$('#ci').value='';const k=kw(v);bot(k==='hi'?'Bonjour ! Comment puis-je vous aider ? Horaires, adresse, grandes tailles… je suis là pour vous renseigner.':A[k])};
-function openChat(){chat.classList.remove('hidden');chat.classList.add('flex');cb.setAttribute('aria-expanded','true');if(!RM)gsap.fromTo(chat,{y:30,scale:.95,transformOrigin:'bottom right'},{y:0,scale:1,duration:.45,ease:'power3.out'});if(!started){started=true;bot('Bonjour et bienvenue chez <b>Dégriffes de Marques</b> 👋 Je suis l\'assistant virtuel de la boutique. Que souhaitez-vous savoir ?')}setTimeout(()=>$('#ci').focus(),100)}
-function closeChat(){if(chat.classList.contains('hidden'))return;chat.classList.add('hidden');chat.classList.remove('flex');cb.setAttribute('aria-expanded','false');cb.focus()}
-cb.onclick=()=>chat.classList.contains('hidden')?openChat():closeChat();$('#cx').onclick=closeChat;
+if(/tel|appeler|numero|joindre/.test(t))return'tel';
+if(/grande|taille|xl|ronde/.test(t))return'gt';
+if(/carte|cb|paie|paye/.test(t))return'pay';
+if(/vetement|robe|marque|sac|accessoire|maroquin|produit|trouver|vend/.test(t))return'sel';return'def'};
+$('#cbF').onsubmit=e=>{e.preventDefault();const v=$('#cbI').value.trim();if(!v)return;$('#cbI').value='';ask(v,kw(v))};
+function chat(o){if(o===undefined)o=cb.classList.contains('hidden');cb.classList.toggle('hidden',!o);cb.classList.toggle('flex',o);cbBtn.setAttribute('aria-expanded',o);if(o){if(window.gsap&&!RM)gsap.from(cb,{y:30,opacity:0,scale:.96,duration:.45,ease:'power3.out'});if(!started){started=true;setTimeout(()=>bubble('Bonjour et bienvenue chez <b>Dégriffes de Marques</b> ! 👋 Je suis l\'assistant virtuel de la boutique. Comment puis-je vous aider ?'),250)}setTimeout(()=>$('#cbI').focus(),300)}}
+cbBtn.onclick=()=>chat();$('#cbX').onclick=()=>chat(false);
 </script>
 <a href="https://elaria.fr" target="_blank" rel="noopener" style="position:fixed;left:16px;bottom:16px;z-index:99999;font:500 12px/1 system-ui,-apple-system,sans-serif;background:rgba(17,17,17,.85);color:#fff;padding:10px 14px;border-radius:999px;text-decoration:none;backdrop-filter:blur(6px);letter-spacing:.02em">Maquette conçue par Elaria</a>
 <script>(function(){function hid(e){var c=getComputedStyle(e);return (c.opacity==='0'||c.visibility==='hidden')&&c.position!=='absolute'&&c.position!=='fixed';}function show(e){e.style.setProperty('opacity','1','important');e.style.setProperty('visibility','visible','important');e.style.setProperty('transform','none','important');}var skip='[role=dialog],[aria-modal],[class*=chat],[id*=chat],[class*=lightbox],[id*=lightbox],[class*=loader],[id*=loader],[class*=menu],[id*=menu],[class*=modal],[id*=modal]';var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var e=en.target;io.unobserve(e);setTimeout(function(){if(hid(e))show(e);},1500);}});});function scan(){document.querySelectorAll('body *').forEach(function(e){if(e.closest(skip))return;if(hid(e)&&!(e.parentElement&&hid(e.parentElement)))io.observe(e);});}window.addEventListener('load',function(){setTimeout(scan,800);setTimeout(scan,4000);});document.querySelectorAll('img').forEach(function(i){function bad(){i.style.opacity='0';}if(i.complete&&i.naturalWidth===0)bad();else i.addEventListener('error',bad);});})();</script>
