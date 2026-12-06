@@ -5,268 +5,313 @@
 <style>@media (max-width:640px){body{padding-bottom:96px!important}}</style>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Design Room — Coiffeur et barbier, rue Fabert à Metz</title>
-<meta name="description" content="Design Room, salon de coiffure et barbier à l'étage du 1-3 rue Fabert, dans la vieille ville de Metz. Coupe, couleur, mèches, lissages Ybera, barbier. Réservation sur Planity.">
+<title>Design Room · Coiffeur et barbier, 1-3 rue Fabert à Metz</title>
+<meta name="description" content="Design Room, salon de coiffure et barbier au 1-3 rue Fabert, à deux pas de la cathédrale de Metz. Coupes, couleurs, soins Redken, Davines, lissages Ybera. Réservation sur Planity.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-tailwind.config={theme:{extend:{colors:{noir:'#121110',ink:'#1C1B19',line:'#2E2C29',beige:'#ECE4D6',sable:'#BFB29C',bois:'#B98454'},fontFamily:{display:['Jost','sans-serif'],sans:['Manrope','sans-serif']}}}}
+tailwind.config={theme:{extend:{colors:{ink:'#111110',coal:'#1a1a19',ash:'#2a2927',sand:'#E7DCC9',sand2:'#D6C7AE',mute:'#B3AA9C'},fontFamily:{display:['Syne','sans-serif'],sans:['Manrope','system-ui','sans-serif']}}}}
 </script>
 <style>
 html{scroll-behavior:smooth}
-body{font-feature-settings:"tnum" 1;-webkit-font-smoothing:antialiased}
+body{font-family:Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .tnum{font-variant-numeric:tabular-nums}
-:focus-visible{outline:2px solid #ECE4D6;outline-offset:3px}
-.ph{overflow:hidden}
-.ph img{transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .6s}
-.ph:hover img{transform:scale(1.05)}
-.gal img{filter:saturate(.85)}
-.gal:hover img{filter:saturate(1.05)}
-.btn{transition:background-color .3s,color .3s,border-color .3s}
-#menu{transition:transform .5s cubic-bezier(.7,0,.2,1)}
-.dots span{animation:b 1s infinite}.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
-@keyframes b{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-4px)}}
-@keyframes ring{0%{box-shadow:0 0 0 0 rgba(236,228,214,.45)}70%{box-shadow:0 0 0 14px rgba(236,228,214,0)}100%{box-shadow:0 0 0 0 rgba(236,228,214,0)}}
-#chatBtn{animation:ring 2.6s infinite}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}
+.ln>span{display:block}
+:focus-visible{outline:2px solid #E7DCC9;outline-offset:3px}
+.ul{position:relative}
+.ul::after{content:"";position:absolute;left:0;bottom:-3px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.ul:hover::after,.ul:focus-visible::after{transform:scaleX(1);transform-origin:left}
+.zm{overflow:hidden}
+.zm img{transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.zm:hover img{transform:scale(1.06)}
+.row{transition:background-color .4s,padding .4s}
+.row:hover{background:rgba(17,17,16,.05);padding-left:.75rem;padding-right:.75rem}
+.mq{animation:mq 42s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.ring::before{content:"";position:absolute;inset:0;border-radius:9999px;border:1px solid #E7DCC9;animation:ring 2.4s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.dots span{display:inline-block;width:6px;height:6px;border-radius:9999px;background:#B3AA9C;margin:0 2px;animation:bl 1s infinite}
+.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mq,.ring::before,.dots span{animation:none}.zm img{transition:none}}
 </style>
 </head>
-<body class="bg-noir text-beige font-sans pb-24 md:pb-0">
+<body class="bg-ink text-sand pb-24 lg:pb-0">
 
-<header id="hdr" class="fixed inset-x-0 top-0 z-40 transition-colors duration-300">
-<div class="max-w-[1500px] mx-auto px-5 md:px-10 h-[72px] flex items-center justify-between">
-<a href="#top" class="font-display font-light leading-none text-[26px] tracking-tight" aria-label="Design Room, retour en haut">design room<span class="block text-[10px] tracking-[.35em] font-normal text-sable mt-1">METZ</span></a>
-<nav class="hidden lg:flex items-center gap-9 text-[14px] font-medium" aria-label="Navigation principale">
-<a href="#salon" class="hover:text-bois transition-colors">Le salon</a><a href="#prestations" class="hover:text-bois transition-colors">Prestations</a><a href="#realisations" class="hover:text-bois transition-colors">Réalisations</a><a href="#infos" class="hover:text-bois transition-colors">Infos pratiques</a><a href="#contact" class="hover:text-bois transition-colors">Contact</a>
-</nav>
-<div class="flex items-center gap-3">
-<a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="btn hidden sm:inline-block bg-beige text-noir px-5 py-2.5 text-[14px] font-semibold hover:bg-bois hover:text-noir">Réserver</a>
-<button id="burger" class="lg:hidden w-11 h-11 flex flex-col justify-center items-center gap-1.5" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span class="w-6 h-px bg-beige"></span><span class="w-6 h-px bg-beige"></span></button>
-</div>
-</div>
+<header id="hdr" class="fixed top-0 inset-x-0 z-50 transition-all duration-500 py-5">
+ <div class="max-w-[1500px] mx-auto px-5 sm:px-8 flex items-center justify-between gap-6">
+  <a href="#top" class="leading-[.85] font-light text-[22px] tracking-tight" aria-label="Design Room, retour en haut">design<br><span class="pl-5">room</span></a>
+  <nav class="hidden lg:flex items-center gap-9 text-[14px] font-medium" aria-label="Navigation principale">
+   <a href="#salon" class="ul">Le salon</a><a href="#prestations" class="ul">Prestations</a><a href="#realisations" class="ul">Réalisations</a><a href="#infos" class="ul">Infos pratiques</a><a href="#contact" class="ul">Contact</a>
+  </nav>
+  <div class="flex items-center gap-3">
+   <a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="hidden sm:inline-flex bg-sand text-ink px-5 py-2.5 text-[14px] font-semibold hover:bg-white transition-colors duration-300">Réserver</a>
+   <button id="burger" class="lg:hidden w-11 h-11 flex flex-col justify-center items-center gap-[6px]" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mnav">
+    <span class="block w-6 h-px bg-sand transition-transform"></span><span class="block w-6 h-px bg-sand transition-transform"></span>
+   </button>
+  </div>
+ </div>
 </header>
 
-<div id="menu" class="fixed inset-0 z-50 bg-noir translate-x-full lg:hidden flex flex-col px-6 pt-6 pb-10" aria-hidden="true">
-<div class="flex justify-between items-center h-[48px]"><span class="font-display font-light text-2xl">design room</span><button id="close" class="w-11 h-11 text-3xl leading-none" aria-label="Fermer le menu">&times;</button></div>
-<nav class="flex flex-col gap-5 mt-12 font-display text-[34px] font-normal" aria-label="Navigation mobile">
-<a href="#salon" class="ml">Le salon</a><a href="#prestations" class="ml">Prestations</a><a href="#realisations" class="ml">Réalisations</a><a href="#infos" class="ml">Infos pratiques</a><a href="#contact" class="ml">Contact</a>
-</nav>
-<div class="mt-auto space-y-3 text-[15px]"><a href="tel:+33387188325" class="block tnum">03 87 18 83 25</a><a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="block bg-beige text-noir text-center py-3.5 font-semibold">Réserver sur Planity</a></div>
+<div id="mnav" class="hidden fixed inset-0 z-40 bg-ink flex-col justify-center px-8">
+ <nav class="flex flex-col gap-5 font-display text-[clamp(2rem,9vw,3rem)] font-bold" aria-label="Menu mobile">
+  <a href="#salon">Le salon</a><a href="#prestations">Prestations</a><a href="#realisations">Réalisations</a><a href="#infos">Infos pratiques</a><a href="#contact">Contact</a>
+ </nav>
+ <div class="mt-10 flex flex-col gap-3 text-[15px]">
+  <a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="bg-sand text-ink px-5 py-3 font-semibold text-center">Réserver sur Planity</a>
+  <a href="tel:+33387188325" class="border border-sand/40 px-5 py-3 text-center tnum">03 87 18 83 25</a>
+ </div>
 </div>
 
 <main id="top">
-<section class="relative min-h-[100svh] flex items-end overflow-hidden">
-<img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcfpkgpcAoswaLC4lYCU6ocbZJBuJtHg3Q5elOKFIsH638nlN85HYSxb1vAH8-fkJ6e31cC8hq8bPkUGab1gBMJu72nnIdjXBkaQ_A0QN4hJTmf-F1eVFGR3klWV2sNkxS5YiTmg43YyNFh=s4800-w1600" alt="Longue chevelure brun chocolat aux reflets cerise, lissée et ondulée, réalisée chez Design Room devant le mur de bois noirci" class="hero-img absolute inset-0 w-full h-full object-cover object-[60%_30%]">
-<div class="absolute inset-0 bg-gradient-to-t from-noir via-noir/70 to-noir/30"></div>
-<div class="absolute inset-0 bg-gradient-to-r from-noir/85 via-noir/40 to-transparent"></div>
-<div class="relative max-w-[1500px] w-full mx-auto px-5 md:px-10 pb-16 md:pb-24 pt-32">
-<h1 class="font-display font-normal leading-[1.02] tracking-tight text-[clamp(2.5rem,7vw,6.2rem)] max-w-[15ch]"><span class="hl block">Un étage au-dessus</span><span class="hl block">de la rue Fabert</span></h1>
-<p class="hero-p mt-6 max-w-[46ch] text-[17px] md:text-[19px] leading-relaxed text-beige/90">Coupe, couleur, mèches, lissages Ybera et barbier, dans un salon noir mat et bois brut niché au cœur de la vieille ville de Metz, à deux pas de la cathédrale.</p>
-<div class="hero-b mt-9 flex flex-wrap gap-3">
-<a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="btn bg-beige text-noir px-7 py-4 font-semibold text-[15px] hover:bg-bois">Réserver sur Planity</a>
-<a href="tel:+33387188325" class="btn border border-beige/50 px-7 py-4 font-semibold text-[15px] tnum hover:bg-beige hover:text-noir">Appeler le 03 87 18 83 25</a>
-</div>
-<p class="hero-p mt-10 text-[14px] text-sable">Noté 4,7 sur 5 par 187 clients sur Google.</p>
-</div>
+<section id="hero" class="relative h-[100svh] min-h-[560px] overflow-hidden">
+ <div id="heroWrap" class="absolute inset-x-0 -top-[6%] h-[112%]">
+  <img id="heroImg" src="https://lh3.googleusercontent.com/grass-cs/AABkmLcfpkgpcAoswaLC4lYCU6ocbZJBuJtHg3Q5elOKFIsH638nlN85HYSxb1vAH8-fkJ6e31cC8hq8bPkUGab1gBMJu72nnIdjXBkaQ_A0QN4hJTmf-F1eVFGR3klWV2sNkxS5YiTmg43YyNFh=s4800-w1600" alt="Longue chevelure brun cerise, lisse et ondulée sur les pointes, réalisée chez Design Room" class="w-full h-full object-cover object-[70%_30%] lg:object-[75%_35%]">
+ </div>
+ <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 to-ink/30 lg:bg-gradient-to-r lg:from-ink/95 lg:via-ink/60 lg:to-transparent"></div>
+ <div class="relative h-full max-w-[1500px] mx-auto px-5 sm:px-8 flex flex-col justify-end pb-16 sm:pb-20 lg:justify-center lg:pb-0">
+  <h1 class="font-display font-bold leading-[.98] tracking-tight text-[clamp(2.3rem,7.4vw,6rem)] max-w-[14ch]">
+   <span class="ln"><span>Coiffeur et barbier</span></span><span class="ln"><span>à deux pas de</span></span><span class="ln"><span>la cathédrale</span></span>
+  </h1>
+  <p class="hf mt-6 max-w-[46ch] text-[16px] sm:text-[18px] text-sand/90 leading-relaxed">Au 1-3 rue Fabert, un salon aux murs noir mat où l'on coupe, colore, soigne et taille la barbe, du lundi au samedi.</p>
+  <div class="hf mt-8 flex flex-wrap gap-3">
+   <a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="bg-sand text-ink px-6 py-3.5 text-[15px] font-semibold hover:bg-white transition-colors duration-300">Réserver en ligne</a>
+   <a href="tel:+33387188325" class="border border-sand/50 px-6 py-3.5 text-[15px] font-medium hover:bg-sand hover:text-ink transition-colors duration-300 tnum">Appeler le 03 87 18 83 25</a>
+  </div>
+ </div>
 </section>
 
-<section id="salon" class="py-24 md:py-36">
-<div class="max-w-[1400px] mx-auto px-5 md:px-10 grid lg:grid-cols-12 gap-14 lg:gap-10 items-center">
-<div class="lg:col-span-6 relative pb-16 sm:pb-24 lg:pr-10">
-<div class="ph aspect-[4/5] w-[86%]"><img data-par src="https://lh3.googleusercontent.com/grass-cs/AABkmLdeABB1IOCYQU6PBEdbWd-R1lJDX36m59mAN6vvmx7YLIh1pEwT0lOTn1mckfLYbr5QpAzi_3qk9fJCT2_CBBZzIiuCkksH8gwBWjxWrdNAci09_TZ8oGd8BBDE-wLd2otrgD6v=s4800-w1600" alt="Espace barbier de Design Room : fauteuils noirs, mur de pierre et de brique à nu et grandes fenêtres sur la rue" class="w-full h-[115%] object-cover" loading="lazy"></div>
-<div class="ph absolute right-0 bottom-0 w-[50%] aspect-[4/3] border-[6px] border-noir"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfxl1cWq1ikTZyn0jApzn8Wq9hYTEXiv7B2CW_Tcqn4BCFhVfQojl2-K6gnry8yhRgUTj9HOtm8xoO1OVE-j7c2k-NrUrdzKH2daepWEcb1wsUR0taV2HiNr9RkbWWKhtSzwi7N4w=s4800-w1600" alt="Salle de coiffure avec panneaux noir mat rétroéclairés et étagères en bois brut" class="w-full h-full object-cover" loading="lazy"></div>
-</div>
-<div class="lg:col-span-6 lg:pl-6">
-<h2 class="font-display font-normal text-[clamp(2rem,4.4vw,3.6rem)] leading-[1.05] tracking-tight max-w-[16ch]">On monte, la ville reste en bas</h2>
-<div class="mt-8 space-y-5 text-[16.5px] leading-[1.75] text-beige/80 max-w-[58ch]">
-<p>Design Room ne se voit pas depuis le trottoir. Le salon occupe les étages du 1-3 rue Fabert, et c'est voulu : une fois l'escalier passé, on entre dans un espace tout en lumière et en sobriété, où les murs noir mat répondent aux touches beige clair et aux plans de travail en bois brut.</p>
-<p>Côté barbier, un mur de pierre et de brique laissé à nu et de hautes fenêtres sur la vieille ville. Côté coiffure, des panneaux sombres rétroéclairés et des bacs installés au calme. Un cadre que les clients décrivent comme chaleureux et spacieux, loin de l'agitation de la place d'Armes toute proche.</p>
-<p>L'équipe, réunie autour d'Elise, accueille femmes et hommes : coupes, colorations, mèches, lissages, entretien de la barbe. Les techniques commencent par un diagnostic, et les soins s'appuient sur des gammes professionnelles comme Redken et Davines.</p>
-</div>
-<a href="#prestations" class="inline-block mt-10 border-b border-bois pb-1 font-semibold text-[15px] hover:text-bois transition-colors">Découvrir les prestations</a>
-</div>
-</div>
+<section id="salon" class="py-24 sm:py-32 bg-ink">
+ <div class="max-w-[1500px] mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-14 lg:gap-10 items-start">
+  <div class="lg:col-span-5 lg:pt-10">
+   <h2 class="font-display font-bold tracking-tight leading-[1.02] text-[clamp(2rem,4.6vw,3.8rem)]"><span class="ln"><span>Noir mat, beige</span></span><span class="ln"><span>et lumière du jour</span></span></h2>
+   <div class="fade mt-8 space-y-5 text-[16px] sm:text-[17px] leading-[1.75] text-mute max-w-[52ch]">
+    <p>Design Room occupe l'angle du 1-3 rue Fabert, dans le centre historique de Metz, entre l'Hôtel de Ville et la place d'Armes. Derrière les grandes fenêtres à petits carreaux, des panneaux noir mat rétroéclairés, des étagères en bois clair et, côté barbier, un pan de briques et de pierre jaune laissé à nu.</p>
+    <p>Le salon est dirigé par Elise Krajcovic, entourée d'une équipe d'une demi-douzaine de coiffeurs et barbiers. Chaque rendez-vous commence par un temps de consultation : on regarde la nature du cheveu, on parle de votre rythme, puis on choisit ensemble entre ciseaux, tondeuse, couleur ou soin.</p>
+    <p>Au bac, les gammes sont professionnelles et connues des habitués : Redken, Davines et Ybera pour les soins profonds et les lissages.</p>
+   </div>
+   <a href="#prestations" class="fade ul inline-block mt-8 font-semibold text-sand">Voir la carte et les tarifs</a>
+  </div>
+  <div class="lg:col-span-7 relative pb-24 sm:pb-32">
+   <div class="rv relative overflow-hidden aspect-[4/3] lg:ml-10">
+    <div data-px class="absolute inset-x-0 -top-[8%] h-[116%]"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfxl1cWq1ikTZyn0jApzn8Wq9hYTEXiv7B2CW_Tcqn4BCFhVfQojl2-K6gnry8yhRgUTj9HOtm8xoO1OVE-j7c2k-NrUrdzKH2daepWEcb1wsUR0taV2HiNr9RkbWWKhtSzwi7N4w=s4800-w1600" alt="Espace coupe du salon : panneaux noir mat rétroéclairés sur mur de briques blanchies et étagères en bois clair" loading="lazy" class="w-full h-full object-cover"></div>
+   </div>
+   <div class="rv absolute bottom-0 left-0 w-[48%] sm:w-[40%] aspect-[3/4] overflow-hidden border-[6px] border-ink">
+    <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdzbmCwsJvTjKOxHsRvAaOOj6qIrYF8EtM2TlWoFTO62rKx3jGQoldJyFM8YK15IoRxjqAYEUZjpdtz7dDkDGGd0SgLtzeZOv9_-O0EwWkJYc35693jeiE59kFcLU9KzS4W-f045g=s4800-w1600" alt="Deux bacs à shampooing en cuir noir devant les soins Redken" loading="lazy" class="w-full h-full object-cover">
+   </div>
+   <p class="fade absolute bottom-3 right-0 w-[46%] sm:w-[52%] text-[13px] sm:text-[14px] text-mute leading-relaxed">Les bacs, au calme au fond du salon, où se font shampooings, soins et massages du cuir chevelu.</p>
+  </div>
+ </div>
 </section>
 
-<section id="prestations" class="bg-beige text-noir py-24 md:py-32">
-<div class="max-w-[1400px] mx-auto px-5 md:px-10">
-<div class="grid lg:grid-cols-12 gap-8 mb-14 md:mb-20">
-<h2 class="lg:col-span-6 font-display font-normal text-[clamp(2rem,4.4vw,3.6rem)] leading-[1.05] tracking-tight">La carte du salon</h2>
-<p class="lg:col-span-5 lg:col-start-8 text-[16px] leading-relaxed text-noir/75 self-end">Tarifs indiqués sur Planity. Les prestations techniques (couleur racine, décoloration, mèches) ne se réservent pas en ligne : un diagnostic permet d'établir le forfait selon la longueur et l'état de vos cheveux.</p>
+<div class="border-y border-sand/15 py-5 overflow-hidden bg-coal" aria-hidden="true">
+ <div class="mq flex w-max whitespace-nowrap font-display font-semibold text-[clamp(1.2rem,2.4vw,1.9rem)] text-sand/80" id="mq"></div>
 </div>
-<div id="svc" class="border-t border-noir/20"></div>
-</div>
+
+<section id="prestations" class="bg-sand text-ink py-24 sm:py-32">
+ <div class="max-w-[1500px] mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-12 lg:gap-16">
+  <div class="lg:col-span-5">
+   <div class="lg:sticky lg:top-28">
+    <h2 class="font-display font-bold tracking-tight leading-[1.02] text-[clamp(2rem,4.6vw,3.8rem)]"><span class="ln"><span>La carte</span></span><span class="ln"><span>du salon</span></span></h2>
+    <p class="fade mt-6 text-[16px] leading-[1.7] text-ink/75 max-w-[44ch]">Les forfaits coupe comprennent consultation, shampooing, après-shampoing, coiffage et produits. Pour les mèches et les techniques de couleur, un diagnostic au salon permet d'établir un devis juste.</p>
+    <div class="rv hidden lg:block mt-10 overflow-hidden aspect-[4/5] max-h-[52vh] w-full">
+     <img id="svcImg" src="https://lh3.googleusercontent.com/grass-cs/AABkmLcfpkgpcAoswaLC4lYCU6ocbZJBuJtHg3Q5elOKFIsH638nlN85HYSxb1vAH8-fkJ6e31cC8hq8bPkUGab1gBMJu72nnIdjXBkaQ_A0QN4hJTmf-F1eVFGR3klWV2sNkxS5YiTmg43YyNFh=s4800-w1600" alt="Réalisation du salon illustrant la prestation survolée" loading="lazy" class="w-full h-full object-cover">
+    </div>
+   </div>
+  </div>
+  <div class="lg:col-span-7 fade" id="svc"></div>
+ </div>
 </section>
 
-<section id="realisations" class="py-24 md:py-32">
-<div class="max-w-[1500px] mx-auto px-5 md:px-10">
-<div class="flex flex-wrap items-end justify-between gap-6 mb-12">
-<h2 class="font-display font-normal text-[clamp(2rem,4.4vw,3.6rem)] leading-[1.05] tracking-tight max-w-[18ch]">Le salon et ses réalisations</h2>
-<a href="https://www.instagram.com/designroom_metz/" target="_blank" rel="noopener" class="border-b border-bois pb-1 font-semibold text-[15px] hover:text-bois transition-colors">Suivre @designroom_metz</a>
-</div>
-<div id="gal" class="grid grid-cols-2 md:grid-cols-4 grid-flow-dense auto-rows-[170px] sm:auto-rows-[220px] lg:auto-rows-[270px] gap-2 md:gap-3"></div>
-</div>
+<section class="relative h-[85vh] min-h-[480px] overflow-hidden flex items-end" aria-label="Le quartier">
+ <div data-px class="absolute inset-x-0 -top-[10%] h-[120%]"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLceTR2OJoQ9QOmqU0h8SGN562twrKfGZyGlMjEjAUkxSbjhhQFUs39PIgRnMRKGxMj2CZhuq5wpbsaKU6dvQfqVrRC6p3737qf8NbBS3nTPfjq2Dkuj3V3rtR8TnOawLxjF7yNgGA=s4800-w1600" alt="La cathédrale Saint-Étienne et la place d'Armes illuminées la nuit, au bout de la rue Fabert" loading="lazy" class="w-full h-full object-cover"></div>
+ <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/10"></div>
+ <div class="relative max-w-[1500px] w-full mx-auto px-5 sm:px-8 pb-16 sm:pb-24">
+  <h2 class="font-display font-bold tracking-tight leading-[1.05] text-[clamp(1.9rem,4.4vw,3.6rem)] max-w-[20ch]"><span class="ln"><span>Au bout de la rue Fabert,</span></span><span class="ln"><span>la place d'Armes</span></span></h2>
+  <p class="fade mt-5 max-w-[50ch] text-[16px] sm:text-[17px] text-sand/90 leading-relaxed">Une coupe entre deux rendez-vous en ville, une barbe avant le week-end : le salon se trouve en plein cœur piéton, face aux pierres dorées de la cathédrale.</p>
+ </div>
 </section>
 
-<section class="relative h-[80vh] min-h-[480px] overflow-hidden" aria-label="Vue sur la cathédrale Saint-Étienne">
-<img data-par src="https://lh3.googleusercontent.com/grass-cs/AABkmLceTR2OJoQ9QOmqU0h8SGN562twrKfGZyGlMjEjAUkxSbjhhQFUs39PIgRnMRKGxMj2CZhuq5wpbsaKU6dvQfqVrRC6p3737qf8NbBS3nTPfjq2Dkuj3V3rtR8TnOawLxjF7yNgGA=s4800-w1600" alt="La cathédrale Saint-Étienne de Metz illuminée la nuit, vue depuis les fenêtres du salon" class="absolute inset-0 w-full h-[120%] -top-[10%] object-cover" loading="lazy">
-<div class="absolute inset-x-0 top-0 h-2/3 bg-gradient-to-b from-noir via-noir/70 to-transparent"></div>
-<div class="relative max-w-[1500px] mx-auto px-5 md:px-10 pt-16 md:pt-24">
-<p class="font-display font-normal text-[clamp(1.7rem,3.6vw,3rem)] leading-[1.12] max-w-[22ch]">Depuis les fenêtres du salon, la cathédrale Saint-Étienne en voisine.</p>
-</div>
+<section id="realisations" class="bg-ink py-24 lg:py-0 lg:h-screen lg:flex lg:flex-col lg:justify-center overflow-hidden">
+ <div class="max-w-[1500px] w-full mx-auto px-5 sm:px-8 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10 lg:mb-8">
+  <h2 class="font-display font-bold tracking-tight leading-[1.02] text-[clamp(2rem,4.6vw,3.8rem)]"><span class="ln"><span>Le salon, les cheveux</span></span><span class="ln"><span>et le quartier</span></span></h2>
+  <p class="fade text-mute text-[15px] max-w-[38ch]">D'autres réalisations sont publiées chaque semaine sur <a href="https://www.instagram.com/designroom_metz/" target="_blank" rel="noopener" class="ul text-sand">@designroom_metz</a>.</p>
+ </div>
+ <div id="track" class="grid grid-cols-2 gap-3 px-5 sm:px-8 lg:flex lg:flex-nowrap lg:gap-6 lg:w-max lg:items-center"></div>
 </section>
 
-<section id="avis" class="py-24 md:py-32 border-b border-line">
-<div class="max-w-[1300px] mx-auto px-5 md:px-10">
-<blockquote class="font-display font-light text-[clamp(1.8rem,4vw,3.4rem)] leading-[1.15] tracking-tight max-w-[26ch]">Dans les avis, ce sont l'accueil, la justesse des coupes et l'équipe qui reviennent le plus souvent.</blockquote>
-<p class="mt-6 text-[15px] text-sable tnum">4,7 sur 5 sur Google, d'après 187 avis.</p>
-<div class="mt-16 grid md:grid-cols-2 gap-x-16 gap-y-10 text-[16px] leading-[1.75] text-beige/80">
-<p><span class="text-beige font-semibold">Une carte technique complète.</span> Coloration, patine Refresher Redken, balayage, ombré, babylights, décoloration et deux lissages Ybera, l'un pensé pour les cheveux blonds, décolorés ou sensibilisés, l'autre pour les cheveux épais, frisés ou crépus. Le diagnostic préalable à 15 € fixe les choses avant toute technique : apportez deux ou trois photos d'inspiration.</p>
-<p><span class="text-beige font-semibold">Une adresse pratique, des horaires larges.</span> En plein centre historique, rue Fabert, le salon ouvre du lundi au samedi, dès 8h30 en semaine et jusqu'à 19h45 le jeudi pour ceux qui sortent tard du bureau. La réservation se fait en ligne sur Planity, à toute heure.</p>
-</div>
-</div>
+<section class="bg-coal py-24 sm:py-32">
+ <div class="max-w-[1200px] mx-auto px-5 sm:px-8">
+  <h2 class="font-display font-bold tracking-tight leading-[1.08] text-[clamp(1.8rem,4vw,3.3rem)] max-w-[22ch]"><span class="ln"><span>Ce que les clients</span></span><span class="ln"><span>retiennent en partant</span></span></h2>
+  <div class="fade mt-12 grid md:grid-cols-2 gap-10 md:gap-16 text-[16px] sm:text-[17px] leading-[1.8] text-mute">
+   <p>Sur Google, le salon affiche une note de <strong class="text-sand font-semibold tnum">4,7 sur 5</strong> pour <span class="tnum">187</span> avis, et sur Planity une note de <span class="tnum">5,0</span> pour environ <span class="tnum">1 038</span> avis. Les commentaires reviennent souvent aux mêmes choses : un accueil soigné, un salon impeccable et des prestations techniques maîtrisées, de la couleur au lissage.</p>
+   <p>On vient ici pour un emplacement facile, en plein centre près de l'Hôtel de Ville, pour une carte qui couvre aussi bien la barbe que la décoloration ou les soins Redken, Davines et Ybera, et pour une réservation en ligne sur Planity, à toute heure, sans avoir à appeler.</p>
+  </div>
+  <div class="fade mt-12 flex flex-wrap gap-x-8 gap-y-3 text-[15px]">
+   <a href="https://maps.google.com/?cid=13155401491879142336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="ul font-semibold">Lire les avis Google</a>
+   <a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="ul font-semibold">Voir la fiche Planity</a>
+  </div>
+ </div>
 </section>
 
-<section id="infos" class="py-24 md:py-32">
-<div class="max-w-[1400px] mx-auto px-5 md:px-10 grid lg:grid-cols-12 gap-14">
-<div class="lg:col-span-5">
-<h2 class="font-display font-normal text-[clamp(2rem,4.4vw,3.6rem)] leading-[1.05] tracking-tight">Venir au salon</h2>
-<dl class="mt-10 space-y-7 text-[16px]">
-<div><dt class="text-sable text-[14px] mb-1">Adresse</dt><dd>1-3 Rue Fabert, 57000 Metz<br><span class="text-beige/70">Salon à l'étage, vieille ville</span></dd></div>
-<div><dt class="text-sable text-[14px] mb-1">Téléphone</dt><dd><a href="tel:+33387188325" class="tnum hover:text-bois transition-colors">03 87 18 83 25</a></dd></div>
-<div><dt class="text-sable text-[14px] mb-1">E-mail</dt><dd><a href="mailto:designroom.metz@gmail.com" class="hover:text-bois transition-colors break-all">designroom.metz@gmail.com</a></dd></div>
-<div><dt class="text-sable text-[14px] mb-1">Réseaux</dt><dd class="flex gap-5"><a href="https://www.instagram.com/designroom_metz/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 hover:text-bois transition-colors"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Instagram</a><a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="hover:text-bois transition-colors">Planity</a></dd></div>
-</dl>
-</div>
-<div class="lg:col-span-7 grid sm:grid-cols-2 gap-10">
-<div>
-<h3 class="text-sable text-[14px] mb-4">Horaires</h3>
-<table class="w-full text-[15.5px] tnum"><tbody id="hours"></tbody></table>
-</div>
-<div class="min-h-[300px] border border-line">
-<iframe title="Carte Google Maps : Design Room, 1-3 Rue Fabert à Metz" src="https://www.google.com/maps?q=1-3%20Rue%20Fabert%2C%2057000%20Metz&output=embed" class="w-full h-full min-h-[300px] grayscale-[.6] invert-[.9] hue-rotate-180" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-<a href="https://maps.google.com/?cid=13155401491879142336" target="_blank" rel="noopener" class="block px-4 py-3 text-[14px] font-semibold border-t border-line hover:text-bois transition-colors">Ouvrir l'itinéraire dans Google Maps</a>
-</div>
-</div>
-</div>
+<section id="infos" class="bg-ink py-24 sm:py-32">
+ <div class="max-w-[1500px] mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-12">
+  <div class="lg:col-span-5">
+   <h2 class="font-display font-bold tracking-tight leading-[1.02] text-[clamp(2rem,4.6vw,3.8rem)]"><span class="ln"><span>Venir au salon</span></span></h2>
+   <div class="fade mt-10 space-y-8 text-[16px]">
+    <div><p class="text-mute text-[14px] mb-1">Adresse</p><p class="text-[18px] font-medium">1-3 Rue Fabert, 57000 Metz</p><a href="https://maps.google.com/?cid=13155401491879142336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" class="ul inline-block mt-2 text-[14px] text-sand2">Itinéraire Google Maps</a></div>
+    <div><p class="text-mute text-[14px] mb-1">Téléphone</p><a href="tel:+33387188325" class="ul text-[18px] font-medium tnum">03 87 18 83 25</a></div>
+    <div><p class="text-mute text-[14px] mb-1">Réservation et réseaux</p><div class="flex flex-wrap gap-x-6 gap-y-2"><a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="ul font-medium">Planity</a><a href="https://www.instagram.com/designroom_metz/" target="_blank" rel="noopener" class="ul font-medium inline-flex items-center gap-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a></div></div>
+    <div><p class="text-mute text-[14px] mb-3">Horaires</p><dl id="hours" class="tnum text-[15px] divide-y divide-sand/10 border-y border-sand/10"></dl></div>
+   </div>
+  </div>
+  <div class="lg:col-span-7 rv overflow-hidden min-h-[380px] lg:min-h-full">
+   <iframe title="Plan d'accès Design Room, 1-3 Rue Fabert à Metz" src="https://www.google.com/maps?q=1-3%20Rue%20Fabert%2C%2057000%20Metz&output=embed" class="w-full h-full min-h-[380px] grayscale contrast-[1.1] invert-[.9] hue-rotate-180" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+ </div>
 </section>
 
-<section id="contact" class="relative py-24 md:py-32 overflow-hidden">
-<img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdzbmCwsJvTjKOxHsRvAaOOj6qIrYF8EtM2TlWoFTO62rKx3jGQoldJyFM8YK15IoRxjqAYEUZjpdtz7dDkDGGd0SgLtzeZOv9_-O0EwWkJYc35693jeiE59kFcLU9KzS4W-f045g=s4800-w1600" alt="" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
-<div class="absolute inset-0 bg-noir/90"></div>
-<div class="relative max-w-[1300px] mx-auto px-5 md:px-10 grid lg:grid-cols-12 gap-12">
-<div class="lg:col-span-5">
-<h2 class="font-display font-normal text-[clamp(2rem,4.4vw,3.6rem)] leading-[1.05] tracking-tight max-w-[14ch]">Préparer votre rendez-vous</h2>
-<p class="mt-6 text-[16px] leading-relaxed text-beige/80 max-w-[44ch]">Pour une coupe, la réservation en ligne reste le plus rapide. Pour une couleur, des mèches, une décoloration ou un lissage, laissez-nous un message : nous vous recontactons pour fixer le diagnostic.</p>
-<div class="mt-8 flex flex-wrap gap-3"><a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="btn bg-beige text-noir px-6 py-3.5 font-semibold text-[15px] hover:bg-bois">Réserver sur Planity</a><a href="tel:+33387188325" class="btn border border-beige/50 px-6 py-3.5 font-semibold text-[15px] tnum hover:bg-beige hover:text-noir">03 87 18 83 25</a></div>
-</div>
-<form id="form" class="lg:col-span-7 grid sm:grid-cols-2 gap-x-6 gap-y-7 bg-ink/80 backdrop-blur border border-line p-6 md:p-10">
-<label class="block"><span class="text-[14px] text-sable">Nom</span><input required name="nom" autocomplete="name" class="mt-2 w-full bg-transparent border-b border-sable/50 py-2.5 focus:border-beige outline-none text-[16px]"></label>
-<label class="block"><span class="text-[14px] text-sable">Téléphone</span><input required name="tel" type="tel" autocomplete="tel" class="mt-2 w-full bg-transparent border-b border-sable/50 py-2.5 focus:border-beige outline-none text-[16px] tnum"></label>
-<label class="block sm:col-span-2"><span class="text-[14px] text-sable">Prestation souhaitée</span><select name="presta" class="mt-2 w-full bg-ink border-b border-sable/50 py-2.5 focus:border-beige outline-none text-[16px]"><option>Diagnostic / devis</option><option>Coupe</option><option>Couleur ou patine</option><option>Mèches / décoloration</option><option>Lissage Ybera</option><option>Barbier</option></select></label>
-<label class="block sm:col-span-2"><span class="text-[14px] text-sable">Votre message</span><textarea name="msg" rows="3" class="mt-2 w-full bg-transparent border-b border-sable/50 py-2.5 focus:border-beige outline-none text-[16px] resize-none" placeholder="Longueur, couleur actuelle, envie…"></textarea></label>
-<div class="sm:col-span-2 flex flex-wrap items-center gap-5"><button class="btn bg-beige text-noir px-8 py-3.5 font-semibold text-[15px] hover:bg-bois">Envoyer la demande</button><p id="ok" class="text-[15px] text-beige" role="status" aria-live="polite"></p></div>
-</form>
-</div>
+<section id="contact" class="relative py-24 sm:py-32 overflow-hidden">
+ <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdeABB1IOCYQU6PBEdbWd-R1lJDX36m59mAN6vvmx7YLIh1pEwT0lOTn1mckfLYbr5QpAzi_3qk9fJCT2_CBBZzIiuCkksH8gwBWjxWrdNAci09_TZ8oGd8BBDE-wLd2otrgD6v=s4800-w1600" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover">
+ <div class="absolute inset-0 bg-ink/85"></div>
+ <div class="relative max-w-[1500px] mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12 items-start">
+  <div>
+   <h2 class="font-display font-bold tracking-tight leading-[1.02] text-[clamp(2rem,4.6vw,3.8rem)]"><span class="ln"><span>Une question avant</span></span><span class="ln"><span>votre rendez-vous ?</span></span></h2>
+   <p class="fade mt-6 text-[16px] sm:text-[17px] leading-[1.75] text-sand/85 max-w-[46ch]">Un projet de couleur, un lissage, une première coupe pour votre enfant : laissez quelques mots, l'équipe vous rappelle. Pour réserver un créneau tout de suite, Planity reste le plus rapide.</p>
+   <a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="fade inline-flex mt-8 bg-sand text-ink px-6 py-3.5 text-[15px] font-semibold hover:bg-white transition-colors duration-300">Réserver sur Planity</a>
+  </div>
+  <form id="form" class="fade bg-ink/70 backdrop-blur border border-sand/15 p-6 sm:p-9 space-y-5" novalidate>
+   <div class="grid sm:grid-cols-2 gap-5">
+    <label class="block text-[14px] text-mute">Nom<input required name="nom" autocomplete="name" class="mt-2 w-full bg-transparent border-b border-sand/30 py-2.5 text-sand text-[16px] focus:border-sand outline-none transition-colors"></label>
+    <label class="block text-[14px] text-mute">Téléphone<input required name="tel" type="tel" autocomplete="tel" class="mt-2 w-full bg-transparent border-b border-sand/30 py-2.5 text-sand text-[16px] focus:border-sand outline-none transition-colors tnum"></label>
+   </div>
+   <label class="block text-[14px] text-mute">Prestation souhaitée<select name="presta" class="mt-2 w-full bg-ink border-b border-sand/30 py-2.5 text-sand text-[16px] focus:border-sand outline-none"><option>Coupe</option><option>Shampooing et brushing</option><option>Barbier</option><option>Coloration, mèches, décoloration</option><option>Soin professionnel</option><option>Lissage Ybera</option><option>Coupe enfant</option></select></label>
+   <label class="block text-[14px] text-mute">Votre message<textarea name="msg" rows="4" class="mt-2 w-full bg-transparent border-b border-sand/30 py-2.5 text-sand text-[16px] focus:border-sand outline-none resize-none transition-colors"></textarea></label>
+   <button class="w-full bg-sand text-ink py-3.5 font-semibold text-[15px] hover:bg-white transition-colors duration-300">Envoyer ma demande</button>
+   <p id="formOk" class="hidden text-[15px] text-sand border-t border-sand/20 pt-4" role="status">Merci, votre demande est bien partie. L'équipe Design Room vous rappelle très vite.</p>
+  </form>
+ </div>
 </section>
 </main>
 
-<footer class="border-t border-line py-14">
-<div class="max-w-[1500px] mx-auto px-5 md:px-10 flex flex-col md:flex-row md:items-end justify-between gap-8">
-<div><p class="font-display font-light text-[34px] leading-none">design room</p><p class="mt-3 text-[14px] text-sable">Coiffure et barbier — 1-3 Rue Fabert, 57000 Metz — <a href="tel:+33387188325" class="tnum hover:text-beige">03 87 18 83 25</a></p></div>
-<div class="text-[13px] text-sable md:text-right space-y-1"><p>© 2025 Design Room</p><p>Photos : Google Maps — Design Room, Amelia Wolff, Isabelle artaud, Ilona Kirste</p><p>Photos : Unsplash</p></div>
-</div>
+<footer class="bg-ink border-t border-sand/10 pt-16 pb-10">
+ <div class="max-w-[1500px] mx-auto px-5 sm:px-8 grid md:grid-cols-3 gap-10 text-[14px]">
+  <div><p class="leading-[.85] font-light text-[30px] tracking-tight">design<br><span class="pl-7">room</span></p><p class="mt-4 text-mute">Coiffeur et barbier, centre historique de Metz.</p></div>
+  <div class="text-mute space-y-1.5"><p class="text-sand font-medium">1-3 Rue Fabert, 57000 Metz</p><a href="tel:+33387188325" class="ul tnum">03 87 18 83 25</a><p>Du lundi au samedi, dimanche fermé</p></div>
+  <div class="flex flex-col gap-1.5 md:items-end"><a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="ul">Réserver sur Planity</a><a href="https://www.instagram.com/designroom_metz/" target="_blank" rel="noopener" class="ul">Instagram</a><a href="#top" class="ul">Haut de page</a></div>
+ </div>
+ <div class="max-w-[1500px] mx-auto px-5 sm:px-8 mt-12 pt-6 border-t border-sand/10 flex flex-col sm:flex-row justify-between gap-2 text-[12px] text-mute/80">
+  <p>© 2026 Design Room</p><p>Photos : Google Maps — Design Room, Amelia Wolff, Isabelle artaud, Ilona Kirste</p>
+ </div>
 </footer>
 
-<button id="chatBtn" class="fixed z-50 right-4 bottom-4 w-[52px] h-[52px] rounded-full bg-beige text-noir flex items-center justify-center shadow-lg" aria-label="Ouvrir l'assistant virtuel" aria-expanded="false" aria-controls="chat">
-<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
+<div id="lb" class="hidden fixed inset-0 z-[70] bg-black/95 items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Agrandissement de la photo">
+ <img id="lbImg" src="https://lh3.googleusercontent.com/grass-cs/AABkmLcfpkgpcAoswaLC4lYCU6ocbZJBuJtHg3Q5elOKFIsH638nlN85HYSxb1vAH8-fkJ6e31cC8hq8bPkUGab1gBMJu72nnIdjXBkaQ_A0QN4hJTmf-F1eVFGR3klWV2sNkxS5YiTmg43YyNFh=s4800-w1600" alt="" class="max-h-[88vh] max-w-full object-contain">
+ <button id="lbX" class="absolute top-4 right-4 w-12 h-12 flex items-center justify-center text-sand" aria-label="Fermer"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+
+<button id="cbBtn" class="ring fixed bottom-4 right-4 z-[60] w-[52px] h-[52px] rounded-full bg-sand text-ink flex items-center justify-center shadow-lg hover:bg-white transition-colors" aria-label="Ouvrir l'assistant virtuel" aria-expanded="false">
+ <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
 </button>
-<div id="chat" class="hidden fixed z-50 inset-0 sm:inset-auto sm:right-4 sm:bottom-[84px] sm:w-[380px] sm:h-[560px] bg-ink border border-line flex-col shadow-2xl" role="dialog" aria-label="Assistant virtuel Design Room">
-<div class="flex items-center justify-between px-5 py-4 bg-noir border-b border-line"><div><p class="font-display text-[20px] leading-none">design room</p><p class="text-[13px] text-sable mt-1">Assistant virtuel</p></div><button id="chatX" class="w-10 h-10 text-2xl" aria-label="Fermer l'assistant">&times;</button></div>
-<div id="log" class="flex-1 overflow-y-auto px-4 py-5 space-y-3 text-[14.5px]" aria-live="polite"></div>
-<div id="quick" class="px-4 pb-3 flex flex-wrap gap-2"></div>
-<form id="cf" class="flex border-t border-line"><label for="ci" class="sr-only">Votre question</label><input id="ci" class="flex-1 bg-transparent px-4 py-3.5 outline-none text-[15px]" placeholder="Posez votre question…"><button class="px-4 font-semibold text-[14px] text-bois">Envoyer</button></form>
-<p class="text-center text-[11px] text-sable/80 py-2 bg-noir">Assistant propulsé par Elaria</p>
+<div id="cb" class="hidden fixed z-[65] inset-0 sm:inset-auto sm:bottom-20 sm:right-4 sm:w-[370px] sm:h-[560px] bg-coal sm:border sm:border-sand/15 flex-col shadow-2xl" role="dialog" aria-label="Assistant virtuel Design Room">
+ <div class="flex items-center justify-between px-5 py-4 bg-ink border-b border-sand/10">
+  <div><p class="font-semibold text-[15px]">Design Room</p><p class="text-[12px] text-mute">Assistant virtuel</p></div>
+  <button id="cbX" class="w-10 h-10 flex items-center justify-center" aria-label="Fermer l'assistant"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+ </div>
+ <div id="cbLog" class="flex-1 overflow-y-auto p-4 space-y-3 text-[14px] leading-relaxed" aria-live="polite"></div>
+ <div id="cbQ" class="px-4 pb-2 flex flex-wrap gap-2"></div>
+ <form id="cbF" class="flex border-t border-sand/10">
+  <label for="cbIn" class="sr-only">Votre question</label>
+  <input id="cbIn" class="flex-1 bg-transparent px-4 py-3.5 text-[15px] outline-none placeholder:text-mute/70" placeholder="Posez votre question…" autocomplete="off">
+  <button class="px-4 text-sand font-semibold text-[14px]">Envoyer</button>
+ </form>
+ <p class="text-center text-[11px] text-mute/70 pb-2">Assistant propulsé par Elaria</p>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
-const G='https://lh3.googleusercontent.com/grass-cs/',U='https://images.unsplash.com/',P='https://www.planity.com/design-room-57000-metz';
-const I={
-long:G+'AABkmLcfpkgpcAoswaLC4lYCU6ocbZJBuJtHg3Q5elOKFIsH638nlN85HYSxb1vAH8-fkJ6e31cC8hq8bPkUGab1gBMJu72nnIdjXBkaQ_A0QN4hJTmf-F1eVFGR3klWV2sNkxS5YiTmg43YyNFh=s4800-w1600',
-barb:G+'AABkmLdeABB1IOCYQU6PBEdbWd-R1lJDX36m59mAN6vvmx7YLIh1pEwT0lOTn1mckfLYbr5QpAzi_3qk9fJCT2_CBBZzIiuCkksH8gwBWjxWrdNAci09_TZ8oGd8BBDE-wLd2otrgD6v=s4800-w1600',
-salle:G+'AABkmLfxl1cWq1ikTZyn0jApzn8Wq9hYTEXiv7B2CW_Tcqn4BCFhVfQojl2-K6gnry8yhRgUTj9HOtm8xoO1OVE-j7c2k-NrUrdzKH2daepWEcb1wsUR0taV2HiNr9RkbWWKhtSzwi7N4w=s4800-w1600',
-bacs:G+'AABkmLdzbmCwsJvTjKOxHsRvAaOOj6qIrYF8EtM2TlWoFTO62rKx3jGQoldJyFM8YK15IoRxjqAYEUZjpdtz7dDkDGGd0SgLtzeZOv9_-O0EwWkJYc35693jeiE59kFcLU9KzS4W-f045g=s4800-w1600',
-u1:U+'photo-1634449571010-02389ed0f9b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE3MjIwfDB8MXxzZWFyY2h8MXx8aGFpciUyMHNhbG9ufGVufDF8fHx8MTc5NjUxMjAwNHww&ixlib=rb-4.1.0&q=80&w=1080',
-u2:U+'photo-1580618672591-eb180b1a973f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE3MjIwfDB8MXxzZWFyY2h8Mnx8aGFpciUyMHNhbG9ufGVufDF8fHx8MTc5NjUxMjAwNHww&ixlib=rb-4.1.0&q=80&w=1080',
-u3:U+'photo-1605497788044-5a32c7078486?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE3MjIwfDB8MXxzZWFyY2h8M3x8aGFpciUyMHNhbG9ufGVufDF8fHx8MTc5NjUxMjAwNHww&ixlib=rb-4.1.0&q=80&w=1080',
-u4:U+'photo-1560869713-7d0a29430803?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE3MjIwfDB8MXxzZWFyY2h8NHx8aGFpciUyMHNhbG9ufGVufDF8fHx8MTc5NjUxMjAwNHww&ixlib=rb-4.1.0&q=80&w=1080'};
+const P='https://lh3.googleusercontent.com/grass-cs/',I={
+8:P+'AABkmLceTR2OJoQ9QOmqU0h8SGN562twrKfGZyGlMjEjAUkxSbjhhQFUs39PIgRnMRKGxMj2CZhuq5wpbsaKU6dvQfqVrRC6p3737qf8NbBS3nTPfjq2Dkuj3V3rtR8TnOawLxjF7yNgGA=s4800-w1600',
+9:P+'AABkmLdzbmCwsJvTjKOxHsRvAaOOj6qIrYF8EtM2TlWoFTO62rKx3jGQoldJyFM8YK15IoRxjqAYEUZjpdtz7dDkDGGd0SgLtzeZOv9_-O0EwWkJYc35693jeiE59kFcLU9KzS4W-f045g=s4800-w1600',
+11:P+'AABkmLfxl1cWq1ikTZyn0jApzn8Wq9hYTEXiv7B2CW_Tcqn4BCFhVfQojl2-K6gnry8yhRgUTj9HOtm8xoO1OVE-j7c2k-NrUrdzKH2daepWEcb1wsUR0taV2HiNr9RkbWWKhtSzwi7N4w=s4800-w1600',
+12:P+'AABkmLdeABB1IOCYQU6PBEdbWd-R1lJDX36m59mAN6vvmx7YLIh1pEwT0lOTn1mckfLYbr5QpAzi_3qk9fJCT2_CBBZzIiuCkksH8gwBWjxWrdNAci09_TZ8oGd8BBDE-wLd2otrgD6v=s4800-w1600',
+13:P+'AABkmLcfpkgpcAoswaLC4lYCU6ocbZJBuJtHg3Q5elOKFIsH638nlN85HYSxb1vAH8-fkJ6e31cC8hq8bPkUGab1gBMJu72nnIdjXBkaQ_A0QN4hJTmf-F1eVFGR3klWV2sNkxS5YiTmg43YyNFh=s4800-w1600',
+16:P+'AABkmLfhY6Juij1E9kZbFaTKqiaHf3G6a6MsDXtKeWwvlD7X_e3jO7HroeXiPg2Wkyq1p2CeV1YViA7cKMWgPMvAskGC6C3hFLNNvQbtPKsENIDmvqgll5uiUTELQ_WXmgOScZDWlhKst05F5PWC=s4800-w1600'};
+const $=s=>document.querySelector(s),R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const W=['Coupe aux ciseaux','Tondeuse','Brushing','Taille de barbe','Couleur racine','Mèches','Décoloration','Soins Redken','Davines','Lissage Ybera','Coupes enfants'];
+const mt=W.map(w=>`<span class="px-6">${w}</span><span class="text-sand/40">·</span>`).join('');$('#mq').innerHTML=mt+mt;
 
 const S=[
-{t:'Diagnostic et coupes',img:I.u1,alt:'Coiffeuse réalisant une coupe aux ciseaux',d:'Le point de départ de toute technique ou d\'une première visite. Les coupes comprennent consultation, shampooing, après-shampooing, coiffage et produits.',l:[['Diagnostic / devis','15 €','Prévoir 2 à 3 photos d\'inspiration. Acompte de 50 % si rendez-vous pris après diagnostic.'],['Coupes femmes et hommes','Sur rendez-vous','De la coupe très courte à la tondeuse aux coupes longues, réservables sur Planity.']]},
-{t:'Couleur et patine',img:I.bacs,alt:'Bacs à shampooing noirs devant les soins Redken du salon',d:'Couleur racine et patines pour raviver un reflet entre deux techniques, avec les soins professionnels Redken.',l:[['Couleur racine','dès 45 €','Forfait selon la longueur, non réservable en ligne.'],['Patine, Refresher Redken','dès 11 €','Pour rafraîchir et ajuster une nuance.']]},
-{t:'Mèches et décoloration',img:I.u4,alt:'Coiffeuse mettant en forme une mèche au fer à boucler',d:'Balayage, ombré ou babylights : la technique se choisit ensemble, selon votre base et le rendu souhaité.',l:[['Mèches : balayage, ombré, babylight','Sur devis',''],['Décoloration','dès 80 €','Prestation technique, non réservable en ligne.']]},
-{t:'Lissages Ybera',img:I.u2,alt:'Brushing au sèche-cheveux et à la brosse ronde',d:'Deux protocoles Ybera, adaptés à la nature du cheveu.',l:[['Lissage Fashion Ybera','150 – 300 €','Cheveux blonds, décolorés, méchés ou sensibilisés.'],['Lissage Discovery Ybera','200 – 350 €','Cheveux épais, crépus, frisés ou ondulés.']]},
-{t:'Barbier',img:I.u3,alt:'Barbier séchant les cheveux d\'un client',d:'Dans l\'espace barbier aux murs de pierre et de brique : coupe homme, rasage et entretien de la barbe.',l:[['Coupe homme, rasage, barbe','Sur rendez-vous','Tarifs communiqués au salon ou par téléphone.']]}];
-document.getElementById('svc').innerHTML=S.map(s=>`<article class="grid md:grid-cols-12 gap-6 md:gap-10 py-10 md:py-12 border-b border-noir/20">
-<div class="md:col-span-3 ph aspect-[4/3] md:aspect-[4/5]"><img src="${s.img}" alt="${s.alt}" class="w-full h-full object-cover" loading="lazy"></div>
-<div class="md:col-span-4"><h3 class="font-display text-[clamp(1.6rem,2.6vw,2.2rem)] leading-tight">${s.t}</h3><p class="mt-3 text-[15.5px] leading-relaxed text-noir/75">${s.d}</p></div>
-<ul class="md:col-span-5 divide-y divide-noir/15">${s.l.map(x=>`<li class="py-4 first:pt-0"><div class="flex justify-between gap-4 items-baseline"><span class="font-semibold text-[16px]">${x[0]}</span><span class="tnum font-semibold whitespace-nowrap">${x[1]}</span></div>${x[2]?`<p class="mt-1 text-[14px] text-noir/65">${x[2]}</p>`:''}</li>`).join('')}</ul></article>`).join('');
+{t:'Coupes',i:13,d:'Consultation, shampooing, après-shampoing, coiffage et produits compris. Massage du cuir chevelu de 10 minutes en option.',r:[['Très courte, à la tondeuse','dès 40 €'],['Courte, technique','dès 45 €'],['Courte, aux ciseaux','dès 55 €'],['Mi-longue','dès 65 €']]},
+{t:'Shampooing et brushing',i:13,d:'Le tarif suit la longueur et l\'épaisseur de vos cheveux.',r:[['Cheveux courts','dès 35 €'],['Cheveux mi-longs','dès 48 €'],['Cheveux longs ou bouclés','dès 60 €'],['Brushing long, 1 h 10','dès 75 €']]},
+{t:'Barbier',i:12,d:'Entretien de la barbe et soins associés, dans le coin barbier aux briques apparentes.',r:[['Rafraîchissement barbe et contours','25 €'],['Soin, taille de barbe et contours','35 €']]},
+{t:'Coloration et techniques',i:13,d:'Racines, mèches, décoloration : une consultation préalable est recommandée pour poser le bon diagnostic.',r:[['Couleur racine','dès 45 €'],['Mèches','sur devis'],['Décoloration','dès 80 €']]},
+{t:'Soins professionnels',i:9,d:'Soins profonds Redken (dont l\'Acidic Bonding Concentrate), soins sur mesure Davines, kératine et Ybera, souvent en complément d\'une coupe ou d\'un brushing.',r:[['Soins Redken','17 – 31 €'],['Soins Davines','15 – 35 €'],['Traitement kératine','25 – 45 €'],['Ybera, bot express','40 – 70 €'],['Ybera, bot profond','90 – 180 €']]},
+{t:'Lissages Ybera',i:9,d:'Plusieurs formules de lissage technique, choisies selon la nature du cheveu.',r:[['Selon formule et type de cheveu','150 – 350 €']]},
+{t:'Coupes enfants',i:13,d:'Pour les plus petits, merci de venir avec des cheveux propres.',r:[['Moins de 3 ans, sans shampooing','dès 17 €'],['Jusqu\'à 10 ans','23 – 35 €']]}];
+$('#svc').innerHTML=S.map((s,k)=>`<div class="svc py-9 border-t border-ink/15 ${k==S.length-1?'border-b':''}" data-i="${s.i}"><div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2"><h3 class="font-display font-bold text-[clamp(1.4rem,2.4vw,1.9rem)] tracking-tight">${s.t}</h3></div><p class="mt-2 text-[15px] text-ink/70 leading-relaxed max-w-[56ch]">${s.d}</p><ul class="mt-5 tnum">${s.r.map(r=>`<li class="row flex justify-between gap-4 py-3 border-b border-ink/10 text-[15px] sm:text-[16px]"><span>${r[0]}</span><span class="font-semibold whitespace-nowrap">${r[1]}</span></li>`).join('')}</ul></div>`).join('');
+let cur=13;document.querySelectorAll('.svc').forEach(e=>e.addEventListener('mouseenter',()=>{const n=+e.dataset.i;if(n===cur)return;cur=n;const im=$('#svcImg');if(R){im.src=I[n];return}gsap.fromTo(im,{opacity:.4,scale:1.04},{opacity:1,scale:1,duration:.8,ease:'power3.out',onStart:()=>im.src=I[n]})}));
 
-const GA=[[I.long,'Chevelure longue brun chocolat aux reflets cerise','col-span-2 row-span-2'],[I.barb,'Espace barbier, fauteuils et mur de brique','row-span-2'],[I.u1,'Coupe aux ciseaux en cours',''],[I.salle,'Salle de coiffure, panneaux noir mat rétroéclairés',''],[I.u3,'Séchage et coiffage homme','col-span-2'],[I.bacs,'Espace bacs et soins Redken',''],[I.u2,'Brushing à la brosse ronde','']];
-const gal=document.getElementById('gal');
-gal.innerHTML=GA.map((g,i)=>`<button class="gal ph relative ${g[2]} bg-ink" data-i="${i}" aria-label="Agrandir : ${g[1]}"><img src="${g[0]}" alt="${g[1]}" class="w-full h-full object-cover" loading="lazy"></button>`).join('');
-const lb=document.createElement('div');lb.className='fixed inset-0 z-[60] bg-noir/95 hidden items-center justify-center p-4';lb.setAttribute('role','dialog');lb.setAttribute('aria-label','Photo agrandie');
-lb.innerHTML='<img class="max-h-[85vh] max-w-full object-contain" alt=""><button class="absolute top-4 right-4 w-12 h-12 text-4xl" aria-label="Fermer">&times;</button>';document.body.appendChild(lb);
-const lbClose=()=>{lb.classList.add('hidden');lb.classList.remove('flex')};
-gal.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;const g=GA[b.dataset.i],im=lb.querySelector('img');im.src=g[0];im.alt=g[1];lb.classList.remove('hidden');lb.classList.add('flex');lb.querySelector('button').focus()});
-lb.addEventListener('click',e=>{if(e.target.tagName!=='IMG')lbClose()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){lbClose();toggleMenu(false)}});
+const G=[[13,'Longueurs brun cerise lissées et ondulées sur les pointes, sur le mur en bois noir du salon','col-span-2 aspect-[4/5]','lg:w-[30vw] lg:h-[66vh]'],[12,'Coin barbier : fauteuils noirs, mur de briques et pierre jaune, grandes fenêtres sur la rue','aspect-[3/4]','lg:w-[28vw] lg:h-[56vh]'],[11,'Espace coupe : panneaux noir mat rétroéclairés sur mur de briques blanchies','aspect-[3/4]','lg:w-[44vw] lg:h-[66vh]'],[9,'Bacs à shampooing en cuir noir et soins Redken','col-span-2 aspect-[4/3]','lg:w-[28vw] lg:h-[52vh]'],[8,'La cathédrale Saint-Étienne et la place d\'Armes illuminées la nuit','col-span-2 aspect-[16/10]','lg:w-[50vw] lg:h-[62vh]'],[16,'La cathédrale Saint-Étienne vue depuis le quartier de la rue Fabert','col-span-2 aspect-[4/3]','lg:w-[40vw] lg:h-[56vh]']];
+$('#track').innerHTML=G.map(g=>`<button class="zm gi relative block ${g[2]} ${g[3]} lg:aspect-auto lg:shrink-0 bg-coal" data-src="${I[g[0]]}" data-alt="${g[1]}" aria-label="Agrandir : ${g[1]}"><img src="${I[g[0]]}" alt="${g[1]}" loading="lazy" class="w-full h-full object-cover"></button>`).join('');
+const lb=$('#lb'),lbI=$('#lbImg');let lastF;
+const closeLb=()=>{lb.classList.add('hidden');lb.classList.remove('flex');lastF&&lastF.focus()};
+document.querySelectorAll('.gi').forEach(b=>b.addEventListener('click',()=>{lastF=b;lbI.src=b.dataset.src;lbI.alt=b.dataset.alt;lb.classList.remove('hidden');lb.classList.add('flex');$('#lbX').focus();R||gsap.from(lbI,{scale:.94,opacity:0,duration:.6,ease:'power3.out'})}));
+$('#lbX').onclick=closeLb;lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
 
 const H=[['Lundi','09:00 – 17:00'],['Mardi','08:30 – 18:30'],['Mercredi','08:30 – 18:30'],['Jeudi','08:30 – 19:45'],['Vendredi','08:30 – 18:30'],['Samedi','09:00 – 18:00'],['Dimanche','Fermé']];
-const today=(new Date().getDay()+6)%7;
-document.getElementById('hours').innerHTML=H.map((h,i)=>`<tr class="border-b border-line ${i===today?'text-bois font-semibold':''}"><td class="py-3">${h[0]}</td><td class="py-3 text-right">${h[1]}</td></tr>`).join('');
+const td=(new Date().getDay()+6)%7;
+$('#hours').innerHTML=H.map((h,k)=>`<div class="flex justify-between py-2.5 ${k===td?'text-sand font-semibold':'text-mute'}"><dt>${h[0]}</dt><dd>${h[1]}</dd></div>`).join('');
 
-const hdr=document.getElementById('hdr');
-const onS=()=>{const s=scrollY>10;hdr.classList.toggle('bg-noir/90',s);hdr.classList.toggle('backdrop-blur-md',s);hdr.classList.toggle('border-b',s);hdr.classList.toggle('border-line',s)};addEventListener('scroll',onS,{passive:true});onS();
-const menu=document.getElementById('menu'),burger=document.getElementById('burger');
-function toggleMenu(o){menu.classList.toggle('translate-x-full',!o);menu.setAttribute('aria-hidden',!o);burger.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
-burger.onclick=()=>toggleMenu(true);document.getElementById('close').onclick=()=>toggleMenu(false);
-document.querySelectorAll('.ml').forEach(a=>a.addEventListener('click',()=>toggleMenu(false)));
+const hdr=$('#hdr');const onS=()=>{const s=scrollY>10;hdr.classList.toggle('bg-ink/90',s);hdr.classList.toggle('backdrop-blur-md',s);hdr.classList.toggle('py-3',s);hdr.classList.toggle('py-5',!s);hdr.classList.toggle('border-b',s);hdr.classList.toggle('border-sand/10',s)};addEventListener('scroll',onS,{passive:true});onS();
 
-document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const n=e.target.nom.value.trim().split(' ')[0];document.getElementById('ok').textContent=`Merci ${n}, votre demande est bien notée. Le salon vous rappelle rapidement.`;e.target.reset()});
+const mn=$('#mnav'),bg=$('#burger'),bl=bg.querySelectorAll('span');
+const setM=o=>{mn.classList.toggle('hidden',!o);mn.classList.toggle('flex',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');document.body.style.overflow=o?'hidden':'';bl[0].style.transform=o?'translateY(3.5px) rotate(45deg)':'';bl[1].style.transform=o?'translateY(-3.5px) rotate(-45deg)':'';if(o&&!R)gsap.from('#mnav a',{y:30,opacity:0,duration:.6,stagger:.06,ease:'power3.out'})};
+bg.onclick=()=>setM(bg.getAttribute('aria-expanded')!=='true');mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setM(false)));
 
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(window.gsap&&!reduce){gsap.registerPlugin(ScrollTrigger);
-const tl=gsap.timeline({defaults:{ease:'power3.out'}});
-tl.fromTo('.hero-img',{scale:1.12},{scale:1,duration:2.2}).from('.hl',{yPercent:60,opacity:0,duration:1.1,stagger:.12},.2).from('.hero-p,.hero-b',{y:20,opacity:0,duration:.9,stagger:.1},.7);
-document.querySelectorAll('[data-par]').forEach(el=>gsap.fromTo(el,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:el.parentElement,start:'top bottom',end:'bottom top',scrub:true}}));
-gsap.from('#gal > *',{y:40,opacity:0,duration:.9,stagger:.07,ease:'power2.out',scrollTrigger:{trigger:'#gal',start:'top 85%',once:true}});}
+$('#form').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(!f.nom.value.trim()||!f.tel.value.trim()){(f.nom.value.trim()?f.tel:f.nom).focus();return}$('#formOk').classList.remove('hidden');f.reset();R||gsap.from('#formOk',{y:10,opacity:0,duration:.6})});
 
-const chat=document.getElementById('chat'),cb=document.getElementById('chatBtn'),log=document.getElementById('log'),quick=document.getElementById('quick');
-const TEL='<a class="underline text-bois" href="tel:+33387188325">03 87 18 83 25</a>',PL=`<a class="underline text-bois" href="${P}" target="_blank" rel="noopener">Planity</a>`;
-const R={
-presta:`Le salon propose coupes femmes et hommes, couleur racine, patine Refresher Redken, mèches (balayage, ombré, babylight), décoloration, lissages Ybera Fashion et Discovery, et un espace barbier (coupe, rasage, barbe). Les techniques commencent par un diagnostic.`,
-horaires:H.map(h=>`${h[0]} : ${h[1]}`).join('<br>'),
-rdv:`Réservez en ligne sur ${PL}, à toute heure. Couleur racine, décoloration et mèches ne se réservent pas en ligne : appelez le ${TEL} pour fixer un diagnostic (15 €).`,
-adresse:`1-3 Rue Fabert, 57000 Metz, dans la vieille ville, près de la cathédrale. Le salon est à l'étage. <a class="underline text-bois" href="https://maps.google.com/?cid=13155401491879142336" target="_blank" rel="noopener">Itinéraire Google Maps</a>`,
-tarifs:`Diagnostic 15 € · Couleur racine dès 45 € · Patine Redken dès 11 € · Décoloration dès 80 € · Lissage Fashion Ybera 150 à 300 € · Lissage Discovery Ybera 200 à 350 € · Mèches sur devis. Pour les coupes et le barbier, appelez le ${TEL}.`,
-tel:`Le salon est joignable au ${TEL}, ou par e-mail : <a class="underline text-bois" href="mailto:designroom.metz@gmail.com">designroom.metz@gmail.com</a>.`};
-const Q=[['Prestations','presta'],['Horaires','horaires'],['Prendre rendez-vous','rdv'],['Adresse et accès','adresse'],['Tarifs','tarifs']];
-const add=(h,u)=>{const d=document.createElement('div');d.className=u?'ml-auto max-w-[82%] bg-beige text-noir px-4 py-2.5':'max-w-[88%] bg-noir border border-line px-4 py-2.5 leading-relaxed';d.innerHTML=h;log.appendChild(d);log.scrollTop=log.scrollHeight};
-const reply=h=>{const t=document.createElement('div');t.className='dots bg-noir border border-line px-4 py-3 w-fit flex gap-1';t.setAttribute('aria-label','L\'assistant écrit…');t.innerHTML='<span class="w-1.5 h-1.5 rounded-full bg-sable"></span>'.repeat(3);log.appendChild(t);log.scrollTop=log.scrollHeight;setTimeout(()=>{t.remove();add(h)},850)};
-quick.innerHTML=Q.map(q=>`<button data-k="${q[1]}" class="border border-line px-3 py-1.5 text-[13px] hover:border-beige transition-colors">${q[0]}</button>`).join('');
-quick.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;add(b.textContent,1);reply(R[b.dataset.k])});
-const K=[[/horaire|heure|ouvert|ferm|jour/,'horaires'],[/prix|tarif|co[uû]t|combien|€/,'tarifs'],[/rdv|rendez|r[ée]serv|planity|dispo/,'rdv'],[/adresse|o[uù] |acc[eè]s|venir|parking|plan/,'adresse'],[/t[ée]l|appel|num[ée]ro|mail|contact/,'tel'],[/presta|service|coupe|couleur|m[eè]che|lissage|barb|ybera|patine|d[ée]colo/,'presta']];
-document.getElementById('cf').addEventListener('submit',e=>{e.preventDefault();const v=ci.value.trim();if(!v)return;add(v.replace(/</g,'&lt;'),1);ci.value='';const m=K.find(k=>k[0].test(v.toLowerCase()));reply(m?R[m[1]]:`Je n'ai pas cette information. Le plus simple est d'appeler le salon au ${TEL}.`)});
-let first=true;
-const openChat=o=>{chat.classList.toggle('hidden',!o);chat.classList.toggle('flex',o);cb.setAttribute('aria-expanded',o);if(o){if(first){first=false;add('Bonjour et bienvenue chez Design Room. Je peux vous renseigner sur nos prestations, nos horaires, nos tarifs ou la prise de rendez-vous.')}if(!reduce&&window.gsap)gsap.from(chat,{y:24,opacity:0,duration:.4,ease:'power2.out'});ci.focus()}};
-cb.onclick=()=>openChat(chat.classList.contains('hidden'));document.getElementById('chatX').onclick=()=>{openChat(false);cb.focus()};
+const T='<a href="tel:+33387188325" class="underline font-semibold">03 87 18 83 25</a>',PL='<a href="https://www.planity.com/design-room-57000-metz" target="_blank" rel="noopener" class="underline font-semibold">Planity</a>';
+const A={
+presta:'Le salon propose coupes femmes et hommes (tondeuse, ciseaux, mi-longue), shampooing et brushing, barbier, couleur racine, mèches et décoloration, soins Redken, Davines, kératine et Ybera, lissages Ybera et coupes enfants.',
+hor:'Lundi 09:00 – 17:00<br>Mardi, mercredi, vendredi 08:30 – 18:30<br>Jeudi 08:30 – 19:45<br>Samedi 09:00 – 18:00<br>Dimanche fermé',
+rdv:'Vous pouvez réserver à toute heure sur '+PL+', ou appeler le salon au '+T+'.',
+adr:'Design Room se trouve au 1-3 Rue Fabert, 57000 Metz, en plein centre historique, près de l\'Hôtel de Ville et de la place d\'Armes.',
+prix:'Quelques repères : coupe dès 40 €, shampooing et brushing dès 35 €, barbe 25 € ou 35 €, couleur racine dès 45 €, décoloration dès 80 €, lissage Ybera de 150 à 350 €, coupe enfant dès 17 €. Les mèches sont sur devis.',
+tel:'Le salon est joignable au '+T+'.'};
+const Q=[['Prestations','presta'],['Horaires','hor'],['Prendre rendez-vous','rdv'],['Adresse et accès','adr'],['Tarifs','prix']];
+const K=[[/horaire|heure|ouvert|ferm|dimanche|samedi|lundi/,'hor'],[/prix|tarif|co[uû]t|combien|€|euro/,'prix'],[/rdv|rendez|r[ée]serv|planity|dispo/,'rdv'],[/adresse|o[uù] |acc[eè]s|venir|parking|plan|fabert/,'adr'],[/t[ée]l|appel|num[ée]ro|joindre/,'tel'],[/presta|service|coupe|barb|couleur|m[eè]che|soin|lissage|brushing|enfant/,'presta']];
+const log=$('#cbLog');
+const add=(h,me)=>{const d=document.createElement('div');d.className=me?'ml-auto max-w-[85%] bg-sand text-ink px-3.5 py-2.5':'max-w-[88%] bg-ash px-3.5 py-2.5';d.innerHTML=h;log.appendChild(d);log.scrollTop=log.scrollHeight;R||gsap.from(d,{y:10,opacity:0,duration:.4,ease:'power3.out'})};
+const bot=h=>{const t=document.createElement('div');t.className='bg-ash px-3.5 py-3 w-fit';t.innerHTML='<span class="sr-only">L\'assistant est en train d\'écrire…</span><span class="dots" aria-hidden="true"><span></span><span></span><span></span></span>';log.appendChild(t);log.scrollTop=log.scrollHeight;setTimeout(()=>{t.remove();add(h)},R?150:800)};
+$('#cbQ').innerHTML=Q.map(q=>`<button class="border border-sand/30 px-3 py-1.5 text-[13px] hover:bg-sand hover:text-ink transition-colors" data-k="${q[1]}">${q[0]}</button>`).join('');
+$('#cbQ').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;add(b.textContent,1);bot(A[b.dataset.k])});
+$('#cbF').addEventListener('submit',e=>{e.preventDefault();const v=$('#cbIn').value.trim();if(!v)return;add(v.replace(/</g,'&lt;'),1);$('#cbIn').value='';const m=K.find(k=>k[0].test(v.toLowerCase()));bot(m?A[m[1]]:'Je n\'ai pas cette information. Le plus simple est d\'appeler le salon au '+T+'.')});
+const cb=$('#cb'),cbB=$('#cbBtn');let greeted=0;
+const setC=o=>{cb.classList.toggle('hidden',!o);cb.classList.toggle('flex',o);cbB.setAttribute('aria-expanded',o);if(o){if(!greeted){greeted=1;add('Bonjour et bienvenue chez Design Room, rue Fabert. Je peux vous renseigner sur nos prestations, nos horaires, nos tarifs ou la prise de rendez-vous.')}R||gsap.from(cb,{y:30,opacity:0,duration:.5,ease:'power3.out'});$('#cbIn').focus()}else cbB.focus()};
+cbB.onclick=()=>setC(cb.classList.contains('hidden'));$('#cbX').onclick=()=>setC(false);
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!lb.classList.contains('hidden'))closeLb();else if(!cb.classList.contains('hidden'))setC(false);else if(bg.getAttribute('aria-expanded')==='true')setM(false)});
+
+if(!R&&window.gsap){
+ gsap.registerPlugin(ScrollTrigger);
+ const tl=gsap.timeline({defaults:{ease:'expo.out'}});
+ tl.fromTo('#heroImg',{scale:1.15},{scale:1,duration:1.8,ease:'power3.out'},0).from('#hero .ln>span',{yPercent:110,duration:.9,stagger:.1},.1).from('#hero .hf',{y:16,opacity:0,duration:.8,stagger:.1},.7);
+ gsap.to('#heroWrap',{yPercent:12,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+ gsap.utils.toArray('main section:not(#hero) h2').forEach(h=>gsap.from(h.querySelectorAll('.ln>span'),{yPercent:110,duration:1,stagger:.1,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 88%',once:true}}));
+ gsap.utils.toArray('section').forEach(s=>{const f=s.querySelectorAll('.fade');f.length&&gsap.from(f,{y:16,opacity:0,duration:.7,ease:'power3.out',scrollTrigger:{trigger:f[0],start:'top 88%',once:true}})});
+ gsap.utils.toArray('.rv').forEach(el=>{const i=el.querySelector('img,iframe');const t=gsap.timeline({scrollTrigger:{trigger:el,start:'top 85%',once:true}});t.fromTo(el,{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',duration:1.3,ease:'expo.out'});if(i)t.fromTo(i,{scale:1.2},{scale:1,duration:1.4,ease:'power3.out'},0)});
+ gsap.utils.toArray('[data-px]').forEach(el=>gsap.fromTo(el,{yPercent:-7},{yPercent:7,ease:'none',scrollTrigger:{trigger:el.parentElement,start:'top bottom',end:'bottom top',scrub:true}}));
+ const mm=gsap.matchMedia();
+ mm.add('(min-width:1024px)',()=>{const tr=$('#track'),d=()=>tr.scrollWidth-innerWidth+64;gsap.to(tr,{x:()=>-d(),ease:'none',scrollTrigger:{trigger:'#realisations',start:'top top',end:()=>'+='+d(),pin:true,scrub:1,invalidateOnRefresh:true}})});
+ mm.add('(max-width:1023px)',()=>{gsap.from('#track .gi',{y:16,opacity:0,duration:.7,ease:'power3.out',scrollTrigger:{trigger:'#track',start:'top 85%',once:true}})});
+ addEventListener('load',()=>ScrollTrigger.refresh());
+}
 </script>
 <a href="https://elaria.fr" target="_blank" rel="noopener" style="position:fixed;left:12px;bottom:12px;z-index:99999;font:500 11px/1 system-ui,-apple-system,sans-serif;background:rgba(17,17,17,.75);color:#fff;padding:7px 11px;border-radius:999px;text-decoration:none;backdrop-filter:blur(6px);letter-spacing:.02em">Maquette conçue par Elaria</a>
 <script>(function(){function hid(e){var c=getComputedStyle(e);return (c.opacity==='0'||c.visibility==='hidden')&&c.position!=='absolute'&&c.position!=='fixed';}function show(e){e.style.setProperty('opacity','1','important');e.style.setProperty('visibility','visible','important');e.style.setProperty('transform','none','important');}var skip='[role=dialog],[aria-modal],[class*=chat],[id*=chat],[class*=lightbox],[id*=lightbox],[class*=loader],[id*=loader],[class*=menu],[id*=menu],[class*=modal],[id*=modal]';var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var e=en.target;io.unobserve(e);setTimeout(function(){if(hid(e))show(e);},1500);}});});function scan(){document.querySelectorAll('body *').forEach(function(e){if(e.closest(skip))return;if(hid(e)&&!(e.parentElement&&hid(e.parentElement)))io.observe(e);});}window.addEventListener('load',function(){setTimeout(scan,800);setTimeout(scan,4000);});document.querySelectorAll('img').forEach(function(i){function bad(){i.style.opacity='0';}if(i.complete&&i.naturalWidth===0)bad();else i.addEventListener('error',bad);});})();</script>
-</body>
-</html>
+</body></html>
